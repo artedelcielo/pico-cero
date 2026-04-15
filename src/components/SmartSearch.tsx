@@ -27,8 +27,7 @@ export default function SmartSearch({ onSearch, className = "", initialValue = "
 
   const filtered = ALL_RECIPES.filter(recipe => {
     const q = query.toLowerCase();
-    return recipe.title.toLowerCase().includes(q) || 
-           (recipe.ingredients && recipe.ingredients.some(ing => ing.toLowerCase().includes(q)));
+    return recipe.title.toLowerCase().includes(q);
   });
 
   return (
