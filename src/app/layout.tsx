@@ -22,6 +22,9 @@ const outfit = Outfit({
 export const metadata: Metadata = {
   title: "PicoCero | Recetas ricas para vivir mejor",
   description: "Disfruta de la comida que amas sin descuidar tu azúcar. Recetas fáciles, consejos humanos y todo lo que necesitas para una vida plena.",
+  verification: {
+    google: "WVY5w25B8whEaxu6gM1XjsccSwRQkMpeHQQ0ua-oYMY",
+  },
 };
 
 export default function RootLayout({

@@ -2,7 +2,7 @@ import { MetadataRoute } from 'next';
 import { ALL_RECIPES } from '@/data/recipes';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://picocero.com'; // Cambiar por el dominio final si es necesario
+  const baseUrl = 'https://picocero.lat';
 
   // Páginas Estáticas Principales
   const staticPages = [
