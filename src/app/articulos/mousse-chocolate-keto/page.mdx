@@ -1,0 +1,32 @@
+import RecipeLayout from "@/components/RecipeLayout";
+
+export default function Page() {
+  return (
+    <RecipeLayout 
+      title="Mousse de Chocolate y Aguacate"
+      description="Una obra maestra de la repostería funcional. La untuosidad del aguacate maduro se fusiona con la intensidad del cacao puro para crear una experiencia de lujo que respeta tu metabolismo."
+      image="/images/postre.png"
+      category="Postres Sin Culpa"
+      time="40 min"
+      servings="2 pers"
+      difficulty="Fácil"
+      ingredients={[
+        "2 Aguacates maduros",
+        "1/2 taza de Cacao 100% puro",
+        "1/2 taza de estevia o fruto del monje",
+        "1 chorrito de Vainilla",
+        "Una pizca de Sal",
+        "Nueces o avellanas (opcional)"
+      ]}
+      steps={[
+        "Saca la pulpa de los aguacates y ponla en una licuadora o procesadora.",
+        "Añade el cacao, el endulzante y la vainilla.",
+        "Licúa todo hasta que quede como una crema brillante y sin grumos.",
+        "Enfría en el refrigerador por 30 minutos.",
+        "Sirve en copas y decora con nueces."
+      ]}
+      proTip="Las grasas monoinsaturadas del aguacate actúan como moduladores de absorción, permitiendo que el cacao libere sus flavonoides sin generar picos de insulina. Es la colisión perfecta entre ciencia y placer."
+    />
+  );
+}
+
