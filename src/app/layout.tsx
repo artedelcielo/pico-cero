@@ -5,6 +5,7 @@ import { ShieldCheck, Sparkles } from "lucide-react";
 import BioluminescentBackground from "@/components/BioluminescentBackground";
 import Header from "@/components/Header";
 import Link from "next/link";
+import Script from "next/script";
 import CookieConsent from "@/components/CookieConsent";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import SecurityShield from "@/components/SecurityShield";
@@ -25,6 +26,9 @@ export const metadata: Metadata = {
   verification: {
     google: "WVY5w25B8whEaxu6gM1XjsccSwRQkMpeHQQ0ua-oYMY",
   },
+  other: {
+    "google-adsense-account": "ca-pub-8215050790743863",
+  },
 };
 
 export default function RootLayout({
@@ -35,6 +39,12 @@ export default function RootLayout({
   return (
     <html lang="es" className={`${inter.variable} ${outfit.variable}`} suppressHydrationWarning>
       <body className="min-h-screen font-sans bg-background text-foreground flex flex-col selection:bg-primary selection:text-background select-none">
+        <Script 
+          async 
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8215050790743863" 
+          crossOrigin="anonymous"
+          strategy="afterInteractive"
+        />
         <BioluminescentBackground />
         
         <div className="w-full bg-primary py-1.5 md:py-2 px-4 flex items-center justify-center gap-4 animate-pulse-soft">
