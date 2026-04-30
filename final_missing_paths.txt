@@ -1,4 +1,4 @@
-﻿C:\Users\OctoPC\diamond-adsense-venture\src\app\recetas\comidas-saladas\ensalada-nopal\page.mdx
+C:\Users\OctoPC\diamond-adsense-venture\src\app\recetas\comidas-saladas\ensalada-nopal\page.mdx
 C:\Users\OctoPC\diamond-adsense-venture\src\app\recetas\comidas-saladas\estofado-pollo-verduras\page.mdx
 C:\Users\OctoPC\diamond-adsense-venture\src\app\recetas\comidas-saladas\fish-tacos\page.mdx
 C:\Users\OctoPC\diamond-adsense-venture\src\app\recetas\comidas-saladas\lomo-mostaza-eneldo\page.mdx

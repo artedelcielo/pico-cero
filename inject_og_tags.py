@@ -26,14 +26,14 @@ def inject_og_metadata(directory):
                     og_metadata = f"""  openGraph: {{
     title: '{title}',
     description: "{description}",
-    images: ['https://picocero.com{image}'],
+    images: ['https://picocero.lat{image}'],
     type: 'article',
   }},
   twitter: {{
     card: 'summary_large_image',
     title: '{title}',
     description: "{description}",
-    images: ['https://picocero.com{image}'],
+    images: ['https://picocero.lat{image}'],
   }},"""
                     
                     # Insertar después de la descripción en el objeto metadata

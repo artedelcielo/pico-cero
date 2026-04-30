@@ -53,7 +53,7 @@ export default function RecipeLayout({
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
-  const recipeUrl = `https://picocero.com/recetas/${category}/${title.toLowerCase().replace(/ /g, '-')}`;
+  const recipeUrl = `https://picocero.lat/recetas/${category}/${title.toLowerCase().replace(/ /g, '-')}`;
   
   const jsonLd = {
     "@context": "https://schema.org/",
@@ -61,7 +61,7 @@ export default function RecipeLayout({
       {
         "@type": "Recipe",
         "name": title,
-        "image": [`https://picocero.com${image}`],
+        "image": [`https://picocero.lat${image}`],
         "description": description,
         "keywords": `diabetes, keto, saludable, receta, ${category}, picocero`,
         "author": {
@@ -93,19 +93,19 @@ export default function RecipeLayout({
             "@type": "ListItem",
             "position": 1,
             "name": "Inicio",
-            "item": "https://picocero.com"
+            "item": "https://picocero.lat"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "Recetas",
-            "item": "https://picocero.com/recetas"
+            "item": "https://picocero.lat/recetas"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": category,
-            "item": `https://picocero.com/recetas?cat=${category}`
+            "item": `https://picocero.lat/recetas?cat=${category}`
           },
           {
             "@type": "ListItem",
@@ -338,6 +338,40 @@ export default function RecipeLayout({
               </div>
             )}
           </div>
+
+          {/* Sección de Autoridad y Control Metabólico (AdSense & Health Value) */}
+          <section className="mt-24 p-12 rounded-[3.5rem] bg-slate-900/50 border border-white/5 relative overflow-hidden">
+            <div className="absolute top-0 right-0 w-64 h-64 bg-primary/5 blur-[100px] rounded-full" />
+            
+            <div className="relative z-10 grid grid-cols-1 md:grid-cols-2 gap-12">
+              <div className="space-y-6">
+                <h4 className="text-white font-black text-xs uppercase tracking-[0.4em] flex items-center gap-3">
+                  <ShieldCheck className="w-5 h-5 text-emerald-400" /> Protocolo de Control
+                </h4>
+                <p className="text-slate-400 text-sm leading-relaxed">
+                  Esta receta de <span className="text-white font-bold">{title}</span> ha sido diseñada siguiendo el <strong>Protocolo PicoCero™</strong> de bajo impacto glucémico. Al priorizar ingredientes naturales y técnicas de cocción que preservan la integridad de los nutrientes, ayudamos a tu cuerpo a mantener niveles de azúcar estables sin sacrificar el sabor gourmet que mereces.
+                </p>
+                <div className="flex items-center gap-4 p-4 rounded-2xl bg-white/5">
+                  <Activity className="w-8 h-8 text-primary" />
+                  <div className="text-[10px] font-medium text-slate-500 italic">
+                    Recuerda que cada organismo es único. Monitorea siempre tus niveles post-prandiales.
+                  </div>
+                </div>
+              </div>
+
+              <div className="space-y-6">
+                <h4 className="text-white font-black text-xs uppercase tracking-[0.4em] flex items-center gap-3">
+                  <Star className="w-5 h-5 text-amber-500" /> Compromiso de Calidad
+                </h4>
+                <p className="text-slate-400 text-sm leading-relaxed">
+                  En <span className="text-white font-bold">PicoCero™</span>, nuestra misión es democratizar la salud metabólica. Cada plato es un paso hacia un estilo de vida donde la comida es medicina y el placer es una constante. Utilizamos sustituciones inteligentes validadas por la ciencia para reducir la carga de carbohidratos refinados.
+                </p>
+                <div className="flex items-center gap-3 text-xs font-black uppercase tracking-widest text-primary italic">
+                  <span>Sabor sin picos, vida sin límites</span>
+                </div>
+              </div>
+            </div>
+          </section>
 
           {/* Call to Action Final (Elite Edition) */}
           <SmartBookCTA />

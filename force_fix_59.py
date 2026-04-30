@@ -3,7 +3,7 @@ import re
 
 # DICCIONARIO DE INYECCIÓN QUIRÚRGICA MDX (PROPS)
 FORCE_DATABASE = {
-    r"src\app\recetas\comidas-saladas\omelette-fit\page.mdx": {
+    r"src/app/recetas/comidas-saladas/omelette-fit/page.mdx": {
         "ingredients": ["3 Claras de huevo", "Espinacas frescas", "Champiñones rebanados", "Queso panela en cubos"],
         "steps": [
             "1. Preparación: Bate las claras con un tenedor hasta que hagan un poco de espuma.",
@@ -15,7 +15,7 @@ FORCE_DATABASE = {
         "chefSecrets": ["Usa un sartén de teflón impecable para no necesitar casi nada de grasa.", "Agrega una pizca de cúrcuma a las claras para que el color sea amarillo intenso sin usar las yemas."],
         "variations": ["Agrégale puntas de espárragos.", "Usa queso de cabra para un sabor más gourmet."]
     },
-    r"src\app\recetas\comidas-saladas\pechuga-espinaca\page.mdx": {
+    r"src/app/recetas/comidas-saladas/pechuga-espinaca/page.mdx": {
         "ingredients": ["Pechuga de pollo", "Espinacas frescas", "Queso crema light", "Ajo en polvo"],
         "steps": [
             "1. El Corte: Abre la pechuga en mariposa y sazona con sal y ajo.",
@@ -27,7 +27,7 @@ FORCE_DATABASE = {
         "chefSecrets": ["No escatimes en la espinaca; al cocinarse se reduce muchísimo.", "Sella a fuego alto primero para que el pollo mantenga sus jugos por dentro."],
         "variations": ["Usa champiñones en el relleno.", "Sustituye el queso crema por queso de cabra."]
     },
-    r"src\app\recetas\comidas-saladas\pozole-veggie\page.mdx": {
+    r"src/app/recetas/comidas-saladas/pozole-veggie/page.mdx": {
         "ingredients": ["Champiñones grandes troceados", "Maíz pozolero precocido", "Chile guajillo y ancho", "Espinacas picadas"],
         "steps": [
             "1. El Caldo: Hierve el maíz con ajo y cebolla hasta que florezca.",
@@ -39,7 +39,7 @@ FORCE_DATABASE = {
         "chefSecrets": ["Agrega una rama de epazote al caldo para ese sabor auténtico de fonda mexicana.", "Tuesta un poco de chile de árbol si quieres que el caldo pique de verdad."],
         "variations": ["Usa setas deshebradas para que parezca carne de cerdo.", "Hazlo blanco omitiendo los chiles rojos."]
     },
-    r"src\app\recetas\comidas-saladas\salmon-teriyaki-bowl\page.mdx": {
+    r"src/app/recetas/comidas-saladas/salmon-teriyaki-bowl/page.mdx": {
         "ingredients": ["Filete de salmón", "Salsa de soja light", "Jengibre rallado", "Pepino, edamames y rábano"],
         "steps": [
             "1. Marinado: Deja el salmón 10 minutos en una mezcla de soja y jengibre.",
@@ -51,7 +51,7 @@ FORCE_DATABASE = {
         "chefSecrets": ["Usa semillas de sésamo negro para decorar; el contraste visual con el naranja del salmón es de restaurante Master Chef.", "No cocines de más el pescado o se volverá seco y fibroso."],
         "variations": ["Usa atún sellado.", "Agrégale cubos de mango para un toque tropical."]
     },
-    r"src\app\recetas\comidas-saladas\pescado-limon\page.mdx": {
+    r"src/app/recetas/comidas-saladas/pescado-limon/page.mdx": {
         "ingredients": ["Filete de pescado blanco", "Jugo de 2 limones", "Ajo picado", "Perejil fresco"],
         "steps": [
             "1. Sazonado: Frota el pescado con ajo y sal.",
@@ -63,7 +63,7 @@ FORCE_DATABASE = {
         "chefSecrets": ["El pescado blanco se cocina muy rápido; 3 minutos por lado suelen ser suficientes.", "Usa perejil liso para un sabor más herbal y menos amargo."],
         "variations": ["Hazlo con tilapia o merluza.", "Agrégale rodajas de limón a la cocción."]
     },
-    r"src\app\recetas\comidas-saladas\pimientos-rellenos-ternera\page.mdx": {
+    r"src/app/recetas/comidas-saladas/pimientos-rellenos-ternera/page.mdx": {
         "ingredients": ["2 Pimientos rojos grandes", "Carne molida de ternera 90/10", "Cebolla y ajo picados", "Queso mozzarella light"],
         "steps": [
             "1. El Barco: Corta los pimientos por la mitad y elimina las semillas.",
@@ -75,7 +75,7 @@ FORCE_DATABASE = {
         "chefSecrets": ["Si quieres el pimiento más suave, dale 5 minutos de microondas antes de rellenarlo.", "Usa comino en la carne para resaltar el sabor de la ternera."],
         "variations": ["Usa carne de pavo molida.", "Agrégale quinoa a la carne."]
     },
-    r"src\app\recetas\comidas-saladas\pollo-pesto-elite\page.mdx": {
+    r"src/app/recetas/comidas-saladas/pollo-pesto-elite/page.mdx": {
         "ingredients": ["Pechuga de pollo", "Salsa pesto casera (albahaca, nuez y oliva)", "Tomates deshidratados", "Piñones"],
         "steps": [
             "1. La Base: Sella el pollo en cuadritos hasta que dore.",
@@ -87,7 +87,7 @@ FORCE_DATABASE = {
         "chefSecrets": ["No calientes demasiado el pesto o la albahaca perderá su color verde vibrante.", "Usa nuez de la india si no tienes piñones para una textura similar."],
         "variations": ["Ponle un poco de parmesano rallado.", "Usa salmón en lugar de pollo."]
     },
-    r"src\app\recetas\comidas-saladas\sandwich-pepino\page.mdx": {
+    r"src/app/recetas/comidas-saladas/sandwich-pepino/page.mdx": {
         "ingredients": ["Pan integral o keto", "Pepino laminado muy fino", "Queso crema light", "Eneldo"],
         "steps": [
             "1. Las Rebanadas: Unta el queso crema sobre el pan.",
@@ -99,7 +99,7 @@ FORCE_DATABASE = {
         "chefSecrets": ["Usa un pelador de papas para hacer láminas de pepino perfectas y transparentes.", "Pon el pepino sobre papel absorbente un minuto antes de armar para que no moje el pan."],
         "variations": ["Agrégale salmón ahumado.", "Usa requesón en lugar de queso crema."]
     },
-    r"src\app\recetas\comidas-saladas\tostadas-salpicon\page.mdx": {
+    r"src/app/recetas/comidas-saladas/tostadas-salpicon/page.mdx": {
         "ingredients": ["Carne de res deshebrada", "Lechuga, jitomate y cebolla morada", "Vinaigrette de limón y oliva", "Tostadas horneadas"],
         "steps": [
             "1. La Mezcla: Une la carne fría con la lechuga y el jitomate picados.",
@@ -111,7 +111,7 @@ FORCE_DATABASE = {
         "chefSecrets": ["Deja que la carne repose 10 minutos con el limón antes de mezclar lo demás para que absorba el sabor.", "Usa cebolla morada desflemada en limón para que sea más suave al paladar."],
         "variations": ["Se puede hacer con pollo deshebrado.", "Agrega cubos de queso panela."]
     },
-    r"src\app\recetas\desayunos\frittata-verduras\page.mdx": {
+    r"src/app/recetas/desayunos/frittata-verduras/page.mdx": {
         "ingredients": ["4 Huevos", "Calabacita, pimiento y cebolla", "Queso feta", "Pizca de pimentón"],
         "steps": [
             "1. Salteado: Cocina las verduras en un sartén que pueda entrar al horno.",
@@ -123,7 +123,7 @@ FORCE_DATABASE = {
         "chefSecrets": ["Usa crema de coco (una cucharada) en el batido de huevo para una textura más aireada.", "No muevas la frittata una vez que eches el huevo; deja que cuaje solita."],
         "variations": ["Ponle espinacas.", "Usa champiñones."]
     },
-    r"src\app\recetas\desayunos\muffins-huevo-elite\page.mdx": {
+    r"src/app/recetas/desayunos/muffins-huevo-elite/page.mdx": {
         "ingredients": ["Huevos", "Jamón de pavo picado", "Espinacas", "Pizca de sal y pimienta"],
         "steps": [
             "1. Preparación: Engrasa un molde para muffins.",
@@ -135,7 +135,7 @@ FORCE_DATABASE = {
         "chefSecrets": ["Usa moldes de silicón; son la clave para que no se peguen y salgan perfectos.", "Deja que se enfríen 5 minutos antes de intentar desmoldar."],
         "variations": ["Agrégales tocino de pavo.", "Ponles un centro de queso ricotta."]
     },
-    r"src\app\recetas\licuados-y-bebidas\smoothie-verde-detox\page.mdx": {
+    r"src/app/recetas/licuados-y-bebidas/smoothie-verde-detox/page.mdx": {
         "ingredients": ["Espinacas", "Manzana verde", "Pepino", "Jengibre y Limón"],
         "steps": [
             "1. Limpieza: Lava muy bien todos los vegetales.",
@@ -147,7 +147,7 @@ FORCE_DATABASE = {
         "chefSecrets": ["Ponle un par de hielos mientras licúas para que la fricción de las aspas no caliente los nutrientes.", "Usa piel de manzana; ahí es donde está la mayor concentración de fibra."],
         "variations": ["Agrégale apio.", "Usa agua de coco para hidratación extra."]
     },
-    r"src\app\recetas\licuados-y-bebidas\smoothie-fresa-albahaca\page.mdx": {
+    r"src/app/recetas/licuados-y-bebidas/smoothie-fresa-albahaca/page.mdx": {
         "ingredients": ["Fresas congeladas", "Hojas de albahaca fresca", "Leche de almendras", "Stevia"],
         "steps": [
             "1. El Frío: Pon las fresas congeladas en la licuadora.",
@@ -159,7 +159,7 @@ FORCE_DATABASE = {
         "chefSecrets": ["La albahaca y la fresa son combinaciones clásicas de la alta cocina; usa albahaca italiana para mejor resultado.", "Si quieres más cuerpo, agrega una cucharada de yogur griego."],
         "variations": ["Usa frambuesas.", "Hazlo con agua mineral para un estilo 'mocktail'."]
     },
-    r"src\app\recetas\panaderia-y-panques\pan-caja-integral\page.mdx": {
+    r"src/app/recetas/panaderia-y-panques/pan-caja-integral/page.mdx": {
         "ingredients": ["Harina integral de trigo", "Levadura seca", "Aceite de oliva", "Semillas de chía"],
         "steps": [
             "1. Activación: Disuelve la levadura en agua tibia con un toque de miel.",
@@ -171,7 +171,7 @@ FORCE_DATABASE = {
         "chefSecrets": ["Pincela la parte de arriba con clara de huevo y pega más semillas antes de hornear.", "Deja enfriar sobre una rejilla para que el vapor escape y no humedezca la base."],
         "variations": ["Usa harina de centeno.", "Agrégale nueces picadas."]
     },
-    r"src\app\recetas\postres-sin-culpa\gelatina-frutos-rojos\page.mdx": {
+    r"src/app/recetas/postres-sin-culpa/gelatina-frutos-rojos/page.mdx": {
         "ingredients": ["Frutos rojos (fresas, moras, arándanos)", "Gelatina sin sabor", "Agua", "Stevia"],
         "steps": [
             "1. El Coulis: Hierve la mitad de la fruta con un poco de agua y stevia hasta que suelte el jugo.",
@@ -183,7 +183,7 @@ FORCE_DATABASE = {
         "chefSecrets": ["Pasa la mezcla por un colador si no quieres encontrar las semillas de las moras.", "Usa moldes individuales para que el desmolde sea más fácil y elegante."],
         "variations": ["Hazla bicolor con una capa de leche de coco.", "Usa fruta cristalizada arriba."]
     },
-    r"src\app\recetas\comidas-saladas\pozole-veggie\page.mdx": {
+    r"src/app/recetas/comidas-saladas/pozole-veggie/page.mdx": {
         "ingredients": ["Champiñones grandes", "Maíz pozolero precocido", "Chile guajillo", "Rábanos y Lechuga"],
         "steps": [
             "1. El Caldo: Hierve el maíz con cebolla y ajo hasta que esté tierno.",
@@ -195,7 +195,7 @@ FORCE_DATABASE = {
         "chefSecrets": ["Agrega un poco de caldo de verduras concentrado para darle más profundidad al sabor.", "Tuesta los chiles antes de hidratarlos para un sabor más ahumado."],
         "variations": ["Usa setas en lugar de champiñones.", "Hazlo blanco sin chiles."]
     },
-    r"src\app\recetas\panaderia-y-panques\pan-casero-aguacate\page.mdx": {
+    r"src/app/recetas/panaderia-y-panques/pan-casero-aguacate/page.mdx": {
         "ingredients": ["Harina de almendra", "1 Aguacate muy maduro", "3 Huevos", "Levadura química"],
         "steps": [
             "1. El Puré: Machaca el aguacate hasta que no tenga grumos.",
@@ -207,7 +207,7 @@ FORCE_DATABASE = {
         "chefSecrets": ["El aguacate debe estar muy maduro para que de la humedad necesaria a la masa sin usar aceite.", "Agrega semillas de girasol arriba para un toque crujiente."],
         "variations": ["Úsalo para sándwiches gourmet.", "Hazlo en moldes de muffins."]
     },
-    r"src\app\recetas\desayunos\smoothie-bowl-espirulina\page.mdx": {
+    r"src/app/recetas/desayunos/smoothie-bowl-espirulina/page.mdx": {
         "ingredients": ["Plátano congelado", "Espirulina azul", "Leche de coco", "Toppings: Fruta y coco"],
         "steps": [
             "1. Batido: Licúa el plátano con la leche y la espirulina hasta tener textura de helado.",
@@ -219,7 +219,7 @@ FORCE_DATABASE = {
         "chefSecrets": ["Usa plátanos que hayan estado muy maduros antes de congelar; son más dulces.", "No pongas demasiada espirulina; un poco pinta muchísimo y el sabor es sutil."],
         "variations": ["Usa mango en lugar de plátano.", "Agrégale proteína de vainilla."]
     },
-    r"src\app\recetas\panaderia-y-panques\bagels-sesame\page.mdx": {
+    r"src/app/recetas/panaderia-y-panques/bagels-sesame/page.mdx": {
         "ingredients": ["Harina de almendras", "Queso mozzarella derretido", "Huevo", "Semillas de sésamo"],
         "steps": [
             "1. La Masa: Mezcla el queso derretido con la harina y el huevo.",
@@ -246,11 +246,11 @@ def force_restore():
             
         # 1. Reemplazar ingredientes (Sintaxis MDX Prop)
         ingredients_str = "ingredients={[" + ", ".join([f"'{i}'" for i in data["ingredients"]]) + "]}"
-        content = re.sub(r'ingredients=\{.*?\}\s*\n?', ingredients_str + "\n", content, flags=re.DOTALL)
+        content = re.sub(r'ingredients=/{.*?/}/s*/n?', ingredients_str + "/n", content, flags=re.DOTALL)
         
         # 2. Reemplazar pasos (Sintaxis MDX Prop)
         steps_str = "steps={[" + ", ".join([f"'{s}'" for s in data["steps"]]) + "]}"
-        content = re.sub(r'steps=\{.*?\}\s*\n?', steps_str + "\n", content, flags=re.DOTALL)
+        content = re.sub(r'steps=/{.*?/}/s*/n?', steps_str + "/n", content, flags=re.DOTALL)
         
         # 3. Inyectar chefSecrets y variations como props antes del cierre del layout
         props_injection = f"""  chefSecrets={{[{', '.join([f"'{s}'" for s in data['chefSecrets']])}]}}
@@ -260,9 +260,9 @@ def force_restore():
         if "chefSecrets={" not in content:
             # Insertar antes del cierre del componente RecipeLayout (antes de >)
             # Buscamos el cierre de la etiqueta RecipeLayout que empieza en <RecipeLayout
-            match = re.search(r'(<RecipeLayout.*?)(\s*>)', content, re.DOTALL)
+            match = re.search(r'(<RecipeLayout.*?)(/s*>)', content, re.DOTALL)
             if match:
-                content = content[:match.end(1)] + "\n" + props_injection + content[match.start(2):]
+                content = content[:match.end(1)] + "/n" + props_injection + content[match.start(2):]
         
         with open(abs_path, 'w', encoding='utf-8') as f:
             f.write(content)
