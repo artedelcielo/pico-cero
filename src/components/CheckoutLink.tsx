@@ -1,41 +1,41 @@
 'use client';
 
 import React from 'react';
+import { buildHotmartCheckoutUrl, trackEvent } from '@/config/offer';
 
 interface CheckoutLinkProps {
   children: React.ReactNode;
   className?: string;
   baseUrl?: string;
+  source?: string;
 }
 
 /**
- * CheckoutLink - Sistema de Reseteo Dinámico de Urgencia
- * 
- * Este componente inyecta un timestamp único en cada clic para forzar 
- * a Hotmart a reconocer la visita como nueva y reiniciar el contador 
- * de escasez de 15 minutos.
+ * CheckoutLink - Enlace oficial de afiliado Hotmart con parámetro `src` para
+ * atribución garantizada por ubicación dentro de la página.
  */
-export default function CheckoutLink({ 
-  children, 
-  className = "", 
-  baseUrl = "https://pay.hotmart.com/L101237086P?off=n70vr1bw&checkoutMode=10" 
+export default function CheckoutLink({
+  children,
+  className = '',
+  baseUrl,
+  source = 'picocero_cta',
 }: CheckoutLinkProps) {
-  
-  const handleRedirect = (e: React.MouseEvent) => {
-    e.preventDefault();
-    // Añadimos el timestamp dinámico para romper la caché de sesión de Hotmart
-    const freshUrl = `${baseUrl}&t=${Date.now()}`;
-    window.open(freshUrl, '_blank');
+  const href = buildHotmartCheckoutUrl(source, baseUrl);
+
+  const handleClick = () => {
+    trackEvent('begin_checkout', { source, destination: 'hotmart' });
   };
 
   return (
-    <button 
-      onClick={handleRedirect} 
-      className={`cursor-pointer border-none p-0 m-0 outline-none block text-left ${className}`}
-      aria-label="Comprar libro"
+    <a
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer sponsored"
+      onClick={handleClick}
+      className={`cursor-pointer border-none outline-none block text-left ${className}`}
+      aria-label="Acceder al Recetario Maestro en Hotmart"
     >
       {children}
-    </button>
+    </a>
   );
 }
-

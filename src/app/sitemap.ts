@@ -1,10 +1,10 @@
 import { MetadataRoute } from 'next';
 import { ALL_RECIPES } from '@/data/recipes';
+import { OFFER_CONFIG } from '@/config/offer';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://picocero.lat';
+  const baseUrl = OFFER_CONFIG.siteUrl;
 
-  // Páginas Estáticas Principales
   const staticPages = [
     {
       url: baseUrl,
@@ -50,7 +50,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ];
 
-  // Generar URLs para las 146 recetas dinámicamente
   const recipePages = ALL_RECIPES.map((recipe) => ({
     url: `${baseUrl}/recetas/${recipe.slug}`,
     lastModified: new Date(),

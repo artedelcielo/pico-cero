@@ -1,0 +1,32 @@
+# PROMPTS LISTOS PARA GOOGLE FLOW (9:16 VERTICAL - 5 a 8 SEGUNDOS)
+# Pega uno por uno en Google Flow cuando actives tu Plan Pro y guarda los .mp4 en video-factory/clips_input/
+
+## 01_agua_jamaica_canela — Agua de Jamaica con Canela
+Vertical 9:16 photorealistic close-up overhead cooking shot of Agua de Jamaica con Canela, warm natural morning kitchen light, steam rising, fresh ingredients on rustic wooden table, home-cooked authentic Mexican style, shallow depth of field, handheld realistic smartphone UGC aesthetic, no text.
+
+## 02_alambre_res — Alambre de Res
+Vertical 9:16 photorealistic close-up overhead cooking shot of Alambre de Res, warm natural morning kitchen light, steam rising, fresh ingredients on rustic wooden table, home-cooked authentic Mexican style, shallow depth of field, handheld realistic smartphone UGC aesthetic, no text.
+
+## 03_albondigas_chipotle — Albóndigas al Chipotle
+Vertical 9:16 photorealistic close-up overhead cooking shot of Albóndigas al Chipotle, warm natural morning kitchen light, steam rising, fresh ingredients on rustic wooden table, home-cooked authentic Mexican style, shallow depth of field, handheld realistic smartphone UGC aesthetic, no text.
+
+## 04_arroz_coliflor_rojo — Arroz de Coliflor Rojo
+Vertical 9:16 photorealistic close-up overhead cooking shot of Arroz de Coliflor Rojo, warm natural morning kitchen light, steam rising, fresh ingredients on rustic wooden table, home-cooked authentic Mexican style, shallow depth of field, handheld realistic smartphone UGC aesthetic, no text.
+
+## 05_barbacoa_lechuga — Barbacoa en Lechuga
+Vertical 9:16 photorealistic close-up overhead cooking shot of Barbacoa en Lechuga, warm natural morning kitchen light, steam rising, fresh ingredients on rustic wooden table, home-cooked authentic Mexican style, shallow depth of field, handheld realistic smartphone UGC aesthetic, no text.
+
+## 06_bistec_mexicana — Bistec a la Mexicana
+Vertical 9:16 photorealistic close-up overhead cooking shot of Bistec a la Mexicana, warm natural morning kitchen light, steam rising, fresh ingredients on rustic wooden table, home-cooked authentic Mexican style, shallow depth of field, handheld realistic smartphone UGC aesthetic, no text.
+
+## 07_calabacitas_puerco — Calabacitas con Puerco
+Vertical 9:16 photorealistic close-up overhead cooking shot of Calabacitas con Puerco, warm natural morning kitchen light, steam rising, fresh ingredients on rustic wooden table, home-cooked authentic Mexican style, shallow depth of field, handheld realistic smartphone UGC aesthetic, no text.
+
+## 08_caldo_tlalpeno — Caldo Tlalpeño
+Vertical 9:16 photorealistic close-up overhead cooking shot of Caldo Tlalpeño, warm natural morning kitchen light, steam rising, fresh ingredients on rustic wooden table, home-cooked authentic Mexican style, shallow depth of field, handheld realistic smartphone UGC aesthetic, no text.
+
+## 09_camarones_ajo — Camarones al Mojo de Ajo
+Vertical 9:16 photorealistic close-up overhead cooking shot of Camarones al Mojo de Ajo, warm natural morning kitchen light, steam rising, fresh ingredients on rustic wooden table, home-cooked authentic Mexican style, shallow depth of field, handheld realistic smartphone UGC aesthetic, no text.
+
+## 10_carne_asada_cebollitas — Carne Asada con Cebollitas
+Vertical 9:16 photorealistic close-up overhead cooking shot of Carne Asada con Cebollitas, warm natural morning kitchen light, steam rising, fresh ingredients on rustic wooden table, home-cooked authentic Mexican style, shallow depth of field, handheld realistic smartphone UGC aesthetic, no text.

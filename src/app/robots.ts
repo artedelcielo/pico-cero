@@ -1,4 +1,5 @@
 import { MetadataRoute } from 'next';
+import { OFFER_CONFIG } from '@/config/offer';
 
 export default function robots(): MetadataRoute.Robots {
   return {
@@ -8,11 +9,7 @@ export default function robots(): MetadataRoute.Robots {
         allow: '/',
         disallow: ['/api/', '/_next/', '/private/'],
       },
-      {
-        userAgent: 'Mediapartners-Google',
-        allow: '/',
-      }
     ],
-    sitemap: 'https://picocero.lat/sitemap.xml',
+    sitemap: `${OFFER_CONFIG.siteUrl}/sitemap.xml`,
   };
 }

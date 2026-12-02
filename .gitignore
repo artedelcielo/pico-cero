@@ -39,3 +39,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# video-factory local media blobs
+video-factory/audio_input/*
+video-factory/clips_input/*
+video-factory/music_input/*
+video-factory/output_videos/*
+!video-factory/*/.gitkeep

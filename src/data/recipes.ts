@@ -4,9 +4,9 @@ export const CATEGORIES = [
   { id: 'comidas-saladas', name: 'Almuerzos Ricos', icon: Utensils, color: 'text-emerald-400' },
   { id: 'panaderia-y-panques', name: 'Panadería y Panqués', icon: IceCream, color: 'text-amber-400' },
   { id: 'postres-sin-culpa', name: 'Postres sin Culpa', icon: ChefHat, color: 'text-pink-400' },
-  { id: 'licuados-y-bebidas', name: 'Bebidas Élite', icon: Zap, color: 'text-cyan-400' },
-  { id: 'desayunos', name: 'Desayunos Élite', icon: Utensils, color: 'text-amber-500' },
-  { id: 'maestria-mexicana', name: 'Recetas Mexicanas Plus', icon: Flame, color: 'text-orange-500' },
+  { id: 'licuados-y-bebidas', name: 'Bebidas y Licuados', icon: Zap, color: 'text-cyan-400' },
+  { id: 'desayunos', name: 'Desayunos Prácticos', icon: Utensils, color: 'text-amber-500' },
+  { id: 'maestria-mexicana', name: 'Cocina Mexicana', icon: Flame, color: 'text-orange-500' },
 ];
 
 export const ALL_RECIPES = [

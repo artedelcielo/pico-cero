@@ -4,77 +4,66 @@ import React from 'react';
 import { Baby, Zap, ShieldCheck } from 'lucide-react';
 
 const intents = [
-  { 
-    title: "Diabetes Tipo 1", 
-    desc: "Energía estable y control absoluto.",
+  {
+    title: 'Diabetes Tipo 1',
+    desc: 'Energía estable y control diario en cada comida.',
     icon: <Zap className="w-6 h-6" />,
-    link: "/articulos/control-maestro-tipo-1", 
-    image: "/images/tipo1_hero.png",
-    color: 'border-transparent'
+    link: '/articulos/control-maestro-tipo-1',
+    image: '/images/tipo1_hero.png',
   },
-  { 
-    title: "Diabetes Tipo 2", 
-    desc: "Tu camino a la libertad metabólica.",
+  {
+    title: 'Diabetes Tipo 2',
+    desc: 'Comida rica de casa que ayuda a cuidar tu glucosa.',
     icon: <ShieldCheck className="w-6 h-6" />,
-    link: "/articulos/solucion-tipo-2", 
-    image: "/images/tipo2_hero.png",
-    color: 'border-transparent'
+    link: '/articulos/solucion-tipo-2',
+    image: '/images/tipo2_hero.png',
   },
-  { 
-    title: "Maternidad Élite", 
-    desc: "Nutrición inteligente para tu bebé.",
+  {
+    title: 'Embarazo y Gestacional',
+    desc: 'Opciones nutritivas para cuidar a mamá y bebé.',
     icon: <Baby className="w-6 h-6" />,
-    link: "/articulos/diabetes-gestacional-guia", 
-    image: "/images/gestational_hero.png",
-    color: 'border-transparent'
-  }
+    link: '/articulos/diabetes-gestacional-guia',
+    image: '/images/gestational_hero.png',
+  },
 ];
 
 export default function IntentNavigator() {
   return (
-    <section className="w-full max-w-7xl mx-auto px-4 py-16">
-      <div className="flex flex-col mb-12 items-center text-center">
-        <h2 className="text-xs font-black uppercase tracking-[0.5em] text-primary/40 mb-4 italic">
-          Personalización por Intención
+    <section className="w-full max-w-7xl mx-auto px-4 py-12">
+      <div className="flex flex-col mb-10 items-center text-center">
+        <h2 className="text-xs font-black uppercase tracking-[0.35em] text-primary mb-3">
+          Guías por Situación
         </h2>
-        <h3 className="text-4xl md:text-6xl font-outfit font-black tracking-tighter uppercase italic">
-          ¿Qué vamos a <span className="diamond-gradient-text">Cuidar Hoy?</span>
+        <h3 className="text-3xl md:text-5xl font-outfit font-black tracking-tighter uppercase italic text-white">
+          ¿Qué necesitas <span className="diamond-gradient-text">cuidar hoy?</span>
         </h3>
       </div>
-      
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-        {intents.map((intent, idx) => (
-          <a 
-            key={idx}
+
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        {intents.map((intent) => (
+          <a
+            key={intent.title}
             href={intent.link}
-            className={`group relative h-[320px] md:h-[450px] rounded-[3rem] md:rounded-[3.5rem] overflow-hidden border ${intent.color} bg-slate-900/40 hover:scale-[1.02] transition-all duration-500 shadow-2xl elite-glint`}
+            className="group relative h-[280px] md:h-[380px] rounded-[2.5rem] overflow-hidden border border-white/10 bg-slate-900/50 hover:scale-[1.02] transition-all duration-500 shadow-2xl"
           >
-            {/* Background Image with Overlay */}
-            <div 
-              className="absolute inset-0 bg-cover bg-center grayscale group-hover:grayscale-0 transition-all duration-700 opacity-30 group-hover:opacity-60 scale-110 group-hover:scale-100"
+            <div
+              className="absolute inset-0 bg-cover bg-center opacity-35 group-hover:opacity-60 transition-all duration-700 scale-105 group-hover:scale-100"
               style={{ backgroundImage: `url(${intent.image})` }}
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent" />
-            
-            {/* Content */}
-            <div className="absolute inset-0 p-6 md:p-10 flex flex-col justify-end items-center text-center">
-              <div className="w-16 h-16 rounded-[2rem] bg-white/5 backdrop-blur-md border border-white/10 flex items-center justify-center text-primary mb-6 group-hover:scale-110 group-hover:bg-primary group-hover:text-background transition-all shadow-xl">
+            <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/35 to-transparent" />
+
+            <div className="absolute inset-0 p-6 md:p-8 flex flex-col justify-end items-center text-center">
+              <div className="w-14 h-14 rounded-2xl bg-white/10 backdrop-blur-md border border-white/10 flex items-center justify-center text-primary mb-4 group-hover:bg-primary group-hover:text-background transition-all">
                 {intent.icon}
               </div>
-              <h4 className="text-3xl font-black font-outfit uppercase italic leading-none mb-4 text-white">
+              <h4 className="text-2xl font-black font-outfit uppercase italic leading-none mb-2 text-white">
                 {intent.title}
               </h4>
-              <p className="text-[10px] font-black text-slate-400 uppercase tracking-[0.2em] group-hover:text-white transition-colors">
-                {intent.desc}
-              </p>
+              <p className="text-xs font-medium text-slate-300">{intent.desc}</p>
             </div>
-
-            {/* Subtle Inner Shadow on Hover (No lines) */}
-            <div className="absolute inset-0 group-hover:bg-primary/5 transition-all pointer-events-none rounded-[3.5rem]" />
           </a>
         ))}
       </div>
     </section>
   );
 }
-

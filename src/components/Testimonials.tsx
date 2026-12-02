@@ -1,104 +1,79 @@
-import { Star, CheckCircle2 } from "lucide-react";
+import { Star } from "lucide-react";
 
 const TESTIMONIALS = [
   {
     name: "Carmen R.",
     location: "CDMX, México",
-    text: "Pensé que nunca volvería a comer postres ricos. Las recetas son fáciles y mi esposo (que tiene Tipo 2) está feliz y sus niveles están mejores que nunca.",
+    text: "Pensé que nunca volvería a comer postres ricos. Las recetas son fáciles y mi esposo está feliz porque ya no siente que vive a dieta aburrida.",
     rating: 5,
-    tag: "Diabetes Tipo 2"
+    tag: "Cocina Familiar",
   },
   {
     name: "Juan Carlos P.",
-    location: "Miami, EEUU",
-    text: "El libro vale cada centavo. La guía de qué comer antes de salir a caminar me cambió la vida. Ya no tengo esos picos de azúcar que me daban tanto miedo.",
-    rating: 4,
-    tag: "Diabetes Tipo 1"
+    location: "Monterrey, México",
+    text: "Me gustó que son ingredientes normales que encuentras en cualquier mercado. Ya no batallo cada mañana pensando qué desayunar.",
+    rating: 5,
+    tag: "Desayunos Prácticos",
   },
   {
     name: "María Elena S.",
     location: "Bogotá, Colombia",
-    text: "Durante mi embarazo me diagnosticaron diabetes gestacional y estaba aterrada. Gracias a PicoCero aprendí a cuidarme y mi bebé nació perfecto.",
+    text: "Durante mi embarazo tuve que cuidar mucho el azúcar y tener ideas rápidas y ricas me quitó un enorme peso de encima.",
     rating: 5,
-    tag: "Gestacional"
+    tag: "Embarazo Saludable",
   },
   {
     name: "Roberto L.",
-    location: "Buenos Aires, Argentina",
-    text: "Soy muy exigente con la comida y estas recetas son de nivel gourmet. No se siente que sea 'dieta', se siente que estás optimizando mi nutrición a nivel superior.",
-    rating: 4,
-    tag: "Salud Total"
-  }
+    location: "Guadalajara, México",
+    text: "Los chilaquiles adaptados y los panes sin trigo fueron mi salvación. Se cocina rápido y toda la familia come lo mismo.",
+    rating: 5,
+    tag: "Comida Mexicana",
+  },
 ];
 
 export default function Testimonials() {
   return (
-    <section className="py-24 relative overflow-hidden">
+    <section className="py-16 md:py-24 relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4">
-        <div className="text-center mb-20">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-500/10 text-amber-500 text-[10px] font-black uppercase tracking-[0.3em] mb-6 border border-amber-500/20">
-            <Star className="w-3 h-3 fill-amber-500" /> Confianza de la Comunidad
+        <div className="text-center mb-14">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-500/10 text-amber-400 text-[10px] font-black uppercase tracking-[0.25em] mb-5 border border-amber-500/20">
+            <Star className="w-3 h-3 fill-amber-400" /> Opiniones de Familias
           </div>
-          <h2 className="text-5xl md:text-7xl font-outfit font-black mb-6 italic tracking-tighter">
-            Resultados de <span className="text-primary italic">Optimización Real</span>
+          <h2 className="text-3xl md:text-6xl font-outfit font-black italic uppercase tracking-tighter text-white mb-4">
+            Lo que dicen en <span className="diamond-gradient-text">casa</span>
           </h2>
-          <div className="flex items-center justify-center gap-2 mb-4">
-             <div className="flex gap-1">
-                {[...Array(4)].map((_, i) => (
-                   <Star key={i} className="w-6 h-6 text-amber-500 fill-amber-500" />
-                ))}
-                <div className="relative">
-                   <Star className="w-6 h-6 text-amber-500/20" />
-                   <div className="absolute inset-0 overflow-hidden w-[50%]">
-                      <Star className="w-6 h-6 text-amber-500 fill-amber-500" />
-                   </div>
-                </div>
-             </div>
-             <span className="font-outfit font-black text-2xl ml-4">4.5 / 5.0</span>
-          </div>
-          <p className="text-slate-500 text-lg font-medium max-w-xl mx-auto">
-            Más de 5,000 personas en toda Latinoamérica han vuelto a disfrutar de la mesa sin miedo.
+          <p className="text-slate-400 text-base md:text-lg max-w-2xl mx-auto">
+            Recetas pensadas para gente real que quiere disfrutar la mesa sin descuidar su bienestar.
           </p>
         </div>
 
-        <div className="grid grid-cols-2 gap-3 md:gap-8">
-          {TESTIMONIALS.map((t, idx) => (
-            <div key={idx} className="glass-card p-4 md:p-10 rounded-2xl md:rounded-[2.5rem] bg-white/2 border border-white/5 hover:border-primary/30 transition-all group relative overflow-hidden">
-               <div className="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-full -translate-y-16 translate-x-16 blur-3xl pointer-events-none group-hover:bg-primary/10 transition-all" />
-               
-               <div className="flex items-center gap-1 mb-6">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} className={`w-3.5 h-3.5 ${i < t.rating ? 'text-amber-500 fill-amber-500' : 'text-slate-700'}`} />
-                ))}
-               </div>
-
-               <p className="text-slate-300 text-base leading-relaxed mb-8 font-medium italic">
-                "{t.text}"
-               </p>
-
-               <div className="mt-auto border-t border-white/5 pt-8">
-                  <div className="flex items-center justify-between mb-2">
-                    <h4 className="font-outfit font-black text-lg text-white group-hover:text-primary transition-colors">{t.name}</h4>
-                    <CheckCircle2 className="w-4 h-4 text-emerald-500" />
-                  </div>
-                  <div className="flex flex-col gap-1">
-                    <span className="text-[10px] font-black uppercase tracking-widest text-slate-500">{t.location}</span>
-                    <span className="text-[9px] font-black uppercase tracking-widest text-primary/60">{t.tag}</span>
-                  </div>
-               </div>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          {TESTIMONIALS.map((item) => (
+            <div
+              key={item.name}
+              className="glass-card p-6 md:p-8 rounded-3xl bg-white/[0.02] border border-white/10 flex flex-col justify-between gap-6"
+            >
+              <div>
+                <div className="flex items-center gap-1 mb-4">
+                  {[...Array(item.rating)].map((_, i) => (
+                    <Star key={i} className="w-3.5 h-3.5 text-amber-400 fill-amber-400" />
+                  ))}
+                </div>
+                <p className="text-slate-300 text-sm leading-relaxed">
+                  &ldquo;{item.text}&rdquo;
+                </p>
+              </div>
+              <div className="border-t border-white/10 pt-4">
+                <h4 className="font-outfit font-black text-base text-white">{item.name}</h4>
+                <p className="text-[11px] font-bold text-slate-400">{item.location}</p>
+                <span className="inline-block mt-1 text-[10px] font-black uppercase tracking-wider text-primary">
+                  {item.tag}
+                </span>
+              </div>
             </div>
           ))}
-        </div>
-
-        <div className="mt-20 text-center">
-            <div className="inline-block glass-card px-8 py-4 rounded-2xl border-white/5 bg-slate-900/40">
-                <p className="text-xs font-black uppercase tracking-widest text-slate-500">
-                    Sello de Calidad Hotmart <span className="text-emerald-500 ml-2">✓ Verificado</span>
-                </p>
-            </div>
         </div>
       </div>
     </section>
   );
 }
-

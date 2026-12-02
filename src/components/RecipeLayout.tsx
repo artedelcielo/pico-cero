@@ -1,13 +1,26 @@
 'use client';
 
 import React, { useState, useEffect } from 'react';
-import { Clock, Users, ChefHat, Sparkles, Star, ChevronLeft, ArrowRight, ShieldCheck, Activity, HeartPulse, Zap } from 'lucide-react';
+import {
+  Clock,
+  Users,
+  ChefHat,
+  Sparkles,
+  ChevronLeft,
+  ArrowRight,
+  ShieldCheck,
+  Activity,
+  HeartPulse,
+  Zap,
+  MessageCircle,
+} from 'lucide-react';
 import Image from 'next/image';
-import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import { motion, AnimatePresence } from 'framer-motion';
 import Script from 'next/script';
 import SmartBookCTA from './SmartBookCTA';
 import CheckoutLink from './CheckoutLink';
+import { OFFER_CONFIG, buildWhatsAppUrl, trackEvent } from '@/config/offer';
 
 interface RecipeLayoutProps {
   title: string;
@@ -40,82 +53,80 @@ export default function RecipeLayout({
   proTip,
   chefSecrets,
   variations,
-  children
+  children,
 }: RecipeLayoutProps) {
   const [showSticky, setShowSticky] = useState(false);
+  const pathname = usePathname();
   const finalSteps = steps || instructions || [];
 
   useEffect(() => {
     const handleScroll = () => {
-      // Mostrar el CTA flotante después de que el usuario haya pasado el hero (60vh)
       setShowSticky(window.scrollY > 400);
     };
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
-  const recipeUrl = `https://picocero.lat/recetas/${category}/${title.toLowerCase().replace(/ /g, '-')}`;
-  
+
+  const recipeUrl = `${OFFER_CONFIG.siteUrl}${pathname || `/recetas/${category}`}`;
+  const waUrl = buildWhatsAppUrl(
+    `Hola PicoCero, acabo de ver la receta "${title}" y quiero recibir gratis la Guía de 7 Desayunos y Cenas sin Picos.`
+  );
+
   const jsonLd = {
-    "@context": "https://schema.org/",
-    "@graph": [
+    '@context': 'https://schema.org/',
+    '@graph': [
       {
-        "@type": "Recipe",
-        "name": title,
-        "image": [`https://picocero.lat${image}`],
-        "description": description,
-        "keywords": `diabetes, keto, saludable, receta, ${category}, picocero`,
-        "author": {
-          "@type": "Organization",
-          "name": "PicoCero™"
+        '@type': 'Recipe',
+        name: title,
+        image: [`${OFFER_CONFIG.siteUrl}${image}`],
+        description,
+        keywords: `diabetes, bajo indice glucemico, saludable, receta, ${category}, picocero`,
+        author: {
+          '@type': 'Organization',
+          name: 'PicoCero',
         },
-        "prepTime": "PT15M", 
-        "cookTime": "PT20M",
-        "totalTime": (time && time.includes('min')) ? `PT${time.replace(/[^0-9]/g, '')}M` : "PT35M",
-        "recipeYield": servings,
-        "recipeCategory": category,
-        "recipeCuisine": "Saludable / Fit",
-        "nutrition": {
-          "@type": "NutritionInformation",
-          "calories": (category && category.includes('postres')) ? "180 kcal" : "320 kcal"
-        },
-        "recipeIngredient": ingredients,
-        "recipeInstructions": finalSteps.map((step, index) => ({
-          "@type": "HowToStep",
-          "name": `Paso ${index + 1}`,
-          "text": step,
-          "url": `${recipeUrl}#step${index + 1}`
-        }))
+        totalTime: time && time.includes('min') ? `PT${time.replace(/[^0-9]/g, '')}M` : 'PT25M',
+        recipeYield: servings,
+        recipeCategory: category,
+        recipeCuisine: 'Casera / Saludable',
+        recipeIngredient: ingredients,
+        recipeInstructions: finalSteps.map((step, index) => ({
+          '@type': 'HowToStep',
+          name: `Paso ${index + 1}`,
+          text: step,
+          url: `${recipeUrl}#step${index + 1}`,
+        })),
       },
       {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
+        '@type': 'BreadcrumbList',
+        itemListElement: [
           {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Inicio",
-            "item": "https://picocero.lat"
+            '@type': 'ListItem',
+            position: 1,
+            name: 'Inicio',
+            item: OFFER_CONFIG.siteUrl,
           },
           {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Recetas",
-            "item": "https://picocero.lat/recetas"
+            '@type': 'ListItem',
+            position: 2,
+            name: 'Recetas',
+            item: `${OFFER_CONFIG.siteUrl}/recetas`,
           },
           {
-            "@type": "ListItem",
-            "position": 3,
-            "name": category,
-            "item": `https://picocero.lat/recetas?cat=${category}`
+            '@type': 'ListItem',
+            position: 3,
+            name: category,
+            item: `${OFFER_CONFIG.siteUrl}/recetas?cat=${category}`,
           },
           {
-            "@type": "ListItem",
-            "position": 4,
-            "name": title,
-            "item": recipeUrl
-          }
-        ]
-      }
-    ]
+            '@type': 'ListItem',
+            position: 4,
+            name: title,
+            item: recipeUrl,
+          },
+        ],
+      },
+    ],
   };
 
   return (
@@ -125,39 +136,35 @@ export default function RecipeLayout({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
+
       {/* Hero Recipe Header */}
-      <section className="relative h-[60vh] md:h-[70vh] w-full overflow-hidden">
-        <Image 
-          src={image} 
-          alt={`Receta saludable de ${title} para personas con diabetes - PicoCero™`}
+      <section className="relative h-[56vh] md:h-[65vh] w-full overflow-hidden">
+        <Image
+          src={image}
+          alt={`Receta saludable de ${title} - PicoCero`}
           fill
-          className="object-cover scale-105 hover:scale-100 transition-transform duration-[3s] ease-out text-transparent"
+          className="object-cover"
           priority
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent" />
-        
+        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent" />
+
         <div className="absolute bottom-0 left-0 w-full p-4 md:p-12">
           <div className="max-w-4xl mx-auto">
-            <button 
+            <button
               onClick={() => window.history.back()}
-              className="inline-flex items-center gap-3 group/back mb-10 px-6 py-3 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-xl text-white/40 hover:text-primary hover:bg-white/10 hover:border-primary/30 transition-all duration-500 shadow-xl"
+              className="inline-flex items-center gap-3 group/back mb-8 px-5 py-2.5 rounded-2xl bg-white/10 border border-white/15 backdrop-blur-xl text-white/80 hover:text-primary transition-all cursor-pointer"
             >
-              <div className="p-2 rounded-lg bg-white/5 group-hover/back:bg-primary/20 group-hover/back:text-primary transition-colors">
-                <ChevronLeft className="w-5 h-5" />
-              </div>
-              <div className="flex flex-col items-start leading-none uppercase tracking-[0.2em] text-[10px] font-black">
-                <span className="opacity-50 text-[8px] mb-1">Navegación</span>
-                EXPLORAR RECETARIOS
-              </div>
+              <ChevronLeft className="w-4 h-4" />
+              <span className="uppercase tracking-widest text-[10px] font-black">Volver al Recetario</span>
             </button>
 
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/20 border border-primary/20 text-primary text-[10px] font-black uppercase tracking-widest mb-6 backdrop-blur-md">
+            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/20 border border-primary/30 text-primary text-[10px] font-black uppercase tracking-widest mb-4 backdrop-blur-md">
               <Sparkles className="w-3 h-3 fill-primary" /> {category}
             </div>
-            <h1 className="text-4xl md:text-7xl font-outfit font-black tracking-tighter mb-6 uppercase leading-[1] text-white drop-shadow-2xl">
+            <h1 className="text-3xl md:text-6xl font-outfit font-black tracking-tighter mb-4 uppercase leading-[1.05] text-white">
               {title}
             </h1>
-            <p className="text-slate-300 text-xl md:text-2xl leading-relaxed max-w-2xl font-medium">
+            <p className="text-slate-200 text-lg md:text-xl leading-relaxed max-w-2xl font-medium">
               {description}
             </p>
           </div>
@@ -165,173 +172,150 @@ export default function RecipeLayout({
       </section>
 
       {/* Recipe Body */}
-      <div className="max-w-7xl mx-auto px-4 mt-12 grid grid-cols-1 lg:grid-cols-12 gap-16">
-        
-        {/* Left: Ingredients & Info */}
-        <aside className="lg:col-span-4 space-y-12">
-          {/* Stats Card - ELITE 4-COLUMN VERSION */}
-          <div className="glass-card p-6 md:p-8 rounded-[2.5rem] bg-white/2 border-white/5 grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-0 items-center">
-            <div className="text-center px-2">
-              <Clock className="w-5 h-5 text-primary mx-auto mb-2" />
-              <span className="block text-[8px] font-black text-slate-500 uppercase tracking-widest leading-none mb-1">Tiempo</span>
+      <div className="max-w-7xl mx-auto px-4 mt-12 grid grid-cols-1 lg:grid-cols-12 gap-12">
+        {/* Left: Ingredients & CTA */}
+        <aside className="lg:col-span-4 space-y-8">
+          <div className="glass-card p-6 rounded-3xl bg-white/[0.03] border-white/10 grid grid-cols-2 md:grid-cols-4 gap-4 items-center">
+            <div className="text-center">
+              <Clock className="w-5 h-5 text-primary mx-auto mb-1" />
+              <span className="block text-[9px] font-black text-slate-400 uppercase">Tiempo</span>
               <span className="text-white font-bold text-sm">{time}</span>
             </div>
-            <div className="hidden md:block w-px h-10 bg-white/10" />
-            <div className="text-center px-2">
-              <Users className="w-5 h-5 text-primary mx-auto mb-2" />
-              <span className="block text-[8px] font-black text-slate-500 uppercase tracking-widest leading-none mb-1">Porciones</span>
+            <div className="text-center">
+              <Users className="w-5 h-5 text-primary mx-auto mb-1" />
+              <span className="block text-[9px] font-black text-slate-400 uppercase">Porciones</span>
               <span className="text-white font-bold text-sm">{servings}</span>
             </div>
-            <div className="hidden md:block w-px h-10 bg-white/10" />
-            <div className="text-center px-2">
-              <ChefHat className="w-5 h-5 text-primary mx-auto mb-2" />
-              <span className="block text-[8px] font-black text-slate-500 uppercase tracking-widest leading-none mb-1">Dificultad</span>
+            <div className="text-center">
+              <ChefHat className="w-5 h-5 text-primary mx-auto mb-1" />
+              <span className="block text-[9px] font-black text-slate-400 uppercase">Nivel</span>
               <span className="text-white font-bold text-sm">{difficulty}</span>
             </div>
-            <div className="hidden md:block w-px h-10 bg-white/10" />
-            <div className="text-center px-2 relative group">
-              <Activity className="w-5 h-5 text-emerald-400 mx-auto mb-2 animate-pulse" />
-              <span className="block text-[8px] font-black text-slate-500 uppercase tracking-widest leading-none mb-1">Glico-Sim</span>
-              <div className="flex items-center justify-center gap-1">
-                <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 shadow-[0_0_10px_#10b981]" />
-                <span className="text-emerald-400 font-black italic text-sm">ESTABLE</span>
-              </div>
-              
-              {/* Tooltip Secreta */}
-              <div className="absolute -top-12 left-1/2 -translate-x-1/2 bg-slate-900 border border-white/10 px-3 py-1 rounded-lg text-[8px] font-bold text-white opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none z-50">
-                Impacto metabólico reducido al mínimo
-              </div>
+            <div className="text-center">
+              <Activity className="w-5 h-5 text-emerald-400 mx-auto mb-1" />
+              <span className="block text-[9px] font-black text-slate-400 uppercase">Impacto</span>
+              <span className="text-emerald-400 font-black text-xs uppercase">Bajo</span>
             </div>
           </div>
 
-          {/* Medical Authority Ribbon */}
-          <div className="glass-card p-8 rounded-[2.5rem] border-primary/20 bg-primary/5 space-y-6 relative overflow-hidden">
-            <div className="absolute top-0 right-0 w-32 h-32 bg-primary/10 rounded-full blur-3xl" />
-            <h4 className="text-white font-black text-[10px] uppercase tracking-[0.3em] flex items-center gap-2 mb-4">
-              <ShieldCheck className="w-4 h-4 text-primary" /> Análisis de Autoridad
+          <div className="glass-card p-6 rounded-3xl border-primary/20 bg-primary/5 space-y-4">
+            <h4 className="text-white font-black text-xs uppercase tracking-widest flex items-center gap-2">
+              <ShieldCheck className="w-4 h-4 text-primary" /> Enfoque de la Receta
             </h4>
-            
-            <div className="space-y-4">
-              <div className="flex items-center justify-between group">
-                <div className="flex items-center gap-3">
-                  <Activity className="w-4 h-4 text-primary" />
-                  <span className="text-xs font-black uppercase tracking-widest text-slate-400 group-hover:text-white transition-colors">Impacto Glucémico</span>
-                </div>
-                <span className="text-[10px] font-black uppercase tracking-widest px-3 py-1 rounded-full bg-primary/20 text-primary border border-primary/30">Muy Bajo</span>
-              </div>
-              
-              <div className="flex items-center justify-between group">
-                <div className="flex items-center gap-3">
-                  <HeartPulse className="w-4 h-4 text-primary" />
-                  <span className="text-xs font-black uppercase tracking-widest text-slate-400 group-hover:text-white transition-colors">Protocolo Validado</span>
-                </div>
-                <span className="text-[10px] font-black uppercase tracking-widest px-3 py-1 rounded-full bg-[#d4af37]/20 text-[#d4af37] border border-[#d4af37]/30">Verificado</span>
-              </div>
+            <div className="flex items-center justify-between text-xs">
+              <span className="text-slate-300 font-semibold flex items-center gap-2">
+                <HeartPulse className="w-4 h-4 text-primary" /> Carga Glucémica
+              </span>
+              <span className="px-3 py-1 rounded-full bg-primary/20 text-primary font-black uppercase text-[10px]">
+                Baja
+              </span>
             </div>
-            
-            <p className="text-[9px] font-bold text-slate-500 italic leading-relaxed pt-2 border-t border-white/5">
-              * Datos basados en el estándar de oro de la nutrición para control de picos.
+            <p className="text-[11px] text-slate-400 leading-relaxed">
+              Combina proteína y fibra para evitar picos bruscos. Si tienes tratamiento médico, sigue siempre las porciones indicadas por tu especialista.
             </p>
           </div>
 
           <div>
-            <h3 className="text-2xl font-outfit font-black italic uppercase tracking-tight mb-8 text-primary">Arsenal de <span className="text-white">Salud</span></h3>
-            <ul className="space-y-4">
+            <h3 className="text-2xl font-outfit font-black italic uppercase tracking-tight mb-5 text-primary">
+              Ingredientes <span className="text-white">(puedes copiarlos)</span>
+            </h3>
+            <ul className="space-y-3 select-text">
               {ingredients.map((ing, i) => (
-                <li key={i} className="flex items-start gap-4 p-4 rounded-2xl bg-white/5 border border-white/5 hover:bg-white/10 transition-colors group">
-                  <div className="w-6 h-6 rounded-full border-2 border-primary/30 group-hover:border-primary transition-colors flex-shrink-0 mt-0.5" />
-                  <span className="text-slate-300 font-medium">{ing}</span>
+                <li
+                  key={i}
+                  className="flex items-start gap-3 p-3.5 rounded-2xl bg-white/[0.04] border border-white/10"
+                >
+                  <div className="w-2 h-2 rounded-full bg-primary mt-2 shrink-0" />
+                  <span className="text-slate-200 font-medium text-sm">{ing}</span>
                 </li>
               ))}
             </ul>
           </div>
 
-          {/* Gancho de Venta Hotmart (Elite) */}
-          <div className="glass-card p-8 rounded-[2.5rem] bg-gradient-to-br from-[#d4af37]/20 to-slate-900 border border-[#d4af37]/30 relative overflow-hidden group shadow-[0_20px_40px_rgba(212,175,55,0.1)]">
-            <Sparkles className="absolute -top-6 -right-6 w-32 h-32 text-[#d4af37]/10 group-hover:rotate-12 transition-all duration-700" />
-            <h4 className="text-[#d4af37] font-black text-[10px] uppercase tracking-[0.4em] mb-4 flex items-center gap-2">
-              <Star className="w-4 h-4 fill-[#d4af37]" /> Recomendación del Chef
+          {/* CTA de Conversión Lateral */}
+          <div className="glass-card p-6 rounded-3xl bg-gradient-to-br from-[#d4af37]/20 to-slate-900 border border-[#d4af37]/30 space-y-4">
+            <h4 className="text-[#d4af37] font-black text-xs uppercase tracking-widest">
+              Pack Completo (${OFFER_CONFIG.currentPriceUsd} USD)
             </h4>
-            <p className="text-white font-black text-lg leading-tight mb-4 italic uppercase tracking-tighter">
-              ¿Quieres dominar <br /> el control total?
+            <p className="text-white font-black text-lg leading-tight italic uppercase">
+              ¿Quieres 200 recetas + 5 bonos en tu celular?
             </p>
-            <p className="text-slate-400 text-xs font-medium mb-6 leading-relaxed">
-              He preparado un <span className="text-white">Recetario Maestro con 200+ platos</span> diseñados para que tu azúcar no suba ni un miligramo.
+            <p className="text-slate-300 text-xs leading-relaxed">
+              Incluye desayunos, almuerzos, panes sin trigo, postres y jugoterapia práctica con garantía de 7 días.
             </p>
-            <CheckoutLink className="w-full bg-[#d4af37] text-background py-4 rounded-2xl font-black text-[10px] uppercase tracking-widest flex items-center justify-center gap-2 hover:scale-[1.05] transition-all shadow-xl">
-              VER EL RECETARIO <ArrowRight className="w-4 h-4" />
+            <CheckoutLink
+              source="recipe_sidebar"
+              className="w-full bg-[#d4af37] text-background py-3.5 px-4 rounded-xl font-black text-xs uppercase tracking-wider flex items-center justify-center gap-2 hover:brightness-110 transition-all"
+            >
+              VER PACK COMPLETO <ArrowRight className="w-4 h-4" />
             </CheckoutLink>
+            <a
+              href={waUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => trackEvent('whatsapp_lead_click', { location: 'recipe_sidebar' })}
+              className="w-full py-3 px-4 rounded-xl bg-[#25D366]/15 border border-[#25D366]/35 text-emerald-300 font-bold text-xs flex items-center justify-center gap-2 hover:bg-[#25D366]/25 transition-all"
+            >
+              <MessageCircle className="w-4 h-4 text-[#25D366]" /> Pedir Guía Gratis por WhatsApp
+            </a>
           </div>
 
           {proTip && (
-            <div className="bg-amber-500/10 border border-amber-500/20 p-8 rounded-[2.5rem] relative overflow-hidden group">
-              <Sparkles className="absolute -top-4 -right-4 w-24 h-24 text-amber-500/10 group-hover:scale-110 transition-transform" />
-              <h4 className="text-amber-500 font-black text-xs uppercase tracking-widest mb-4 flex items-center gap-2">
-                <Sparkles className="w-4 h-4 fill-amber-500" /> Ciencia de la Longevidad
+            <div className="bg-amber-500/10 border border-amber-500/20 p-6 rounded-3xl">
+              <h4 className="text-amber-400 font-black text-xs uppercase tracking-widest mb-2">
+                Consejo Práctico
               </h4>
-              <p className="text-amber-100/80 leading-relaxed font-medium italic">
-                "{proTip}"
-              </p>
+              <p className="text-amber-100/90 text-sm leading-relaxed">{proTip}</p>
             </div>
           )}
         </aside>
 
         {/* Right: Preparation */}
-        <main className="lg:col-span-8 space-y-16">
+        <main className="lg:col-span-8 space-y-12">
           <div>
-            <h3 className="text-4xl md:text-6xl font-outfit font-black italic uppercase tracking-tight mb-12 leading-[1.1]">
-              Tu Plan de Acción <br className="md:hidden" />
-              <span className="text-primary tracking-normal">de Precisión</span>
+            <h3 className="text-3xl md:text-5xl font-outfit font-black italic uppercase tracking-tight mb-8">
+              Preparación <span className="text-primary">Paso a Paso</span>
             </h3>
-            <div className="space-y-16">
+            <div className="space-y-8">
               {finalSteps.map((step, i) => (
-                <div key={i} className="flex gap-8 group">
-                  <div className="flex-shrink-0 w-16 h-16 rounded-[2rem] bg-slate-900 border border-white/5 flex items-center justify-center text-3xl font-outfit font-black italic text-primary/40 group-hover:text-primary group-hover:bg-primary/10 transition-all duration-500 shadow-2xl">
+                <div key={i} className="flex gap-5 items-start">
+                  <div className="flex-shrink-0 w-12 h-12 rounded-2xl bg-slate-900 border border-white/10 flex items-center justify-center text-xl font-outfit font-black italic text-primary">
                     {i + 1}
                   </div>
-                  <div className="pt-2 flex-1">
-                    <p className="text-slate-200 text-xl md:text-2xl leading-relaxed font-medium group-hover:text-white transition-colors">
-                      {step}
-                    </p>
-                  </div>
+                  <p className="text-slate-200 text-base md:text-xl leading-relaxed pt-1.5">{step}</p>
                 </div>
               ))}
             </div>
 
-            {/* Chef Secrets Section - NEW ELITE BLOCK */}
             {chefSecrets && chefSecrets.length > 0 && (
-              <div className="mt-20 p-10 rounded-[3rem] bg-gradient-to-br from-primary/10 via-background to-background border border-primary/20 relative overflow-hidden group">
-                <ChefHat className="absolute -bottom-6 -right-6 w-32 h-32 text-primary/5 group-hover:rotate-12 transition-transform duration-700" />
-                <h4 className="text-primary font-black text-xs uppercase tracking-[0.4em] mb-8 flex items-center gap-3">
-                  <ChefHat className="w-5 h-5" /> Secretos de la Alta Cocina
+              <div className="mt-12 p-8 rounded-3xl bg-primary/10 border border-primary/20">
+                <h4 className="text-primary font-black text-xs uppercase tracking-widest mb-5 flex items-center gap-2">
+                  <ChefHat className="w-4 h-4" /> Claves para que quede perfecta
                 </h4>
-                <div className="space-y-6">
+                <div className="space-y-4">
                   {chefSecrets.map((secret, i) => (
-                    <div key={i} className="flex gap-4 items-start">
-                      <div className="w-1.5 h-1.5 rounded-full bg-primary mt-2 shadow-[0_0_8px_#d4af37]" />
-                      <p className="text-slate-300 italic font-medium leading-relaxed">
-                        {secret}
-                      </p>
+                    <div key={i} className="flex gap-3 items-start">
+                      <div className="w-2 h-2 rounded-full bg-primary mt-2 shrink-0" />
+                      <p className="text-slate-200 text-sm leading-relaxed">{secret}</p>
                     </div>
                   ))}
                 </div>
               </div>
             )}
 
-            {/* Smart Alternatives - NEW ELITE BLOCK */}
             {variations && variations.length > 0 && (
-              <div className="mt-12 p-10 rounded-[3rem] bg-white/2 border border-white/5 relative overflow-hidden group">
-                <Zap className="absolute -bottom-6 -right-6 w-32 h-32 text-white/5 group-hover:scale-110 transition-transform duration-700" />
-                <h4 className="text-white font-black text-xs uppercase tracking-[0.4em] mb-8 flex items-center gap-3">
-                  <Zap className="w-5 h-5 text-emerald-400" /> Sustituciones Inteligentes
+              <div className="mt-8 p-8 rounded-3xl bg-white/[0.03] border border-white/10">
+                <h4 className="text-white font-black text-xs uppercase tracking-widest mb-5 flex items-center gap-2">
+                  <Zap className="w-4 h-4 text-emerald-400" /> Sustituciones Fáciles
                 </h4>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   {variations.map((variant, i) => (
-                    <div key={i} className="flex gap-4 items-center p-4 rounded-2xl bg-white/5 border border-white/5 hover:border-emerald-400/30 transition-all">
-                      <ArrowRight className="w-4 h-4 text-emerald-400" />
-                      <p className="text-slate-400 text-sm font-bold">
-                        {variant}
-                      </p>
+                    <div
+                      key={i}
+                      className="flex gap-3 items-center p-4 rounded-2xl bg-white/5 border border-white/5"
+                    >
+                      <ArrowRight className="w-4 h-4 text-emerald-400 shrink-0" />
+                      <p className="text-slate-300 text-sm font-medium">{variant}</p>
                     </div>
                   ))}
                 </div>
@@ -339,65 +323,33 @@ export default function RecipeLayout({
             )}
           </div>
 
-          {/* Sección de Autoridad y Control Metabólico (AdSense & Health Value) */}
-          <section className="mt-24 p-12 rounded-[3.5rem] bg-slate-900/50 border border-white/5 relative overflow-hidden">
-            <div className="absolute top-0 right-0 w-64 h-64 bg-primary/5 blur-[100px] rounded-full" />
-            
-            <div className="relative z-10 grid grid-cols-1 md:grid-cols-2 gap-12">
-              <div className="space-y-6">
-                <h4 className="text-white font-black text-xs uppercase tracking-[0.4em] flex items-center gap-3">
-                  <ShieldCheck className="w-5 h-5 text-emerald-400" /> Protocolo de Control
-                </h4>
-                <p className="text-slate-400 text-sm leading-relaxed">
-                  Esta receta de <span className="text-white font-bold">{title}</span> ha sido diseñada siguiendo el <strong>Protocolo PicoCero™</strong> de bajo impacto glucémico. Al priorizar ingredientes naturales y técnicas de cocción que preservan la integridad de los nutrientes, ayudamos a tu cuerpo a mantener niveles de azúcar estables sin sacrificar el sabor gourmet que mereces.
-                </p>
-                <div className="flex items-center gap-4 p-4 rounded-2xl bg-white/5">
-                  <Activity className="w-8 h-8 text-primary" />
-                  <div className="text-[10px] font-medium text-slate-500 italic">
-                    Recuerda que cada organismo es único. Monitorea siempre tus niveles post-prandiales.
-                  </div>
-                </div>
-              </div>
-
-              <div className="space-y-6">
-                <h4 className="text-white font-black text-xs uppercase tracking-[0.4em] flex items-center gap-3">
-                  <Star className="w-5 h-5 text-amber-500" /> Compromiso de Calidad
-                </h4>
-                <p className="text-slate-400 text-sm leading-relaxed">
-                  En <span className="text-white font-bold">PicoCero™</span>, nuestra misión es democratizar la salud metabólica. Cada plato es un paso hacia un estilo de vida donde la comida es medicina y el placer es una constante. Utilizamos sustituciones inteligentes validadas por la ciencia para reducir la carga de carbohidratos refinados.
-                </p>
-                <div className="flex items-center gap-3 text-xs font-black uppercase tracking-widest text-primary italic">
-                  <span>Sabor sin picos, vida sin límites</span>
-                </div>
-              </div>
-            </div>
-          </section>
-
-          {/* Call to Action Final (Elite Edition) */}
-          <SmartBookCTA />
+          <SmartBookCTA source="recipe_bottom" />
 
           {children}
         </main>
       </div>
-      {/* Floating CTA Móvil - Elite Conversión */}
+
+      {/* Floating CTA Móvil */}
       <AnimatePresence>
         {showSticky && (
-          <motion.div 
+          <motion.div
             initial={{ y: 100, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             exit={{ y: 100, opacity: 0 }}
-            className="fixed bottom-6 left-0 w-full px-4 z-[60] lg:hidden pointer-events-none"
+            className="fixed bottom-5 left-0 w-full px-4 z-[60] lg:hidden pointer-events-none"
           >
-            <CheckoutLink className="w-full pointer-events-auto bg-[#d4af37] text-background p-5 rounded-2xl flex items-center justify-between gap-4 font-black italic uppercase shadow-[0_20px_40px_rgba(212,175,55,0.4)] border-2 border-white/20 overflow-hidden active:scale-95 transition-all">
+            <CheckoutLink
+              source="recipe_sticky_mobile"
+              className="w-full pointer-events-auto bg-[#d4af37] text-background p-4 rounded-2xl flex items-center justify-between gap-4 font-black italic uppercase shadow-[0_15px_35px_rgba(212,175,55,0.4)] border border-white/20"
+            >
               <div className="flex flex-col items-start leading-none">
-                <span className="text-[8px] opacity-70 mb-1">ACCESO INMEDIATO</span>
-                <span className="text-sm">RECLAMAR 200 RECETAS</span>
+                <span className="text-[9px] opacity-80 mb-1">PACK 200 RECETAS + 5 BONOS</span>
+                <span className="text-sm">ACCESO INMEDIATO</span>
               </div>
-              <div className="flex items-center gap-2 bg-background/10 py-2 px-4 rounded-xl">
-                <span className="text-xs">$16.99</span>
+              <div className="flex items-center gap-2 bg-background/15 py-2 px-3.5 rounded-xl">
+                <span className="text-xs">${OFFER_CONFIG.currentPriceUsd}</span>
                 <ArrowRight className="w-4 h-4" />
               </div>
-              <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent -translate-x-full animate-shine" />
             </CheckoutLink>
           </motion.div>
         )}
@@ -405,4 +357,3 @@ export default function RecipeLayout({
     </article>
   );
 }
-
