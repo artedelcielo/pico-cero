@@ -5,7 +5,7 @@
  */
 export const OFFER_CONFIG = {
   siteUrl: "https://www.picocero.lat",
-  productName: "Sistema Antojos Reales Sin Picos (50 Recetas + 3 Bonos)",
+  productName: "Sistema Antojos Reales Sin Picos (50 Recetas + 2 Bonos)",
   // Pega aquí tu link de Productor Hotmart o Mercado Pago en Vercel (.env) o reemplaza el string cuando lo des de alta:
   hotmartCheckoutUrl: process.env.NEXT_PUBLIC_HOTMART_CHECKOUT_URL || "",
   mercadoPagoUrl: process.env.NEXT_PUBLIC_MERCADOPAGO_URL || "",
@@ -13,10 +13,10 @@ export const OFFER_CONFIG = {
   currentPriceUsd: "16.99",
   originalPriceMxn: "699",
   currentPriceMxn: "299",
-  discountBadge: "LANZAMIENTO PICOCERO 2.0 • 50 ANTOJOS + 3 BONOS POR $16.99 USD ($299 MXN)",
+  discountBadge: "LANZAMIENTO PICOCERO 2.0 • 50 ANTOJOS + 2 BONOS POR $16.99 USD ($299 MXN)",
   whatsappNumber: "5212741418365",
   whatsappDefaultMessage:
-    "Hola PicoCero, quiero adquirir el Sistema Completo de 50 Antojos Sin Picos + 3 Bonos ($16.99 USD / $299 MXN).",
+    "Hola PicoCero, quiero adquirir el Sistema Completo de 50 Antojos Sin Picos + 2 Bonos ($16.99 USD / $299 MXN).",
   leadMagnetDownloadPath: "/downloads/guia-gratis-5-antojos-picocero.pdf",
   gaMeasurementId: process.env.NEXT_PUBLIC_GA_ID || "",
 } as const;
@@ -30,7 +30,7 @@ export function buildHotmartCheckoutUrl(source = "picocero_web", customBaseUrl?:
   const base = customBaseUrl || OFFER_CONFIG.hotmartCheckoutUrl;
   if (!base) {
     return buildWhatsAppUrl(
-      `Hola PicoCero, vengo de ${source} y quiero comprar el Sistema Completo de 50 Antojos + 3 Bonos ($16.99 USD / $299 MXN). ¿Me pasas el enlace de pago?`
+      `Hola PicoCero, vengo de ${source} y quiero comprar el Sistema Completo de 50 Antojos + 2 Bonos ($16.99 USD / $299 MXN). ¿Me pasas el enlace de pago?`
     );
   }
   const separator = base.includes("?") ? "&" : "?";

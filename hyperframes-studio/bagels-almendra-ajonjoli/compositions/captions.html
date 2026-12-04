@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="es" data-composition-id="captions" data-composition-duration="34.94">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Subtítulos — Bagels Esponjosos de Almendra y Ajonjolí</title>
+  </head>
+  <body>
+    <template>
+      <div class="hf-scene-root" data-scene="captions" data-composition-id="captions" data-duration="34.94" data-fps="30">
+        <style>
+          *, *::before, *::after { box-sizing: border-box; }
+          [data-scene="captions"] {
+            position: absolute; inset: 0; pointer-events: none; overflow: hidden; background: transparent;
+            font-family: "Plus Jakarta Sans", "Segoe UI", system-ui, sans-serif;
+          }
+          .cap-safe-zone {
+            position: absolute; left: 50%; bottom: 655px; transform: translateX(-50%);
+            width: 820px; height: 150px; display: flex; align-items: center; justify-content: center;
+          }
+          .cap-group { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; opacity: 0; }
+          .cap-pill {
+            display: inline-flex; padding: 15px 34px 17px; border-radius: 22px;
+            background: rgba(20,15,14,0.92); border: 2px solid rgba(253,224,71,0.38);
+            box-shadow: 0 14px 36px rgba(0,0,0,0.42); max-width: 820px;
+          }
+          .cap-line { display: flex; flex-wrap: nowrap; justify-content: center; gap: 22px; line-height: 1.18; white-space: nowrap; }
+          .cap-word { display: inline-block; font-size: 38px; font-weight: 800; color: #cfc6bd; text-shadow: 0 2px 6px rgba(0,0,0,0.65); }
+        </style>
+        <div id="cap-clip" class="clip" data-start="0" data-duration="34.94" data-track-index="2">
+          <div class="cap-safe-zone" aria-hidden="true"></div>
+        </div>
+        <script>
+          (function () {
+            "use strict";
+            var MAX_WORDS = 3;
+            var PAUSE_THRESHOLD = 0.14;
+            var ACCENTS = /pico|glucosa|harina|azúcar|gratis|picocero|brutal|ansiedad|antojo/i;
+            var scriptEl = document.currentScript;
+            var root = (scriptEl && scriptEl.closest && scriptEl.closest('[data-scene="captions"]')) || document.querySelector('[data-scene="captions"]');
+            var stage = root.querySelector(".cap-safe-zone");
+            var TRANSCRIPT = [{"text": "Antojo", "start": 0.0, "end": 0.4}, {"text": "de", "start": 0.4, "end": 0.52}, {"text": "bagels", "start": 0.52, "end": 0.86}, {"text": "esponjosos", "start": 0.86, "end": 1.56}, {"text": "de", "start": 1.56, "end": 1.64}, {"text": "almendra", "start": 1.64, "end": 2.0}, {"text": "y", "start": 2.0, "end": 2.18}, {"text": "ajonjolí,", "start": 2.18, "end": 2.72}, {"text": "pero", "start": 2.86, "end": 3.06}, {"text": "le", "start": 3.06, "end": 3.22}, {"text": "temes", "start": 3.22, "end": 3.52}, {"text": "al", "start": 3.52, "end": 3.72}, {"text": "pico", "start": 3.72, "end": 3.98}, {"text": "de", "start": 3.98, "end": 4.1}, {"text": "glucosa?", "start": 4.1, "end": 4.56}, {"text": "La", "start": 4.86, "end": 4.96}, {"text": "versión", "start": 4.96, "end": 5.24}, {"text": "tradicional", "start": 5.24, "end": 5.82}, {"text": "es", "start": 5.82, "end": 6.06}, {"text": "pura", "start": 6.06, "end": 6.32}, {"text": "harina", "start": 6.32, "end": 6.6}, {"text": "y", "start": 6.6, "end": 6.78}, {"text": "azúcar", "start": 6.78, "end": 7.1}, {"text": "escondida.", "start": 7.1, "end": 7.66}, {"text": "En", "start": 7.96, "end": 8.04}, {"text": "su", "start": 8.04, "end": 8.18}, {"text": "lugar", "start": 8.18, "end": 8.4}, {"text": "usamos", "start": 8.4, "end": 8.74}, {"text": "1", "start": 8.74, "end": 8.98}, {"text": ".5", "start": 8.98, "end": 9.56}, {"text": "tazas", "start": 9.56, "end": 10.04}, {"text": "de", "start": 10.04, "end": 10.16}, {"text": "harina", "start": 10.16, "end": 10.4}, {"text": "de", "start": 10.4, "end": 10.54}, {"text": "almendra", "start": 10.54, "end": 10.94}, {"text": "y", "start": 10.94, "end": 11.06}, {"text": "180", "start": 11.06, "end": 11.48}, {"text": "gramos", "start": 11.48, "end": 12.16}, {"text": "de", "start": 12.16, "end": 12.28}, {"text": "queso", "start": 12.28, "end": 12.52}, {"text": "-mosarella", "start": 12.52, "end": 13.06}, {"text": "rallado.", "start": 13.06, "end": 13.52}, {"text": "En", "start": 13.74, "end": 13.88}, {"text": "solo", "start": 13.88, "end": 14.06}, {"text": "15", "start": 14.06, "end": 14.34}, {"text": "minutos,", "start": 14.34, "end": 14.86}, {"text": "derrite", "start": 15.18, "end": 15.46}, {"text": "el", "start": 15.46, "end": 15.62}, {"text": "mozzarella", "start": 15.62, "end": 15.86}, {"text": "con", "start": 15.86, "end": 16.28}, {"text": "el", "start": 16.28, "end": 16.4}, {"text": "queso", "start": 16.4, "end": 16.64}, {"text": "-crema", "start": 16.64, "end": 16.94}, {"text": "a", "start": 16.94, "end": 17.04}, {"text": "45", "start": 17.04, "end": 17.5}, {"text": "-60", "start": 17.5, "end": 18.16}, {"text": "segundos", "start": 18.16, "end": 18.76}, {"text": "a", "start": 18.76, "end": 19.02}, {"text": "fuego", "start": 19.02, "end": 19.18}, {"text": "bajo", "start": 19.18, "end": 19.5}, {"text": "o", "start": 19.5, "end": 19.72}, {"text": "microondas.", "start": 19.72, "end": 20.32}, {"text": "Luego,", "start": 20.56, "end": 20.84}, {"text": "agrega", "start": 21.18, "end": 21.56}, {"text": "la", "start": 21.56, "end": 21.68}, {"text": "harina", "start": 21.68, "end": 21.96}, {"text": "de", "start": 21.96, "end": 22.12}, {"text": "almendra,", "start": 22.12, "end": 22.52}, {"text": "polvo", "start": 22.78, "end": 23.02}, {"text": "para", "start": 23.02, "end": 23.22}, {"text": "hornear", "start": 23.22, "end": 23.56}, {"text": "y", "start": 23.56, "end": 23.68}, {"text": "huevo,", "start": 23.68, "end": 23.98}, {"text": "amasa", "start": 24.22, "end": 24.54}, {"text": "hasta", "start": 24.54, "end": 24.78}, {"text": "obtener.", "start": 24.78, "end": 25.28}, {"text": "Te", "start": 25.4, "end": 25.5}, {"text": "queda", "start": 25.5, "end": 25.68}, {"text": "brutal", "start": 25.68, "end": 25.96}, {"text": "de", "start": 25.96, "end": 26.2}, {"text": "sabor,", "start": 26.2, "end": 26.44}, {"text": "te", "start": 26.78, "end": 26.88}, {"text": "quita", "start": 26.88, "end": 27.1}, {"text": "la", "start": 27.1, "end": 27.26}, {"text": "ansiedad", "start": 27.26, "end": 27.68}, {"text": "y", "start": 27.68, "end": 27.78}, {"text": "mantiene", "start": 27.78, "end": 28.12}, {"text": "tu", "start": 28.12, "end": 28.34}, {"text": "curva", "start": 28.34, "end": 28.62}, {"text": "de", "start": 28.62, "end": 28.74}, {"text": "glucosa", "start": 28.74, "end": 29.18}, {"text": "tranquila.", "start": 29.18, "end": 29.72}, {"text": "Descarga", "start": 29.72, "end": 30.44}, {"text": "gratis", "start": 30.44, "end": 30.88}, {"text": "la", "start": 30.88, "end": 31.0}, {"text": "guía", "start": 31.0, "end": 31.22}, {"text": "de", "start": 31.22, "end": 31.32}, {"text": "5", "start": 31.32, "end": 31.58}, {"text": "antojos", "start": 31.58, "end": 32.1}, {"text": "en", "start": 32.1, "end": 32.28}, {"text": "picocero", "start": 32.28, "end": 32.78}, {"text": ".lat", "start": 32.78, "end": 33.32}];
+
+            var groups = [];
+            var current = [];
+            for (var i = 0; i < TRANSCRIPT.length; i++) {
+              var w = TRANSCRIPT[i], next = TRANSCRIPT[i + 1];
+              current.push(w);
+              var charLen = current.reduce(function (a, item) { return a + item.text.length + 1; }, 0);
+              var gap = next ? next.start - w.end : 1.0;
+              if (current.length >= MAX_WORDS || charLen >= 20 || /[,.:!?]$/.test(w.text) || gap >= PAUSE_THRESHOLD || !next) {
+                groups.push({ words: current.slice(), start: current[0].start, end: current[current.length - 1].end });
+                current = [];
+              }
+            }
+
+            var tl = gsap.timeline({ paused: true });
+            groups.forEach(function (g, gi) {
+              var grpEl = document.createElement("div");
+              grpEl.className = "cap-group";
+              var pill = document.createElement("div");
+              pill.className = "cap-pill";
+              var line = document.createElement("div");
+              line.className = "cap-line";
+              var wordEls = g.words.map(function (wd) {
+                var span = document.createElement("span");
+                span.className = "cap-word";
+                span.textContent = wd.text;
+                line.appendChild(span);
+                return { el: span, data: wd };
+              });
+              pill.appendChild(line);
+              grpEl.appendChild(pill);
+              stage.appendChild(grpEl);
+
+              var nextGrp = groups[gi + 1];
+              var hideAt = nextGrp ? Math.min(nextGrp.start - 0.01, g.end + 0.35) : g.end + 0.55;
+              tl.fromTo(grpEl, { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.12 }, g.start);
+              wordEls.forEach(function (item) {
+                var color = ACCENTS.test(item.data.text) ? "#4ADE80" : "#FDE047";
+                tl.to(item.el, { color: color, scale: 1.07, duration: 0.08 }, item.data.start);
+              });
+              tl.to(grpEl, { opacity: 0, duration: 0.1 }, hideAt);
+            });
+            tl.seek(0);
+            window.__timelines = window.__timelines || {};
+            window.__timelines["captions"] = tl;
+          })();
+        </script>
+      </div>
+    </template>
+  </body>
+</html>

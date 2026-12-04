@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="es" data-composition-id="scene-hook" data-composition-duration="4.71">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Escena 1 — El Antojo y el Pico</title>
+  </head>
+  <body>
+    <template>
+      <div class="hf-scene-root" data-scene="hook" data-composition-id="scene-hook" data-duration="4.71" data-fps="30">
+        <style>
+          *, *::before, *::after { box-sizing: border-box; }
+          [data-scene="hook"] {
+            position: absolute; inset: 0; overflow: hidden; background: #f5ebd9;
+            font-family: "Plus Jakarta Sans", "Segoe UI", system-ui, sans-serif;
+          }
+          .hk-cam { position: absolute; inset: 0; transform-origin: 50% 48%; }
+          .hk-wall {
+            position: absolute; inset: 0;
+            background: radial-gradient(circle at 18% 18%, rgba(254, 240, 199, 0.95) 0%, rgba(254, 240, 199, 0) 52%),
+                        linear-gradient(180deg, #fbf3e4 0%, #edd9be 56%, #dcc2a3 100%);
+          }
+          .hk-tiles {
+            position: absolute; left: 0; right: 0; top: 690px; height: 290px; background-color: #f4efe6;
+            background-image: linear-gradient(rgba(166,144,120,0.22) 2px, transparent 2px),
+                              linear-gradient(90deg, rgba(166,144,120,0.22) 2px, transparent 2px);
+            background-size: 90px 56px; border-top: 6px solid #c9b296;
+          }
+          .hk-svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+          .hk-banner {
+            position: absolute; top: 325px; left: 50%; transform: translateX(-50%);
+            display: inline-flex; align-items: center; padding: 14px 32px; border-radius: 999px;
+            background: #231915; border: 3px solid #f59e0b; box-shadow: 0 14px 30px rgba(28,18,12,0.22);
+          }
+          .hk-banner-txt { color: #fffaf0; font-size: 38px; font-weight: 900; letter-spacing: -0.02em; white-space: nowrap; }
+          .hk-accent { color: #fde047; }
+          .hk-dish-preview {
+            position: absolute; top: 685px; right: 170px; width: 245px; height: 245px;
+            border-radius: 28px; overflow: hidden; border: 5px solid #fffdf9;
+            box-shadow: 0 18px 40px rgba(28, 18, 12, 0.28);
+          }
+          .hk-dish-preview img { width: 100%; height: 100%; object-fit: cover; }
+          .hk-dish-warn {
+            position: absolute; top: 12px; left: 12px; padding: 6px 12px; border-radius: 999px;
+            background: #dc2626; color: #fff; font-size: 20px; font-weight: 900;
+          }
+        </style>
+        <div id="clip-hook" class="clip" data-start="0" data-duration="4.71" data-track-index="0">
+          <div class="hk-cam">
+            <div class="hk-wall"></div>
+            <div class="hk-tiles"></div>
+            <svg class="hk-svg" viewBox="0 0 1080 1920" aria-hidden="true">
+              <defs>
+                <clipPath id="hk-eye-l"><ellipse cx="-36" cy="-90" rx="22" ry="18" /></clipPath>
+                <clipPath id="hk-eye-r"><ellipse cx="36" cy="-90" rx="22" ry="18" /></clipPath>
+                <linearGradient id="hk-apron-grad" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#f7efe2" />
+                  <stop offset="62%" stop-color="#efe3cf" />
+                  <stop offset="100%" stop-color="#dccbb2" />
+                </linearGradient>
+              </defs>
+              <!-- Medidor Glucosa Izquierda dentro de Safe Zone -->
+              <g transform="translate(248, 616)">
+                <g class="hk-meter">
+                  <circle cx="0" cy="0" r="145" fill="transparent" />
+                  <rect x="-118" y="-82" width="236" height="164" rx="26" fill="#181210" stroke="#f59e0b" stroke-width="4" />
+                  <path d="M-80 18 A80 80 0 0 1 80 18" fill="none" stroke="#374151" stroke-width="18" stroke-linecap="round" />
+                  <path d="M22 -54 A80 80 0 0 1 80 18" fill="none" stroke="#ef4444" stroke-width="18" stroke-linecap="round" />
+                  <path d="M-80 18 A80 80 0 0 1 -22 -54" fill="none" stroke="#10b981" stroke-width="18" stroke-linecap="round" />
+                  <g transform="translate(0, 18)">
+                    <g class="hk-needle">
+                      <circle cx="0" cy="0" r="70" fill="transparent" />
+                      <line x1="0" y1="0" x2="0" y2="-62" stroke="#fde047" stroke-width="9" stroke-linecap="round" />
+                      <circle cx="0" cy="0" r="14" fill="#ffffff" />
+                    </g>
+                  </g>
+                  <text x="0" y="62" text-anchor="middle" fill="#fca5a5" font-size="24" font-weight="900">PICO GLUCOSA</text>
+                </g>
+              </g>
+              <!-- CHEF MATEO RIG SOLDADO -->
+              <g class="hk-mateo-body">
+                <g transform="translate(342, 748)">
+                  <g class="hk-arm-l">
+                    <circle cx="0" cy="0" r="240" fill="transparent" />
+                    <path d="M0 0 C-56 54 -66 156 -18 214" stroke="#264e3a" stroke-width="56" stroke-linecap="round" fill="none" />
+                    <path d="M-18 214 L52 214" stroke="#d8976c" stroke-width="40" stroke-linecap="round" fill="none" />
+                    <ellipse cx="62" cy="214" rx="26" ry="18" fill="#d8976c" />
+                  </g>
+                </g>
+                <g transform="translate(576, 748)">
+                  <g class="hk-arm-r">
+                    <circle cx="0" cy="0" r="240" fill="transparent" />
+                    <path d="M0 0 C54 44 92 104 114 134" stroke="#1e402f" stroke-width="54" stroke-linecap="round" fill="none" />
+                    <path d="M114 134 L148 118" stroke="#c8865c" stroke-width="38" stroke-linecap="round" fill="none" />
+                    <circle cx="154" cy="116" r="22" fill="#c8865c" />
+                  </g>
+                </g>
+                <g class="hk-torso">
+                  <path d="M316 1005 C316 765 358 695 464 695 C570 695 612 765 612 1005 Z" fill="#2d5a43" />
+                  <path d="M472 695 C570 695 612 765 612 1005 L496 1005 C496 845 490 735 472 695 Z" fill="#1e402f" />
+                  <rect x="428" y="612" width="72" height="124" rx="24" fill="#c9855b" />
+                  <path d="M394 708 L382 1005 L552 1005 L538 708" fill="url(#hk-apron-grad)" />
+                </g>
+                <g transform="translate(464, 650)">
+                  <g class="hk-head">
+                    <circle cx="0" cy="0" r="260" fill="transparent" />
+                    <ellipse cx="-96" cy="-78" rx="18" ry="28" fill="#cf8d62" />
+                    <ellipse cx="94" cy="-78" rx="18" ry="28" fill="#ae6e47" />
+                    <rect x="-90" y="-208" width="178" height="218" rx="76" fill="#de9e74" />
+                    <path d="M10 -208 C64 -208 88 -168 88 -115 L88 -72 C88 -20 50 10 0 10 C30 -18 38 -62 34 -120 C30 -165 24 -194 10 -208 Z" fill="#be7c53" />
+                    <path d="M0 -102 L12 -68 L-6 -62" stroke="#a6643e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+                    <path d="M-96 -128 C-104 -206 -64 -252 2 -252 C70 -252 104 -206 92 -126 C80 -162 64 -178 32 -184 C-4 -190 -34 -178 -66 -168 C-84 -162 -90 -144 -96 -128 Z" fill="#1e242f" />
+                    <ellipse cx="-36" cy="-90" rx="22" ry="18" fill="#ffffff" />
+                    <ellipse cx="36" cy="-90" rx="22" ry="18" fill="#ffffff" />
+                    <g clip-path="url(#hk-eye-l)"><circle class="hk-pupil-l" cx="-34" cy="-89" r="9.5" fill="#2b1b12" /></g>
+                    <g clip-path="url(#hk-eye-r)"><circle class="hk-pupil-r" cx="38" cy="-89" r="9.5" fill="#2b1b12" /></g>
+                    <rect class="hk-lid-l" x="-60" y="-110" width="48" height="40" fill="#de9e74" opacity="0" />
+                    <rect class="hk-lid-r" x="12" y="-110" width="48" height="40" fill="#de9e74" opacity="0" />
+                    <path class="hk-brow-l" d="M-58 -124 Q-36 -136 -14 -122" stroke="#1e242f" stroke-width="8" stroke-linecap="round" fill="none" />
+                    <path class="hk-brow-r" d="M14 -122 Q36 -136 58 -124" stroke="#1e242f" stroke-width="8" stroke-linecap="round" fill="none" />
+                    <path class="hk-mouth-normal" d="M-24 -36 Q2 -20 26 -38" stroke="#6f3622" stroke-width="6.5" stroke-linecap="round" fill="none" />
+                    <ellipse class="hk-mouth-shock" cx="2" cy="-34" rx="18" ry="22" fill="#4e1d16" opacity="0" />
+                  </g>
+                </g>
+              </g>
+              <!-- Barra dibujada ENCIMA de Mateo -->
+              <rect x="0" y="968" width="1080" height="110" fill="#a86d3e" />
+              <rect x="0" y="968" width="1080" height="10" fill="#d39a67" />
+              <rect x="0" y="1078" width="1080" height="842" fill="#1e3529" />
+            </svg>
+            <div class="hk-dish-preview">
+              <img src="assets/dish.jpg" alt="BAGELS" />
+              <div class="hk-dish-warn">¡SIN PICO!</div>
+            </div>
+            <div class="hk-banner">
+              <span class="hk-banner-txt">BAGELS <span class="hk-accent">· SIN PICOS</span></span>
+            </div>
+          </div>
+        </div>
+        <script>
+          (function () {
+            "use strict";
+            var scriptEl = document.currentScript;
+            var root = (scriptEl && scriptEl.closest && scriptEl.closest('[data-scene="hook"]')) || document.querySelector('[data-scene="hook"]');
+            var cam = root.querySelector(".hk-cam");
+            var banner = root.querySelector(".hk-banner");
+            var mateoBody = root.querySelector(".hk-mateo-body");
+            var head = root.querySelector(".hk-head");
+            var armR = root.querySelector(".hk-arm-r");
+            var needle = root.querySelector(".hk-needle");
+            var meter = root.querySelector(".hk-meter");
+            var dish = root.querySelector(".hk-dish-preview");
+            var mouthNormal = root.querySelector(".hk-mouth-normal");
+            var mouthShock = root.querySelector(".hk-mouth-shock");
+            var tl = gsap.timeline({ paused: true });
+            tl.fromTo(cam, { scale: 1, x: 0 }, { scale: 1.045, x: -10, duration: 4.46, ease: "power2.inOut" }, 0);
+            tl.fromTo(banner, { scale: 0.94 }, { scale: 1, duration: 0.38, ease: "back.out(1.6)" }, 0);
+            tl.fromTo(mateoBody, { y: 0 }, { y: -6, duration: 1.1, repeat: 2, yoyo: true, ease: "sine.inOut" }, 0);
+            tl.fromTo(head, { rotation: 0, transformOrigin: "50% 50%" }, { rotation: 3.5, duration: 0.75, ease: "power2.out" }, 0.1);
+            tl.fromTo(needle, { rotation: -54, transformOrigin: "50% 50%" }, { rotation: 62, duration: 2.32, ease: "power3.in" }, 0.35);
+            tl.fromTo(meter, { scale: 1, transformOrigin: "50% 50%" }, { scale: 1.08, duration: 0.2, yoyo: true, repeat: 1 }, 2.73);
+            tl.fromTo(dish, { opacity: 0, y: 24, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "back.out(1.5)" }, 0.25);
+            tl.to(head, { rotation: -5.5, duration: 0.26, ease: "back.out(1.8)" }, 2.73);
+            tl.fromTo(armR, { rotation: 0, transformOrigin: "50% 50%" }, { rotation: -12, duration: 0.3 }, 2.73);
+            tl.set(mouthNormal, { opacity: 0 }, 2.73);
+            tl.set(mouthShock, { opacity: 1 }, 2.73);
+            tl.to(cam, { x: -200, duration: 0.25, ease: "power3.in" }, 4.46);
+            tl.seek(0);
+            window.__timelines = window.__timelines || {};
+            window.__timelines["scene-hook"] = tl;
+          })();
+        </script>
+      </div>
+    </template>
+  </body>
+</html>

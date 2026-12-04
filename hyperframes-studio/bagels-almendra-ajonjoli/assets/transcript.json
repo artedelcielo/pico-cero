@@ -1,0 +1,614 @@
+[
+  {
+    "id": "w0",
+    "text": "Antojo",
+    "start": 0.0,
+    "end": 0.4
+  },
+  {
+    "id": "w1",
+    "text": "de",
+    "start": 0.4,
+    "end": 0.52
+  },
+  {
+    "id": "w2",
+    "text": "bagels",
+    "start": 0.52,
+    "end": 0.86
+  },
+  {
+    "id": "w3",
+    "text": "esponjosos",
+    "start": 0.86,
+    "end": 1.56
+  },
+  {
+    "id": "w4",
+    "text": "de",
+    "start": 1.56,
+    "end": 1.64
+  },
+  {
+    "id": "w5",
+    "text": "almendra",
+    "start": 1.64,
+    "end": 2.0
+  },
+  {
+    "id": "w6",
+    "text": "y",
+    "start": 2.0,
+    "end": 2.18
+  },
+  {
+    "id": "w7",
+    "text": "ajonjolí,",
+    "start": 2.18,
+    "end": 2.72
+  },
+  {
+    "id": "w8",
+    "text": "pero",
+    "start": 2.86,
+    "end": 3.06
+  },
+  {
+    "id": "w9",
+    "text": "le",
+    "start": 3.06,
+    "end": 3.22
+  },
+  {
+    "id": "w10",
+    "text": "temes",
+    "start": 3.22,
+    "end": 3.52
+  },
+  {
+    "id": "w11",
+    "text": "al",
+    "start": 3.52,
+    "end": 3.72
+  },
+  {
+    "id": "w12",
+    "text": "pico",
+    "start": 3.72,
+    "end": 3.98
+  },
+  {
+    "id": "w13",
+    "text": "de",
+    "start": 3.98,
+    "end": 4.1
+  },
+  {
+    "id": "w14",
+    "text": "glucosa?",
+    "start": 4.1,
+    "end": 4.56
+  },
+  {
+    "id": "w15",
+    "text": "La",
+    "start": 4.86,
+    "end": 4.96
+  },
+  {
+    "id": "w16",
+    "text": "versión",
+    "start": 4.96,
+    "end": 5.24
+  },
+  {
+    "id": "w17",
+    "text": "tradicional",
+    "start": 5.24,
+    "end": 5.82
+  },
+  {
+    "id": "w18",
+    "text": "es",
+    "start": 5.82,
+    "end": 6.06
+  },
+  {
+    "id": "w19",
+    "text": "pura",
+    "start": 6.06,
+    "end": 6.32
+  },
+  {
+    "id": "w20",
+    "text": "harina",
+    "start": 6.32,
+    "end": 6.6
+  },
+  {
+    "id": "w21",
+    "text": "y",
+    "start": 6.6,
+    "end": 6.78
+  },
+  {
+    "id": "w22",
+    "text": "azúcar",
+    "start": 6.78,
+    "end": 7.1
+  },
+  {
+    "id": "w23",
+    "text": "escondida.",
+    "start": 7.1,
+    "end": 7.66
+  },
+  {
+    "id": "w24",
+    "text": "En",
+    "start": 7.96,
+    "end": 8.04
+  },
+  {
+    "id": "w25",
+    "text": "su",
+    "start": 8.04,
+    "end": 8.18
+  },
+  {
+    "id": "w26",
+    "text": "lugar",
+    "start": 8.18,
+    "end": 8.4
+  },
+  {
+    "id": "w27",
+    "text": "usamos",
+    "start": 8.4,
+    "end": 8.74
+  },
+  {
+    "id": "w28",
+    "text": "1",
+    "start": 8.74,
+    "end": 8.98
+  },
+  {
+    "id": "w29",
+    "text": ".5",
+    "start": 8.98,
+    "end": 9.56
+  },
+  {
+    "id": "w30",
+    "text": "tazas",
+    "start": 9.56,
+    "end": 10.04
+  },
+  {
+    "id": "w31",
+    "text": "de",
+    "start": 10.04,
+    "end": 10.16
+  },
+  {
+    "id": "w32",
+    "text": "harina",
+    "start": 10.16,
+    "end": 10.4
+  },
+  {
+    "id": "w33",
+    "text": "de",
+    "start": 10.4,
+    "end": 10.54
+  },
+  {
+    "id": "w34",
+    "text": "almendra",
+    "start": 10.54,
+    "end": 10.94
+  },
+  {
+    "id": "w35",
+    "text": "y",
+    "start": 10.94,
+    "end": 11.06
+  },
+  {
+    "id": "w36",
+    "text": "180",
+    "start": 11.06,
+    "end": 11.48
+  },
+  {
+    "id": "w37",
+    "text": "gramos",
+    "start": 11.48,
+    "end": 12.16
+  },
+  {
+    "id": "w38",
+    "text": "de",
+    "start": 12.16,
+    "end": 12.28
+  },
+  {
+    "id": "w39",
+    "text": "queso",
+    "start": 12.28,
+    "end": 12.52
+  },
+  {
+    "id": "w40",
+    "text": "-mosarella",
+    "start": 12.52,
+    "end": 13.06
+  },
+  {
+    "id": "w41",
+    "text": "rallado.",
+    "start": 13.06,
+    "end": 13.52
+  },
+  {
+    "id": "w42",
+    "text": "En",
+    "start": 13.74,
+    "end": 13.88
+  },
+  {
+    "id": "w43",
+    "text": "solo",
+    "start": 13.88,
+    "end": 14.06
+  },
+  {
+    "id": "w44",
+    "text": "15",
+    "start": 14.06,
+    "end": 14.34
+  },
+  {
+    "id": "w45",
+    "text": "minutos,",
+    "start": 14.34,
+    "end": 14.86
+  },
+  {
+    "id": "w46",
+    "text": "derrite",
+    "start": 15.18,
+    "end": 15.46
+  },
+  {
+    "id": "w47",
+    "text": "el",
+    "start": 15.46,
+    "end": 15.62
+  },
+  {
+    "id": "w48",
+    "text": "mozzarella",
+    "start": 15.62,
+    "end": 15.86
+  },
+  {
+    "id": "w49",
+    "text": "con",
+    "start": 15.86,
+    "end": 16.28
+  },
+  {
+    "id": "w50",
+    "text": "el",
+    "start": 16.28,
+    "end": 16.4
+  },
+  {
+    "id": "w51",
+    "text": "queso",
+    "start": 16.4,
+    "end": 16.64
+  },
+  {
+    "id": "w52",
+    "text": "-crema",
+    "start": 16.64,
+    "end": 16.94
+  },
+  {
+    "id": "w53",
+    "text": "a",
+    "start": 16.94,
+    "end": 17.04
+  },
+  {
+    "id": "w54",
+    "text": "45",
+    "start": 17.04,
+    "end": 17.5
+  },
+  {
+    "id": "w55",
+    "text": "-60",
+    "start": 17.5,
+    "end": 18.16
+  },
+  {
+    "id": "w56",
+    "text": "segundos",
+    "start": 18.16,
+    "end": 18.76
+  },
+  {
+    "id": "w57",
+    "text": "a",
+    "start": 18.76,
+    "end": 19.02
+  },
+  {
+    "id": "w58",
+    "text": "fuego",
+    "start": 19.02,
+    "end": 19.18
+  },
+  {
+    "id": "w59",
+    "text": "bajo",
+    "start": 19.18,
+    "end": 19.5
+  },
+  {
+    "id": "w60",
+    "text": "o",
+    "start": 19.5,
+    "end": 19.72
+  },
+  {
+    "id": "w61",
+    "text": "microondas.",
+    "start": 19.72,
+    "end": 20.32
+  },
+  {
+    "id": "w62",
+    "text": "Luego,",
+    "start": 20.56,
+    "end": 20.84
+  },
+  {
+    "id": "w63",
+    "text": "agrega",
+    "start": 21.18,
+    "end": 21.56
+  },
+  {
+    "id": "w64",
+    "text": "la",
+    "start": 21.56,
+    "end": 21.68
+  },
+  {
+    "id": "w65",
+    "text": "harina",
+    "start": 21.68,
+    "end": 21.96
+  },
+  {
+    "id": "w66",
+    "text": "de",
+    "start": 21.96,
+    "end": 22.12
+  },
+  {
+    "id": "w67",
+    "text": "almendra,",
+    "start": 22.12,
+    "end": 22.52
+  },
+  {
+    "id": "w68",
+    "text": "polvo",
+    "start": 22.78,
+    "end": 23.02
+  },
+  {
+    "id": "w69",
+    "text": "para",
+    "start": 23.02,
+    "end": 23.22
+  },
+  {
+    "id": "w70",
+    "text": "hornear",
+    "start": 23.22,
+    "end": 23.56
+  },
+  {
+    "id": "w71",
+    "text": "y",
+    "start": 23.56,
+    "end": 23.68
+  },
+  {
+    "id": "w72",
+    "text": "huevo,",
+    "start": 23.68,
+    "end": 23.98
+  },
+  {
+    "id": "w73",
+    "text": "amasa",
+    "start": 24.22,
+    "end": 24.54
+  },
+  {
+    "id": "w74",
+    "text": "hasta",
+    "start": 24.54,
+    "end": 24.78
+  },
+  {
+    "id": "w75",
+    "text": "obtener.",
+    "start": 24.78,
+    "end": 25.28
+  },
+  {
+    "id": "w76",
+    "text": "Te",
+    "start": 25.4,
+    "end": 25.5
+  },
+  {
+    "id": "w77",
+    "text": "queda",
+    "start": 25.5,
+    "end": 25.68
+  },
+  {
+    "id": "w78",
+    "text": "brutal",
+    "start": 25.68,
+    "end": 25.96
+  },
+  {
+    "id": "w79",
+    "text": "de",
+    "start": 25.96,
+    "end": 26.2
+  },
+  {
+    "id": "w80",
+    "text": "sabor,",
+    "start": 26.2,
+    "end": 26.44
+  },
+  {
+    "id": "w81",
+    "text": "te",
+    "start": 26.78,
+    "end": 26.88
+  },
+  {
+    "id": "w82",
+    "text": "quita",
+    "start": 26.88,
+    "end": 27.1
+  },
+  {
+    "id": "w83",
+    "text": "la",
+    "start": 27.1,
+    "end": 27.26
+  },
+  {
+    "id": "w84",
+    "text": "ansiedad",
+    "start": 27.26,
+    "end": 27.68
+  },
+  {
+    "id": "w85",
+    "text": "y",
+    "start": 27.68,
+    "end": 27.78
+  },
+  {
+    "id": "w86",
+    "text": "mantiene",
+    "start": 27.78,
+    "end": 28.12
+  },
+  {
+    "id": "w87",
+    "text": "tu",
+    "start": 28.12,
+    "end": 28.34
+  },
+  {
+    "id": "w88",
+    "text": "curva",
+    "start": 28.34,
+    "end": 28.62
+  },
+  {
+    "id": "w89",
+    "text": "de",
+    "start": 28.62,
+    "end": 28.74
+  },
+  {
+    "id": "w90",
+    "text": "glucosa",
+    "start": 28.74,
+    "end": 29.18
+  },
+  {
+    "id": "w91",
+    "text": "tranquila.",
+    "start": 29.18,
+    "end": 29.72
+  },
+  {
+    "id": "w92",
+    "text": "Descarga",
+    "start": 29.72,
+    "end": 30.44
+  },
+  {
+    "id": "w93",
+    "text": "gratis",
+    "start": 30.44,
+    "end": 30.88
+  },
+  {
+    "id": "w94",
+    "text": "la",
+    "start": 30.88,
+    "end": 31.0
+  },
+  {
+    "id": "w95",
+    "text": "guía",
+    "start": 31.0,
+    "end": 31.22
+  },
+  {
+    "id": "w96",
+    "text": "de",
+    "start": 31.22,
+    "end": 31.32
+  },
+  {
+    "id": "w97",
+    "text": "5",
+    "start": 31.32,
+    "end": 31.58
+  },
+  {
+    "id": "w98",
+    "text": "antojos",
+    "start": 31.58,
+    "end": 32.1
+  },
+  {
+    "id": "w99",
+    "text": "en",
+    "start": 32.1,
+    "end": 32.28
+  },
+  {
+    "id": "w100",
+    "text": "picocero",
+    "start": 32.28,
+    "end": 32.78
+  },
+  {
+    "id": "w101",
+    "text": ".lat",
+    "start": 32.78,
+    "end": 33.32
+  }
+]

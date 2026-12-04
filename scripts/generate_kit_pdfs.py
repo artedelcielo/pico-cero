@@ -197,6 +197,45 @@ def shared_css() -> str:
     """
 
 
+V2_HERO_BUNDLE = "/images/v2/hero-bundle-3d.jpg"
+V2_LEAD_MOCKUP = "/images/v2/lead-guide-mockup.jpg"
+V2_OVERRIDE_PHOTOS = {
+    1: "/images/v2/pan-ajo-skillet.jpg",
+    3: "/images/v2/pancakes-almendra.jpg",
+    6: "/images/v2/chilaquiles-verdes.jpg",
+    16: "/images/v2/tacos-pastor.jpg",
+    19: "/images/v2/pizza-sarten.jpg",
+    26: "/images/v2/tacos-pastor.jpg",
+    31: "/images/v2/cheesecake-vasco.jpg",
+    32: "/images/v2/brownie-fudge.jpg",
+    33: "/images/v2/brownie-fudge.jpg",
+    41: "/images/v2/frappe-moka.jpg",
+    43: "/images/v2/frappe-moka.jpg",
+}
+
+
+def resolve_v2_photo(rec: dict) -> str:
+    if rec["num"] in V2_OVERRIDE_PHOTOS:
+        return V2_OVERRIDE_PHOTOS[rec["num"]]
+    cat = rec["category"]
+    t = rec["title"].lower()
+    if "chilaquil" in t:
+        return "/images/v2/chilaquiles-verdes.jpg"
+    if "pizza" in t:
+        return "/images/v2/pizza-sarten.jpg"
+    if "taco" in t or "enchilada" in t or "pastor" in t:
+        return "/images/v2/tacos-pastor.jpg"
+    if "pancake" in t or "waffle" in t:
+        return "/images/v2/pancakes-almendra.jpg"
+    if "cheesecake" in t or "flan" in t:
+        return "/images/v2/cheesecake-vasco.jpg"
+    if "brownie" in t or "mousse" in t or "trufa" in t or "galleta" in t:
+        return "/images/v2/brownie-fudge.jpg"
+    if "bebida" in cat.lower() or "frappe" in t or "latte" in t or "chai" in t or "jamaica" in t:
+        return "/images/v2/frappe-moka.jpg"
+    return rec["image"]
+
+
 def render_recipe_page(rec: dict, uri: str, page_num: int, total_pages: int) -> str:
     ing_html = "".join(f'<li><span class="dot"></span><span>{html.escape(i)}</span></li>' for i in rec["ingredients"])
     steps_html = "".join(
@@ -209,7 +248,7 @@ def render_recipe_page(rec: dict, uri: str, page_num: int, total_pages: int) -> 
       <div class="page-inner">
         <div class="rec-header">
           <div>
-            <div class="kicker">RECETA #{rec["num"]:02d} • {html.escape(rec["category"].upper())}</div>
+            <div class="kicker">{html.escape(rec["category"].upper())} • PREPARACIÓN PASO A PASO</div>
             <h2 class="rec-title">{html.escape(rec["title"])}</h2>
             <p class="rec-desc">{html.escape(rec["desc"])}</p>
           </div>
@@ -225,11 +264,11 @@ def render_recipe_page(rec: dict, uri: str, page_num: int, total_pages: int) -> 
           <div>
             <div class="steps-head">Preparación Paso a Paso</div>
             {steps_html}
-            <div class="tip-box"><div class="tip-title">★ Tip de Chef Mateo</div><p>{html.escape(rec["tip"])}</p></div>
+            <div class="tip-box"><div class="tip-title">★ Ajuste Culinario del Chef</div><p>{html.escape(rec["tip"])}</p></div>
           </div>
         </div>
       </div>
-      <footer class="page-footer"><span>PicoCero™ • Sistema Antojos Reales Sin Picos — www.picocero.lat</span><span>Página {page_num} de {total_pages}</span></footer>
+      <footer class="page-footer"><span>PicoCero™ 2.0 • Sistema Antojos Reales — www.picocero.lat</span><span>Página {page_num} de {total_pages}</span></footer>
     </section>
     """
 
@@ -267,16 +306,17 @@ def render_bono_oxxo(oxxo: dict, page_num: int, total_pages: int) -> str:
 def build_pro_html(data: dict) -> str:
     recipes = data["recipes"]
     bonuses = data["bonuses"]
-    uris: Dict[int, str] = {r["num"]: image_to_data_uri(r["image"], max_w=780, max_h=500, quality=72) for r in recipes}
+    uris: Dict[int, str] = {r["num"]: image_to_data_uri(resolve_v2_photo(r), max_w=780, max_h=500, quality=76) for r in recipes}
+    hero_uri = image_to_data_uri(V2_HERO_BUNDLE, max_w=920, max_h=620, quality=82)
     # Total pages: 1 Cover + 1 Rules + 2 Master Index (25 + 25) + 50 Recipes + 1 OXXO + 1 Plan14 + 1 Grocery/Close = 57 pages
     total_pages = 57
 
     idx_part1 = "".join(
-        f'<div class="idx-compact-row"><span><strong>{r["num"]:02d}.</strong> {html.escape(r["title"])}</span><span class="idx-compact-pg">Pág. {r["num"] + 4}</span></div>'
+        f'<div class="idx-compact-row"><span><strong>•</strong> {html.escape(r["title"])}</span><span class="idx-compact-pg">Pág. {r["num"] + 4}</span></div>'
         for r in recipes[:26]
     )
     idx_part2 = "".join(
-        f'<div class="idx-compact-row"><span><strong>{r["num"]:02d}.</strong> {html.escape(r["title"])}</span><span class="idx-compact-pg">Pág. {r["num"] + 4}</span></div>'
+        f'<div class="idx-compact-row"><span><strong>•</strong> {html.escape(r["title"])}</span><span class="idx-compact-pg">Pág. {r["num"] + 4}</span></div>'
         for r in recipes[26:]
     )
     recipe_pages = "".join(render_recipe_page(r, uris[r["num"]], r["num"] + 4, total_pages) for r in recipes)
@@ -315,9 +355,9 @@ def build_pro_html(data: dict) -> str:
         <p class="cover-sub">Panes rápidos, comida de sartén y freidora de aire, postres fríos y bebidas mexicanas con criterio glucémico claro — más Guía de OXXO &amp; Taquerías y Plan de 14 Días.</p>
       </div>
       <div class="cover-gallery">
-        <div class="gal-item big"><img src="{uris[1]}" alt="Pan de Ajo" /><div class="gal-cap">Panadería 5 Min • Pan de Ajo y Mozzarella</div></div>
-        <div class="gal-item"><img src="{uris[16]}" alt="Tacos Airfryer" /><div class="gal-cap">Airfryer • Tacos Dorados Crujientes</div></div>
-        <div class="gal-item"><img src="{uris[31]}" alt="Cheesecake" /><div class="gal-cap">Postres • Cheesecake Frutos Rojos</div></div>
+        <div class="gal-item big"><img src="{hero_uri}" alt="Edición PicoCero 2.0" /><div class="gal-cap">Edición Oficial 2026 • Sistema Antojos Reales</div></div>
+        <div class="gal-item"><img src="{uris[6]}" alt="Chilaquiles Crujientes" /><div class="gal-cap">Desayuno • Chilaquiles Crujientes</div></div>
+        <div class="gal-item"><img src="{uris[31]}" alt="Cheesecake Vasco" /><div class="gal-cap">Postres • Cheesecake Vasco</div></div>
       </div>
       <div class="cover-bottom">
         <div class="cover-perks"><span><b>✓</b> 50 Recetas Ilustradas</span><span><b>✓</b> Bono OXXO y Taquerías</span><span><b>✓</b> Plan 14 Días</span></div>
@@ -398,11 +438,11 @@ def build_pro_html(data: dict) -> str:
       <h2 class="intro-title">Lista de Súper Inteligente + Buscador Privado</h2>
       <div class="groc-grid">{groc_cols}</div>
       <div class="offer-box">
-        <div class="offer-kicker">BONO #3 • HERRAMIENTA INTERACTIVA INCLUIDA</div>
-        <h3 class="offer-title">Usa tu <span>Buscador de Despensa</span> en picocero.lat</h3>
-        <p class="offer-sub">¿Solo tienes huevo, aguacate o pollo en el refri? Entra a tu acceso en <strong>www.picocero.lat</strong> o escríbenos por WhatsApp si quieres ayuda personalizada con tus platillos.</p>
+        <div class="offer-kicker">SOPORTE DIRECTO Y EXPLORADOR DE ANTOJOS</div>
+        <h3 class="offer-title">Explora tus platos favoritos en <span>picocero.lat</span></h3>
+        <p class="offer-sub">¿Solo tienes huevo, aguacate o pollo en el refri? Entra a <strong>www.picocero.lat</strong> para buscar ingredientes al instante o escríbenos por WhatsApp.</p>
         <div class="cta-actions">
-          <a class="btn-hotmart" href="https://www.picocero.lat">ABRIR BUSCADOR EN PICOCERO.LAT →</a>
+          <a class="btn-hotmart" href="https://www.picocero.lat">VISITAR PICOCERO.LAT →</a>
           <a class="btn-wa" href="{WHATSAPP_URL}">💬 Soporte Directo por WhatsApp</a>
         </div>
       </div>
@@ -415,9 +455,10 @@ def build_pro_html(data: dict) -> str:
 
 
 def build_lead_magnet_html(data: dict) -> str:
-    # Select 5 ultra-desirable recipes (#1 Pan Ajo, #3 Waffles, #6 Chilaquiles, #32 Mousse, #41 Jamaica)
+    # Select 5 flagship dishes matching V2 cohesive photography (#1 Pan Ajo, #3 Pancakes, #6 Chilaquiles, #32 Brownie/Mousse, #41 Frappe)
     picks = [r for r in data["recipes"] if r["num"] in (1, 3, 6, 32, 41)]
-    uris = {r["num"]: image_to_data_uri(r["image"], max_w=960, max_h=600, quality=80) for r in picks}
+    uris = {r["num"]: image_to_data_uri(resolve_v2_photo(r), max_w=960, max_h=600, quality=80) for r in picks}
+    lead_hero_uri = image_to_data_uri(V2_LEAD_MOCKUP, max_w=920, max_h=620, quality=82)
     total_pages = 8  # Cover + 5 Star Recipes + OXXO Preview + Own Product CTA
     rec_pages = "".join(render_recipe_page(r, uris[r["num"]], i + 2, total_pages) for i, r in enumerate(picks))
 
@@ -425,7 +466,7 @@ def build_lead_magnet_html(data: dict) -> str:
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
-  <title>Guía Gratis PicoCero: 5 Antojos de 5 Minutos Sin Picos</title>
+  <title>Guía Gratis PicoCero 2.0: 5 Antojos Sin Picos</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
@@ -441,12 +482,12 @@ def build_lead_magnet_html(data: dict) -> str:
       <div>
         <div class="cover-kicker">COCINA REAL DE HOY • LISTOS EN 5 A 12 MINUTOS</div>
         <h1 class="cover-title">5 Antojos <em>Prohibidos</em> que Puedes Comer Sin Disparar tu Glucosa</h1>
-        <p class="cover-sub">Pan de ajo gratinado, waffles de canela, chilaquiles crujientes, mousse de cacao en 5 minutos y agua de jamaica + Mini Guía de OXXO y Taquerías.</p>
+        <p class="cover-sub">Pan de ajo gratinado, waffles de canela, chilaquiles crujientes, brownie/mousse en 5 minutos y bebida sin picos + Mini Guía de OXXO y Taquerías.</p>
       </div>
       <div class="cover-gallery">
-        <div class="gal-item big"><img src="{uris[1]}" alt="Pan de Ajo" /><div class="gal-cap">Pan de Ajo y Mozzarella (8 min)</div></div>
-        <div class="gal-item"><img src="{uris[3]}" alt="Waffles" /><div class="gal-cap">Waffles de Canela (6 min)</div></div>
-        <div class="gal-item"><img src="{uris[32]}" alt="Mousse" /><div class="gal-cap">Mousse Cacao Real (5 min)</div></div>
+        <div class="gal-item big"><img src="{lead_hero_uri}" alt="Guía Express PicoCero 2.0" /><div class="gal-cap">Edición Gratuita • Guía Express PicoCero</div></div>
+        <div class="gal-item"><img src="{uris[1]}" alt="Pan de Ajo" /><div class="gal-cap">Pan de Ajo en Sartén (8 min)</div></div>
+        <div class="gal-item"><img src="{uris[32]}" alt="Postre Cacao" /><div class="gal-cap">Postre Cacao Real (5 min)</div></div>
       </div>
       <div class="cover-bottom">
         <div class="cover-perks"><span><b>✓</b> 5 Recetas Modernas</span><span><b>✓</b> Mini Guía OXXO</span><span><b>✓</b> Cero Dieta Triste</span></div>
@@ -464,7 +505,7 @@ def build_lead_magnet_html(data: dict) -> str:
     <div class="page-inner">
       <div class="kicker">DA EL SIGUIENTE PASO HOY</div>
       <h2 class="intro-title">¿Quieres las 50 Recetas Completas + el Plan de 14 Días?</h2>
-      <p class="intro-lead">Estas 5 muestras son solo el 10% del <strong>Sistema Antojos Reales Sin Picos</strong>. Llévate el manual completo con las 50 recetas paso a paso, tablas glucémicas de nutriólogo y los 3 bonos exclusivos.</p>
+      <p class="intro-lead">Estas 5 muestras son solo el 10% del <strong>Sistema Antojos Reales Sin Picos</strong>. Llévate el manual completo con las 50 recetas paso a paso, tablas glucémicas de nutriólogo y los 2 bonos exclusivos.</p>
       <div class="rules-grid" style="margin-bottom: 18px;">
         <div class="rule-card"><span class="rule-num">15 PLATOS</span><h3>Desayunos &amp; Panes</h3><p>Bagels de almendra, focaccia, shakshuka verde, muffins portátiles y arepas de coco.</p></div>
         <div class="rule-card"><span class="rule-num">15 PLATOS</span><h3>Airfryer &amp; Comidas</h3><p>Alitas búfalo, tacos dorados, hamburguesa pan nube, salmón y lasaña express.</p></div>
@@ -472,13 +513,13 @@ def build_lead_magnet_html(data: dict) -> str:
       </div>
       <div class="offer-box">
         <div class="offer-kicker">OFERTA DIRECTA DE LANZAMIENTO PICOCERO™</div>
-        <h3 class="offer-title">Sistema Completo: <span>50 Recetas + 3 Bonos</span> por $16.99 USD</h3>
+        <h3 class="offer-title">Sistema Completo: <span>50 Recetas + 2 Bonos</span> por $16.99 USD</h3>
         <p class="offer-sub">Pago único (o $299 MXN en México vía Mercado Pago / transferencia). Acceso inmediato para leer en tu celular o imprimir, con 7 días de garantía total.</p>
         <div class="offer-perks">
           <span><b>✓</b> 50 Recetas modernas de 5–15 min</span>
           <span><b>✓</b> Bono #1: Guía OXXO y Taquerías</span>
           <span><b>✓</b> Bono #2: Plan 14 Días + Súper</span>
-          <span><b>✓</b> Bono #3: Buscador Web Privado</span>
+          <span><b>✓</b> Garantía total de 7 días</span>
         </div>
         <div class="cta-actions">
           <a class="btn-hotmart" href="{HOTMART_PRO_URL}">QUIERO EL SISTEMA COMPLETO ($16.99 USD) →</a>

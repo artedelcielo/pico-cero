@@ -1,29 +1,23 @@
 @import "tailwindcss";
 
 :root {
-  /* Paleta "Lujo Esmeralda" (Profesional, Serio y Premium) */
-  --background: #12141a;    /* Gris Antracita Muy Oscuro - Elegancia Pura */
-  --foreground: #ffffff;    /* Blanco Puro para máxima legibilidad */
-  
-  --primary: #10b981;       /* Verde Esmeralda - Salud y Crecimiento */
-  --primary-foreground: #ffffff;
-  
-  --secondary: #d4af37;      /* Oro Champagne - Autoridad y Calidad */
-  --secondary-foreground: #12141a;
-  
-  --accent: #1e293b;        /* Gris Slate para elementos secundarios */
-  --accent-foreground: #ffffff;
-  
-  --card: #1c1f26;          /* Gris un poco más claro para profundidad */
-  --card-foreground: #ffffff;
-  
-  --border: rgba(255, 255, 255, 0.05); /* Neutralización del borde dorado */
-  --radius: 1.5rem;
+  --background: #FAF7F2;
+  --foreground: #1C1917;
 
-  /* Diamond & PicoCero Premium Gradient */
-  --diamond-gradient: linear-gradient(135deg, #10b981 0%, #065f46 100%);
-  --glass-bg: rgba(28, 31, 38, 0.7);
-  --glass-border: rgba(255, 255, 255, 0.05);
+  --primary: #0F291E;
+  --primary-foreground: #FFFFFF;
+
+  --secondary: #C89B3C;
+  --secondary-foreground: #1C1917;
+
+  --accent: #F1EBE0;
+  --accent-foreground: #0F291E;
+
+  --card: #FFFFFF;
+  --card-foreground: #1C1917;
+
+  --border: #E6DFD3;
+  --radius: 1.25rem;
 }
 
 @theme inline {
@@ -39,135 +33,23 @@
   --color-card-foreground: var(--card-foreground);
   --color-border: var(--border);
   --radius: var(--radius);
+  --font-serif: var(--font-fraunces), Georgia, serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-feature-settings: "cv02", "cv03", "cv04";
+  font-family: var(--font-jakarta), system-ui, -apple-system, sans-serif;
   -webkit-font-smoothing: antialiased;
 }
 
-.diamond-gradient-text {
-  background: var(--diamond-gradient);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  display: inline-block;
-  padding-right: 0.15em;
+.font-editorial {
+  font-family: var(--font-fraunces), Georgia, serif;
 }
 
-.glass-card {
-  background: rgba(28, 31, 38, 0.85); /* Un poco más opaco para mayor contraste */
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(255, 255, 255, 0.03);
-  box-shadow: 
-    0 25px 50px -12px rgba(0, 0, 0, 0.7),
-    0 0 40px -10px rgba(16, 185, 129, 0.05); /* Sutil resplandor esmeralda */
-}
-
-@keyframes reveal {
-  from { opacity: 0; transform: translateY(20px); filter: blur(10px); }
-  to { opacity: 1; transform: translateY(0); filter: blur(0); }
-}
-
-@keyframes glint {
-  0% { transform: translateX(-150%) skewX(-25deg); }
-  100% { transform: translateX(150%) skewX(-25deg); }
-}
-
-@keyframes pulse-soft {
-  0%, 100% { transform: scale(1); opacity: 1; }
-  50% { transform: scale(1.02); opacity: 0.9; }
-}
-
-.animate-reveal {
-  animation: reveal 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-}
-
-.elite-glint {
-  position: relative;
-  overflow: hidden;
-}
-
-.elite-glint::after {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 40%;
-  height: 100%;
-  background: linear-gradient(
-    to right,
-    transparent,
-    rgba(255, 255, 255, 0.1),
-    rgba(255, 255, 255, 0.2),
-    rgba(255, 255, 255, 0.1),
-    transparent
-  );
-  animation: glint 5s infinite ease-in-out;
-}
-
-/* Animaciones Cinemáticas */
-@keyframes float {
-  0%, 100% { transform: translateY(0) rotate(0); }
-  50% { transform: translateY(-20px) rotate(5deg); }
-}
-
-@keyframes float-delayed {
-  0%, 100% { transform: translateY(0) rotate(0); }
-  50% { transform: translateY(15px) rotate(-5deg); }
-}
-
-.animate-float {
-  animation: float 6s ease-in-out infinite;
-}
-
-.animate-float-delayed {
-  animation: float-delayed 8s ease-in-out infinite;
-}
-
-@keyframes float-slow {
-  0% { transform: translate(0, 0) rotate(0deg); opacity: 0; }
-  10% { opacity: 0.6; }
-  50% { transform: translate(40px, -40px) rotate(10deg); opacity: 1; }
-  90% { opacity: 0.6; }
-  100% { transform: translate(0, 0) rotate(0deg); opacity: 0; }
-}
-
-.animate-float-slow {
-  animation: float-slow linear infinite;
-}
-
-/* Utilidades 3D */
-.perspective-2000 {
-  perspective: 2000px;
-}
-
-.preserve-3d {
-  transform-style: preserve-3d;
-}
-
-.rotate-y--25 {
-  transform: rotateY(-25deg);
-}
-
-/* ELIMINACIÓN TOTAL Y ABSOLUTA DEL MARCO FANTASMA (NUCLEAR OPTION) */
-body > div[class*="fixed"][class*="inset-4"],
-body > div.fixed.inset-4,
-[class*="rounded-[4rem]"][class*="border-white/5"] {
-  display: none !important;
-  visibility: hidden !important;
-  opacity: 0 !important;
-  pointer-events: none !important;
-  border: none !important;
-  box-shadow: none !important;
-}
-
-/* Restauración de carácter Elite (Depth & Flow) */
-.glass-card {
-  border: 1px solid rgba(255, 255, 255, 0.03);
-  box-shadow: 
-    0 40px 100px -20px rgba(0, 0, 0, 0.8),
-    0 0 50px -10px rgba(16, 185, 129, 0.1);
+.store-card {
+  background: #FFFFFF;
+  border: 1px solid #E6DFD3;
+  box-shadow: 0 12px 32px -12px rgba(15, 41, 30, 0.08);
 }

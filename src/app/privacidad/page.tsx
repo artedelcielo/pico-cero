@@ -1,68 +1,30 @@
-'use client';
-
 import React from 'react';
-import { ShieldCheck } from 'lucide-react';
-import { motion } from 'framer-motion';
 
-export default function Privacidad() {
+export default function PrivacidadPage() {
   return (
-    <div className="min-h-screen pt-32 pb-24 px-4 bg-background">
-      <div className="max-w-3xl mx-auto space-y-12">
-        <header className="text-left border-b border-white/10 pb-10">
-          <motion.div 
-            initial={{ opacity: 0, x: -20 }}
-            animate={{ opacity: 1, x: 0 }}
-            className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-[10px] font-black uppercase tracking-[0.3em] mb-8"
-          >
-            <ShieldCheck className="w-3 h-3 fill-emerald-400" /> Seguridad Total
-          </motion.div>
-          <h1 className="text-4xl md:text-6xl font-outfit font-black italic tracking-tighter uppercase text-white mb-4">
-            AVISO DE <br /> <span className="diamond-gradient-text uppercase">PRIVACIDAD</span>
-          </h1>
-          <p className="text-slate-500 text-sm font-bold uppercase tracking-widest">Última actualización: Abril 2026</p>
-        </header>
+    <div className="max-w-3xl mx-auto px-4 md:px-6 py-16 md:py-24 space-y-8 text-[#1C1917]">
+      <div className="space-y-2 border-b border-[#E6DFD3] pb-6">
+        <span className="text-xs font-extrabold uppercase tracking-wider text-[#C89B3C]">Legal</span>
+        <h1 className="font-editorial text-4xl font-bold text-[#0F291E]">Política de Privacidad</h1>
+        <p className="text-xs text-[#78716C] font-semibold">Actualización: Edición 2026 • PicoCero™</p>
+      </div>
 
-        <section className="prose prose-invert prose-slate max-w-none text-slate-400 font-medium leading-relaxed space-y-8">
-          <div className="space-y-4">
-            <h2 className="text-white text-xl font-black uppercase italic tracking-tight">1. Identidad y Responsable</h2>
-            <p>
-              PicoCero™ es responsable del tratamiento de sus datos personales. Valoramos su confianza y nos comprometemos a proteger su información con los más altos estándares de seguridad digital.
-            </p>
-          </div>
-
-          <div className="space-y-4">
-            <h2 className="text-white text-xl font-black uppercase italic tracking-tight">2. Datos que Recabamos</h2>
-            <p>
-              Para mejorar su experiencia, recabamos datos de navegación de forma anónima a través de cookies (ver Sección 4) y, en caso de que usted nos contacte voluntariamente, su nombre y dirección de correo electrónico a través de nuestros formularios de contacto o WhatsApp.
-            </p>
-          </div>
-
-          <div className="space-y-4">
-            <h2 className="text-white text-xl font-black uppercase italic tracking-tight">3. Finalidad del Tratamiento</h2>
-            <p>
-              Sus datos son utilizados exclusivamente para:
-            </p>
-            <ul className="list-disc pl-6 space-y-2">
-              <li>Responder a sus dudas y comentarios.</li>
-              <li>Personalizar su experiencia en el sitio.</li>
-              <li>Analizar el tráfico para mejorar nuestras recetas y contenidos.</li>
-              <li>Cumplir con las políticas de monetización y publicidad (Google AdSense).</li>
-            </ul>
-          </div>
-
-          <div className="space-y-4">
-            <h2 className="text-white text-xl font-black uppercase italic tracking-tight">4. Política de Cookies y Publicidad</h2>
-            <p>
-              PicoCero utiliza cookies propias y de terceros (como Google AdSense y Google Analytics) para mostrar anuncios relevantes basados en sus intereses. Usted puede desactivar las cookies en cualquier momento desde la configuración de su navegador.
-            </p>
-          </div>
-
-          <div className="space-y-4">
-            <h2 className="text-white text-xl font-black uppercase italic tracking-tight">5. Contacto Legal</h2>
-            <p>
-              Para ejercer sus derechos ARCO (Acceso, Rectificación, Cancelación u Oposición), puede escribirnos directamente a: <span className="text-primary">contacto.picocero@gmail.com</span>
-            </p>
-          </div>
+      <div className="space-y-6 text-sm text-[#44403C] leading-relaxed bg-white p-8 rounded-3xl border border-[#E6DFD3]">
+        <section className="space-y-2">
+          <h2 className="font-editorial text-lg font-bold text-[#0F291E]">1. Uso de Información y Checkout</h2>
+          <p>
+            PicoCero™ no almacena datos bancarios ni tarjetas de crédito directamente en nuestros servidores. Todos los pagos se procesan de manera cifrada a través de Hotmart o Mercado Pago bajo sus respectivas políticas de seguridad PCI-DSS.
+          </p>
+        </section>
+        <section className="space-y-2">
+          <h2 className="font-editorial text-lg font-bold text-[#0F291E]">2. Medición Anónima</h2>
+          <p>
+            Utilizamos cookies técnicas básicas y analítica agregada para mejorar la experiencia de compra y entrega digital de guías. Puedes gestionar tus preferencias desde el aviso correspondiente.
+          </p>
+        </section>
+        <section className="space-y-2">
+          <h2 className="font-editorial text-lg font-bold text-[#0F291E]">3. Contacto de Derechos</h2>
+          <p>Para cualquier solicitud sobre privacidad escríbenos a contacto.picocero@gmail.com.</p>
         </section>
       </div>
     </div>

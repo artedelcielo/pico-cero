@@ -1,73 +1,78 @@
 'use client';
 
 import React from 'react';
-import { MessageCircle, CheckCircle2, ArrowRight, FileText, Download } from 'lucide-react';
+import { MessageCircle, Download, CheckCircle2 } from 'lucide-react';
 import { OFFER_CONFIG, buildWhatsAppUrl, trackEvent } from '@/config/offer';
 
 export default function LeadMagnetWhatsApp() {
-  const whatsappUrl = buildWhatsAppUrl(
-    'Hola PicoCero, quiero recibir gratis la Guía de 5 Antojos Prohibidos de 5 Minutos + Mini Guía OXXO y Taquerías.'
+  const waUrl = buildWhatsAppUrl(
+    'Hola PicoCero, acabo de descargar la Guía Express de 5 Antojos y quiero resolver una duda.'
   );
 
   return (
-    <section id="guia-gratis" className="max-w-7xl mx-auto px-4 w-full">
-      <div className="rounded-[2.25rem] md:rounded-[3rem] bg-gradient-to-br from-emerald-950/70 via-slate-900 to-slate-950 border border-emerald-500/30 p-7 md:p-14 relative overflow-hidden">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-          <div className="lg:col-span-7 space-y-5">
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-500/15 border border-emerald-500/35 text-emerald-400 text-[10px] font-black uppercase tracking-[0.22em]">
-              <FileText className="w-3.5 h-3.5" /> Muestra Gratuita Antes de Comprar
-            </div>
+    <section
+      id="guia-gratis"
+      className="max-w-6xl mx-auto px-4 md:px-6 my-16 md:my-24 scroll-mt-24"
+    >
+      <div className="rounded-[2rem] bg-white border border-[#E6DFD3] shadow-[0_24px_60px_-20px_rgba(15,41,30,0.12)] overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-center">
+        <div className="lg:col-span-5 h-full min-h-[280px] relative bg-[#F1EBE0]">
+          <img
+            src="/images/v2/lead-guide-mockup.jpg"
+            alt="Guía Express Gratuita 5 Antojos Sin Picos"
+            className="w-full h-full object-cover"
+          />
+          <span className="absolute top-4 left-4 px-3.5 py-1.5 rounded-full bg-[#0F291E] text-white text-[11px] font-bold uppercase tracking-wider shadow">
+            Descarga Gratuita • PDF 8 Págs.
+          </span>
+        </div>
 
-            <h2 className="text-3xl md:text-5xl font-outfit font-black italic uppercase tracking-tighter text-white leading-[1.05]">
-              ¿Prefieres probar primero? <br />
-              <span className="text-primary">Descarga 5 Antojos Gratis</span>
+        <div className="lg:col-span-7 p-7 md:p-11 space-y-6">
+          <div className="space-y-3">
+            <span className="text-[11px] font-extrabold uppercase tracking-[0.2em] text-[#C89B3C]">
+              ¿Quieres comprobar la calidad antes de comprar?
+            </span>
+            <h2 className="font-editorial text-3xl md:text-4xl font-bold text-[#0F291E] leading-[1.1]">
+              Llévate hoy gratis nuestra Guía Express de 5 Antojos Reales
             </h2>
-
-            <p className="text-slate-300 text-sm md:text-lg leading-relaxed max-w-2xl">
-              Llévate sin costo nuestra revista digital de muestra con <strong className="text-white">Pan de Ajo al Sartén, Waffles de Canela, Chilaquiles Crujientes, Mousse de Cacao en 5 min y Agua de Jamaica</strong> + la Mini Guía para sobrevivir al OXXO y taquerías.
+            <p className="text-[#57534E] text-sm md:text-base leading-relaxed">
+              Prepara en menos de 10 minutos el Pan de Ajo al Sartén, Waffles Proteicos, Tacos Dorados de Nopal, Mousse de Chocolate y Agua Metabólica de Jamaica. Sin registro ni correos molestos.
             </p>
-
-            <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-slate-200 font-medium">
-              {[
-                'PDF ilustrado estilo revista (8 págs)',
-                'Listos en 5 a 12 minutos reales',
-                'Incluye Mini Guía OXXO & Taquerías',
-                'Cero costo ni compromiso de compra',
-              ].map((item) => (
-                <li key={item} className="flex items-center gap-2.5">
-                  <CheckCircle2 className="w-4 h-4 text-primary shrink-0" />
-                  <span>{item}</span>
-                </li>
-              ))}
-            </ul>
           </div>
 
-          <div className="lg:col-span-5 flex flex-col items-stretch gap-3.5 bg-slate-950/80 p-6 md:p-8 rounded-3xl border border-white/10">
-            <p className="text-xs font-black uppercase tracking-widest text-slate-400 text-center">
-              Descarga inmediata o por WhatsApp
-            </p>
+          <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs md:text-sm font-semibold text-[#1C1917]">
+            {[
+              'Medidas de cocina mexicana (tazas y cucharas)',
+              'Explicación exacta del orden de ingesta',
+              'Lista rápida de súper con marcas reales',
+              'Cero costo • PDF listo para tu celular',
+            ].map((item) => (
+              <li key={item} className="flex items-start gap-2">
+                <CheckCircle2 className="w-4 h-4 text-[#0F291E] shrink-0 mt-0.5" />
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
 
+          <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
             <a
               href={OFFER_CONFIG.leadMagnetDownloadPath}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() => trackEvent('lead_magnet_pdf_download', { location: 'lead_magnet_section' })}
-              className="w-full py-4 px-6 rounded-2xl bg-primary text-slate-950 font-black text-sm md:text-base uppercase tracking-wider flex items-center justify-center gap-2.5 hover:brightness-110 active:scale-[0.98] transition-all shadow-xl shadow-emerald-500/20"
+              download="Guia-Gratis-5-Antojos-PicoCero.pdf"
+              onClick={() => trackEvent('lead_magnet_download', { location: 'guia_gratis_section' })}
+              className="px-6 py-4 rounded-full bg-[#0F291E] hover:bg-[#194030] text-white font-bold text-sm flex items-center justify-center gap-2.5 shadow-md transition-all"
             >
-              <Download className="w-5 h-5" />
+              <Download className="w-4 h-4 text-[#C89B3C]" />
               Descargar Guía Gratis (PDF)
             </a>
 
             <a
-              href={whatsappUrl}
+              href={waUrl}
               target="_blank"
               rel="noopener noreferrer"
-              onClick={() => trackEvent('whatsapp_lead_click', { location: 'lead_magnet_section' })}
-              className="w-full py-3.5 px-5 rounded-2xl bg-[#25D366]/15 border border-[#25D366]/40 text-emerald-300 font-black text-xs md:text-sm uppercase tracking-wider flex items-center justify-center gap-2 hover:bg-[#25D366]/25 transition-all"
+              onClick={() => trackEvent('whatsapp_lead_click', { location: 'guia_gratis_section' })}
+              className="px-6 py-4 rounded-full bg-[#F1EBE0] hover:bg-[#E6DFD3] text-[#0F291E] font-bold text-sm flex items-center justify-center gap-2 transition-all"
             >
-              <MessageCircle className="w-4 h-4 text-[#25D366]" />
-              También enviármela por WhatsApp
-              <ArrowRight className="w-4 h-4" />
+              <MessageCircle className="w-4 h-4" />
+              Pedir por WhatsApp
             </a>
           </div>
         </div>

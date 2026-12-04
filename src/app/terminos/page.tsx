@@ -1,62 +1,32 @@
-'use client';
-
 import React from 'react';
-import { Scale } from 'lucide-react';
-import { motion } from 'framer-motion';
 
-export default function Terminos() {
+export default function TerminosPage() {
   return (
-    <div className="min-h-screen pt-32 pb-24 px-4 bg-background">
-      <div className="max-w-3xl mx-auto space-y-12">
-        <header className="text-left border-b border-white/10 pb-10">
-          <motion.div 
-            initial={{ opacity: 0, x: -20 }}
-            animate={{ opacity: 1, x: 0 }}
-            className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-500/10 border border-slate-500/20 text-slate-400 text-[10px] font-black uppercase tracking-[0.3em] mb-8"
-          >
-            <Scale className="w-3 h-3 fill-slate-400" /> Marco Normativo
-          </motion.div>
-          <h1 className="text-4xl md:text-6xl font-outfit font-black italic tracking-tighter uppercase text-white mb-4">
-            TÉRMINOS Y <br /> <span className="diamond-gradient-text uppercase">CONDICIONES</span>
-          </h1>
-          <p className="text-slate-500 text-sm font-bold uppercase tracking-widest">Válidos para el Territorio Mexicano e Internacional</p>
-        </header>
+    <div className="max-w-3xl mx-auto px-4 md:px-6 py-16 md:py-24 space-y-8 text-[#1C1917]">
+      <div className="space-y-2 border-b border-[#E6DFD3] pb-6">
+        <span className="text-xs font-extrabold uppercase tracking-wider text-[#C89B3C]">Legal</span>
+        <h1 className="font-editorial text-4xl font-bold text-[#0F291E]">Términos y Condiciones</h1>
+        <p className="text-xs text-[#78716C] font-semibold">Edición Digital 2026 • PicoCero™</p>
+      </div>
 
-        <section className="prose prose-invert prose-slate max-w-none text-slate-400 font-medium leading-relaxed space-y-10">
-          <div className="p-8 rounded-3xl bg-amber-500/5 border border-amber-500/20">
-            <h2 className="text-amber-500 text-lg font-black uppercase italic mb-4">Aviso de Exoneración de Responsabilidad</h2>
-            <p className="text-sm italic leading-relaxed">
-              El contenido de PicoCero™ tiene fines puramente informativos y educativos. La información aquí presentada NO sustituye el consejo, diagnóstico o tratamiento de un médico profesional. Siempre busque el consejo de su médico u otro proveedor de salud calificado con cualquier pregunta que pueda tener sobre su condición médica.
-            </p>
-          </div>
-
-          <div className="space-y-4">
-            <h2 className="text-white text-xl font-black uppercase italic tracking-tight">1. Uso del Sitio</h2>
-            <p>
-              Al acceder a este sitio, usted acepta cumplir con estos términos. Las recetas y consejos son guías generales y usted es responsable de validar que los ingredientes sean aptos para su dieta personal según indicado por su médico.
-            </p>
-          </div>
-
-          <div className="space-y-4">
-            <h2 className="text-white text-xl font-black uppercase italic tracking-tight">2. Propiedad Intelectual</h2>
-            <p>
-              Todos los textos, fotografías y logos en PicoCero™ están protegidos por derechos de autor. Queda estrictamente prohibida su reproducción parcial o total con fines comerciales sin autorización previa por escrito.
-            </p>
-          </div>
-
-          <div className="space-y-4">
-            <h2 className="text-white text-xl font-black uppercase italic tracking-tight">3. Enlaces a Terceros</h2>
-            <p>
-              Este sitio contiene enlaces a sitios externos y programas de afiliados (como Hotmart). PicoCero no se hace responsable por el contenido o las políticas de privacidad de dichos sitios.
-            </p>
-          </div>
-
-          <div className="space-y-4">
-            <h2 className="text-white text-xl font-black uppercase italic tracking-tight">4. Modificaciones</h2>
-            <p>
-              Nos reservamos el derecho de modificar estos términos en cualquier momento. El uso continuado del sitio tras dichos cambios constituirá su aceptación de los mismos.
-            </p>
-          </div>
+      <div className="space-y-6 text-sm text-[#44403C] leading-relaxed bg-white p-8 rounded-3xl border border-[#E6DFD3]">
+        <section className="space-y-2">
+          <h2 className="font-editorial text-lg font-bold text-[#0F291E]">1. Producto Digital y Licencia</h2>
+          <p>
+            La compra del Sistema PicoCero™ 2.0 otorga una licencia personal de uso doméstico para los archivos digitales entregados (libro PRO y bonos tácticos). Queda prohibida su reventa o distribución comercial no autorizada.
+          </p>
+        </section>
+        <section className="space-y-2">
+          <h2 className="font-editorial text-lg font-bold text-[#0F291E]">2. Descargo Informativo</h2>
+          <p>
+            Todo el material gastronómico tiene fines educativos y culinarios. Si vives con diabetes diagnosticada, resistencia a la insulina o condición metabólica, consulta siempre con tu médico tratante antes de realizar cambios en tu dieta o medicación.
+          </p>
+        </section>
+        <section className="space-y-2">
+          <h2 className="font-editorial text-lg font-bold text-[#0F291E]">3. Garantía de 7 Días</h2>
+          <p>
+            Contamos con garantía total de satisfacción durante los primeros 7 días naturales a partir de tu compra.
+          </p>
         </section>
       </div>
     </div>

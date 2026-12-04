@@ -1,91 +1,52 @@
-'use client';
-
 import React from 'react';
-import { Heart, ShieldCheck, Star, Users, Utensils } from 'lucide-react';
-import { motion } from 'framer-motion';
+import { Heart, ShieldCheck, Star, Users } from 'lucide-react';
 
-export default function SobreNosotros() {
+export default function NosotrosPage() {
   return (
-    <div className="min-h-screen pt-32 pb-24 px-4 bg-background">
-      <div className="max-w-4xl mx-auto">
-        <header className="text-center mb-24">
-          <motion.div 
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-primary text-[10px] font-black uppercase tracking-[0.3em] mb-8"
-          >
-            <Star className="w-3 h-3 fill-primary" /> Nuestra Historia
-          </motion.div>
-          <h1 className="text-5xl md:text-8xl font-outfit font-black italic tracking-tighter uppercase text-white mb-8">
-            SABOR QUE <br /> <span className="diamond-gradient-text uppercase">CURA EL ALMA</span>
-          </h1>
-          <p className="text-slate-400 text-xl md:text-3xl font-medium leading-relaxed italic">
-            "PicoCero™ nació de una idea simple: Nadie debería tener que elegir entre su comida favorita y su salud."
+    <div className="max-w-4xl mx-auto px-4 md:px-6 py-16 md:py-24 space-y-12 text-[#1C1917]">
+      <div className="space-y-4">
+        <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#E9F2EC] text-[#0F291E] text-xs font-extrabold uppercase tracking-wider">
+          Nuestra Historia
+        </span>
+        <h1 className="font-editorial text-4xl md:text-6xl font-bold text-[#0F291E] leading-tight">
+          Comida real y sabor de casa sin vivir peleado con tu glucosa
+        </h1>
+        <p className="text-[#57534E] text-lg md:text-xl leading-relaxed">
+          PicoCero™ nació con un objetivo claro: dejar atrás las dietas imposibles llenas de ingredientes raros y devolver el placer de comer pan caliente, tacos, postres y bebidas mexicanas con criterio nutricional práctico.
+        </p>
+      </div>
+
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div className="p-8 rounded-3xl bg-white border border-[#E6DFD3] space-y-3">
+          <Heart className="w-6 h-6 text-[#C89B3C]" />
+          <h2 className="font-editorial text-2xl font-bold text-[#0F291E]">Sabor Familiar</h2>
+          <p className="text-sm text-[#57534E] leading-relaxed">
+            No necesitas cocinar distinto al resto de tu familia. Ajustamos la matriz de harina, grasa saludable y fibra para que todos disfruten el mismo platillo.
           </p>
-        </header>
+        </div>
 
-        <section className="space-y-16 text-slate-300 text-lg md:text-xl leading-relaxed font-medium">
-          <motion.div 
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="p-10 md:p-14 rounded-[3.5rem] bg-slate-900 border border-white/5 shadow-2xl space-y-8"
-          >
-            <h2 className="text-3xl font-outfit font-black text-white italic uppercase tracking-tighter flex items-center gap-4">
-              <Utensils className="w-8 h-8 text-primary" /> El Origen
-            </h2>
-            <p>
-              En México, la comida es mucho más que nutrición; es familia, es fiesta y es identidad. Sin embargo, para millones de nosotros que vivimos con diabetes o buscamos controlar nuestra glucosa, sentarse a la mesa se había convertido en un campo de batalla lleno de miedos y prohibiciones.
-            </p>
-            <p>
-              Vimos cómo nuestras recetas tradicionales —esas que han pasado de generación en generación— eran tachadas de "prohibidas". Decidimos que eso tenía que cambiar.
-            </p>
-          </motion.div>
+        <div className="p-8 rounded-3xl bg-white border border-[#E6DFD3] space-y-3">
+          <ShieldCheck className="w-6 h-6 text-[#0F291E]" />
+          <h2 className="font-editorial text-2xl font-bold text-[#0F291E]">Criterio Honesto</h2>
+          <p className="text-sm text-[#57534E] leading-relaxed">
+            Cada fórmula en la Edición 2.0 indica porciones mexicanas claras, orden de ingesta y sustituciones disponibles en cualquier súper o mercado local.
+          </p>
+        </div>
+      </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            <motion.div 
-               initial={{ opacity: 0, scale: 0.95 }}
-               whileInView={{ opacity: 1, scale: 1 }}
-               viewport={{ once: true }}
-               className="p-10 rounded-[2.5rem] bg-white/5 border border-white/5 space-y-6"
-            >
-              <Users className="w-10 h-10 text-primary" />
-              <h3 className="text-xl font-outfit font-black text-white uppercase italic tracking-widest">Nuestra Comunidad</h3>
-              <p className="text-base text-slate-400 leading-relaxed">
-                PicoCero™ no es solo un sitio de recetas; es un refugio para quienes buscan retomar el control de su vida sin sacrificar el placer de un buen taco, un mole o unos chilaquiles.
-              </p>
-            </motion.div>
-
-            <motion.div 
-               initial={{ opacity: 0, scale: 0.95 }}
-               whileInView={{ opacity: 1, scale: 1 }}
-               viewport={{ once: true }}
-               transition={{ delay: 0.1 }}
-               className="p-10 rounded-[2.5rem] bg-white/5 border border-white/5 space-y-6"
-            >
-              <ShieldCheck className="w-10 h-10 text-emerald-400" />
-              <h3 className="text-xl font-outfit font-black text-white uppercase italic tracking-widest">Ciencia y Sabor</h3>
-              <p className="text-base text-slate-400 leading-relaxed">
-                Cada ingrediente en nuestras recetas es seleccionado bajo un estricto criterio: impacto glucémico mínimo y sabor máximo. Usamos la ciencia para blindar tu salud.
-              </p>
-            </motion.div>
+      <div className="p-8 md:p-10 rounded-3xl bg-[#0F291E] text-white flex flex-col md:flex-row items-center justify-between gap-6">
+        <div className="space-y-2">
+          <div className="flex items-center gap-2 text-[#C89B3C] text-xs font-extrabold uppercase tracking-widest">
+            <Users className="w-4 h-4" /> Comunidad en México y LATAM
           </div>
-
-          <motion.div 
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="text-center py-20 border-t border-white/5"
-          >
-            <Heart className="w-16 h-16 text-primary mx-auto mb-8 animate-pulse-soft" />
-            <h2 className="text-4xl font-outfit font-black text-white italic uppercase tracking-tighter mb-6">
-              NUESTRO COMPROMISO <br /> <span className="diamond-gradient-text uppercase">ERES TÚ</span>
-            </h2>
-            <p className="max-w-2xl mx-auto text-slate-500 italic">
-              Estamos aquí para acompañarte en cada comida, recordándote que cuidar tu azúcar puede ser la experiencia más deliciosa de tu día. Bienvenidos a la familia PicoCero.
-            </p>
-          </motion.div>
-        </section>
+          <h3 className="font-editorial text-2xl font-bold">¿Listo para conocer el Sistema 2.0?</h3>
+        </div>
+        <a
+          href="/#comprar"
+          className="px-6 py-3.5 rounded-full bg-[#C89B3C] text-[#1C1917] font-extrabold text-sm shrink-0 flex items-center gap-2"
+        >
+          <Star className="w-4 h-4 fill-[#1C1917]" /> Ver Sistema Completo
+        </a>
       </div>
     </div>
   );
