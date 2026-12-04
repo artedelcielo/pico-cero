@@ -46,3 +46,14 @@ video-factory/clips_input/*
 video-factory/music_input/*
 video-factory/output_videos/*
 !video-factory/*/.gitkeep
+
+# paid digital product deliverables & local render caches (keep private/local)
+/deliverables/
+/hyperframes-studio/node_modules/
+/hyperframes-studio/*/.hyperframes/
+/hyperframes-studio/*/.media/
+/hyperframes-studio/*/*.mp4
+/hyperframes-studio/*/assets/narration*
+/tmp_pdf_preview/
+*.pyc
+__pycache__/

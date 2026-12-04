@@ -22,9 +22,9 @@ const outfit = Outfit({
 
 export const metadata: Metadata = {
   metadataBase: new URL(OFFER_CONFIG.siteUrl),
-  title: "PicoCero | Cocina Mexicana y Casera Sin Picos de Azúcar",
+  title: "PicoCero™ | 50 Antojos Reales Sin Picos de Azúcar (Recetario + Guías)",
   description:
-    "Recetas prácticas de casa con ingredientes accesibles de mercado para disfrutar sin descuidar tu glucosa. Incluye guía gratuita por WhatsApp y recetario completo.",
+    "Vuelve a disfrutar pan de ajo, waffles, tacos crujientes, postres fríos y bebidas mexicanas en 5 a 15 minutos sin disparar tu glucosa. Incluye Guía de OXXO & Taquerías y Plan de 14 Días.",
   verification: {
     google: "WVY5w25B8whEaxu6gM1XjsccSwRQkMpeHQQ0ua-oYMY",
   },
@@ -104,8 +104,8 @@ gtag('config', '${gaId}');`}
                   </Link>
                 </li>
                 <li>
-                  <Link href="/recetas" className="hover:text-[#10b981] transition-colors">
-                    Todas las Recetas
+                  <Link href="/#comprar" className="hover:text-[#10b981] transition-colors">
+                    Obtener Sistema Completo
                   </Link>
                 </li>
               </ul>

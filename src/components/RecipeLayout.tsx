@@ -235,13 +235,13 @@ export default function RecipeLayout({
           {/* CTA de Conversión Lateral */}
           <div className="glass-card p-6 rounded-3xl bg-gradient-to-br from-[#d4af37]/20 to-slate-900 border border-[#d4af37]/30 space-y-4">
             <h4 className="text-[#d4af37] font-black text-xs uppercase tracking-widest">
-              Pack Completo (${OFFER_CONFIG.currentPriceUsd} USD)
+              Sistema PicoCero 2.0 (${OFFER_CONFIG.currentPriceUsd} USD)
             </h4>
             <p className="text-white font-black text-lg leading-tight italic uppercase">
-              ¿Quieres 200 recetas + 5 bonos en tu celular?
+              ¿Quieres 50 Antojos Reales + 2 Bonos en tu celular?
             </p>
             <p className="text-slate-300 text-xs leading-relaxed">
-              Incluye desayunos, almuerzos, panes sin trigo, postres y jugoterapia práctica con garantía de 7 días.
+              Incluye panes de sart&eacute;n 5 min, comidas airfryer, postres reales, Gu&iacute;a OXXO/Taquer&iacute;as y Plan 14 D&iacute;as con garant&iacute;a de 7 d&iacute;as.
             </p>
             <CheckoutLink
               source="recipe_sidebar"
@@ -343,7 +343,7 @@ export default function RecipeLayout({
               className="w-full pointer-events-auto bg-[#d4af37] text-background p-4 rounded-2xl flex items-center justify-between gap-4 font-black italic uppercase shadow-[0_15px_35px_rgba(212,175,55,0.4)] border border-white/20"
             >
               <div className="flex flex-col items-start leading-none">
-                <span className="text-[9px] opacity-80 mb-1">PACK 200 RECETAS + 5 BONOS</span>
+                <span className="text-[9px] opacity-80 mb-1">50 ANTOJOS + 2 BONOS</span>
                 <span className="text-sm">ACCESO INMEDIATO</span>
               </div>
               <div className="flex items-center gap-2 bg-background/15 py-2 px-3.5 rounded-xl">

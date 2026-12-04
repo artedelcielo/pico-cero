@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="es" data-composition-id="scene-prep" data-composition-duration="8.45">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Escena 3 — Hervir, Colar, Hielo y Limón</title>
+  </head>
+  <body>
+    <template>
+      <div class="hf-scene-root" data-scene="prep" data-composition-id="scene-prep" data-duration="8.45" data-fps="30">
+        <style>
+          *,
+          *::before,
+          *::after {
+            box-sizing: border-box;
+          }
+          [data-scene="prep"] {
+            position: absolute;
+            inset: 0;
+            overflow: hidden;
+            background: #2b211b;
+            font-family: "Plus Jakarta Sans", "Segoe UI", system-ui, sans-serif;
+          }
+          .prep-world {
+            position: absolute;
+            inset: 0;
+          }
+          .phase-boil,
+          .phase-pitcher {
+            position: absolute;
+            inset: 0;
+          }
+          .hero-svg {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+          }
+          .ing-chips {
+            position: absolute;
+            top: 282px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 820px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+          }
+          .ing-chip {
+            padding: 9px 15px;
+            border-radius: 999px;
+            background: rgba(18, 14, 12, 0.9);
+            border: 2.5px solid #fde047;
+            color: #fffbeb;
+            font-size: 29px;
+            font-weight: 800;
+            box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+            opacity: 0;
+          }
+          .ing-chip.ruby {
+            border-color: #fb7185;
+          }
+          .ing-chip.cin {
+            border-color: #f59e0b;
+          }
+          .timer-pill {
+            position: absolute;
+            top: 438px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: inline-flex;
+            align-items: center;
+            gap: 14px;
+            padding: 14px 34px;
+            border-radius: 22px;
+            background: #9f1239;
+            border: 3px solid #fde047;
+            color: #ffffff;
+            font-size: 42px;
+            font-weight: 900;
+            box-shadow: 0 14px 34px rgba(0, 0, 0, 0.42);
+            opacity: 0;
+          }
+          .serve-banner {
+            position: absolute;
+            top: 288px;
+            left: 50%;
+            transform: translateX(-50%);
+            padding: 14px 36px;
+            border-radius: 999px;
+            background: #14281f;
+            border: 3px solid #4ade80;
+            color: #ffffff;
+            font-size: 42px;
+            font-weight: 900;
+            white-space: nowrap;
+            box-shadow: 0 14px 30px rgba(0, 0, 0, 0.32);
+            opacity: 0;
+          }
+          .serve-banner span {
+            color: #a3e635;
+          }
+        </style>
+
+        <div id="clip-prep" class="clip" data-start="0" data-duration="8.45" data-track-index="0">
+          <div class="prep-world">
+            <!-- PHASE 3A: STOVETOP BOIL (0s - 5.55s) -->
+            <div class="phase-boil">
+              <svg class="hero-svg" viewBox="0 0 1080 1920" aria-hidden="true">
+                <defs>
+                  <linearGradient id="stoveWall" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#3c2f28" />
+                    <stop offset="60%" stop-color="#271d18" />
+                    <stop offset="100%" stop-color="#191310" />
+                  </linearGradient>
+                  <linearGradient id="potBody" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#475569" />
+                    <stop offset="35%" stop-color="#334155" />
+                    <stop offset="100%" stop-color="#0f172a" />
+                  </linearGradient>
+                  <linearGradient id="rubyBroth" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#e11d48" />
+                    <stop offset="100%" stop-color="#881337" />
+                  </linearGradient>
+                </defs>
+
+                <!-- Warm tile stovetop wall -->
+                <rect x="0" y="0" width="1080" height="1920" fill="url(#stoveWall)" />
+                <rect x="0" y="540" width="1080" height="440" fill="#59473d" opacity="0.65" />
+                <line x1="0" y1="690" x2="1080" y2="690" stroke="rgba(255,235,205,0.14)" stroke-width="4" />
+                <line x1="0" y1="815" x2="1080" y2="815" stroke="rgba(255,235,205,0.14)" stroke-width="4" />
+                <!-- Stove stainless top & front -->
+                <rect x="0" y="980" width="1080" height="120" fill="#64748b" />
+                <rect x="0" y="980" width="1080" height="12" fill="#94a3b8" />
+                <rect x="0" y="1100" width="1080" height="820" fill="#1e293b" />
+                <!-- Cast iron grate -->
+                <rect x="265" y="948" width="550" height="32" rx="10" fill="#0f172a" />
+
+                <!-- Gas Burner Flames (taller glowing tips around pot bottom) -->
+                <g class="gas-flames">
+                  <path d="M350 962 Q374 875 398 962 Z" fill="#38bdf8" />
+                  <path d="M420 962 Q448 864 476 962 Z" fill="#0ea5e9" />
+                  <path d="M506 962 Q540 855 574 962 Z" fill="#38bdf8" />
+                  <path d="M604 962 Q632 864 660 962 Z" fill="#0ea5e9" />
+                  <path d="M682 962 Q706 875 730 962 Z" fill="#38bdf8" />
+                  <path d="M518 962 Q540 890 562 962 Z" fill="#fde047" />
+                </g>
+
+                <!-- Enamel Cooking Pot (Cutaway front window feel for broth) -->
+                <g class="cook-pot">
+                  <!-- Pot handles -->
+                  <path d="M262 720 C215 720 215 775 268 775" stroke="#94a3b8" stroke-width="18" fill="none" stroke-linecap="round" />
+                  <path d="M818 720 C865 720 865 775 812 775" stroke="#94a3b8" stroke-width="18" fill="none" stroke-linecap="round" />
+                  <!-- Pot outer wall -->
+                  <path d="M270 675 L810 675 L790 920 C786 942 768 952 540 952 C312 952 294 942 290 920 Z" fill="url(#potBody)" />
+                  <!-- Broth cutaway inside pot upper rim -->
+                  <ellipse cx="540" cy="675" rx="270" ry="44" fill="#cbd5e1" />
+                  <ellipse class="broth-clear" cx="540" cy="675" rx="250" ry="36" fill="#7dd3fc" />
+                  <ellipse class="broth-ruby" cx="540" cy="675" rx="250" ry="36" fill="url(#rubyBroth)" opacity="0" />
+                  <!-- Specular highlight on pot -->
+                  <path d="M312 725 L322 900" stroke="rgba(255,255,255,0.22)" stroke-width="16" stroke-linecap="round" />
+                </g>
+
+                <!-- Dropping Ingredients -->
+                <g class="drop-water" opacity="0">
+                  <path d="M525 410 C505 460 515 510 540 530 C565 510 575 460 555 410 Z" fill="#bae6fd" />
+                  <circle cx="485" cy="545" r="14" fill="#e0f2fe" />
+                  <circle cx="595" cy="555" r="12" fill="#e0f2fe" />
+                </g>
+                <g class="drop-jamaica" opacity="0">
+                  <path d="M490 480 C465 445 505 425 530 462 C555 435 585 465 555 498 C535 518 505 510 490 480 Z" fill="#e11d48" />
+                  <circle cx="465" cy="515" r="16" fill="#be123c" />
+                  <circle cx="605" cy="510" r="14" fill="#fb7185" />
+                </g>
+                <g class="drop-canela" opacity="0">
+                  <rect x="498" y="468" width="110" height="32" rx="14" transform="rotate(-24 553 484)" fill="#b45309" stroke="#78350f" stroke-width="4" />
+                </g>
+
+                <!-- Rising Steam Ribbons -->
+                <g class="steam-group" opacity="0">
+                  <path class="steam-1" d="M415 620 Q385 550 420 480 Q450 415 410 355" stroke="rgba(255,248,240,0.68)" stroke-width="12" stroke-linecap="round" fill="none" />
+                  <path class="steam-2" d="M540 615 Q575 540 535 465 Q505 400 545 335" stroke="rgba(255,248,240,0.8)" stroke-width="14" stroke-linecap="round" fill="none" />
+                  <path class="steam-3" d="M665 620 Q635 550 670 485 Q695 420 660 360" stroke="rgba(255,248,240,0.62)" stroke-width="11" stroke-linecap="round" fill="none" />
+                </g>
+              </svg>
+
+              <div class="ing-chips">
+                <div class="ing-chip chip-water">4 tazas de agua</div>
+                <div class="ing-chip ruby chip-jam">½ taza jamaica</div>
+                <div class="ing-chip cin chip-cin">1 raja canela</div>
+              </div>
+              <div class="timer-pill">⏱ Hervir 5 MIN</div>
+            </div>
+
+            <!-- PHASE 3B: STRAIN, ICE & LIME (5.55s - 8.45s) -->
+            <div class="phase-pitcher" opacity="0">
+              <svg class="hero-svg" viewBox="0 0 1080 1920" aria-hidden="true">
+                <defs>
+                  <linearGradient id="pitcherWall" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#fbf3e4" />
+                    <stop offset="58%" stop-color="#ebd4b6" />
+                    <stop offset="100%" stop-color="#d7b993" />
+                  </linearGradient>
+                  <linearGradient id="rubyDrink" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#e11d48" />
+                    <stop offset="55%" stop-color="#9f1239" />
+                    <stop offset="100%" stop-color="#58081e" />
+                  </linearGradient>
+                  <clipPath id="pitcherFillClip">
+                    <path d="M368 622 L712 622 L690 1030 C688 1046 668 1054 540 1054 C412 1054 392 1046 390 1030 Z" />
+                  </clipPath>
+                </defs>
+
+                <!-- Sunlit Counter Background -->
+                <rect x="0" y="0" width="1080" height="1920" fill="url(#pitcherWall)" />
+                <rect x="0" y="980" width="1080" height="110" fill="#a86d3e" />
+                <rect x="0" y="980" width="1080" height="10" fill="#d39a67" />
+                <rect x="0" y="1090" width="1080" height="830" fill="#1e3529" />
+
+                <!-- Contact shadow -->
+                <ellipse cx="540" cy="1072" rx="185" ry="22" fill="rgba(45, 22, 10, 0.35)" />
+
+                <!-- Crystal Glass Pitcher -->
+                <path d="M708 665 C805 665 815 895 696 925" stroke="rgba(255,255,255,0.65)" stroke-width="26" fill="none" stroke-linecap="round" />
+                <path d="M352 605 L728 605 L700 1040 C698 1058 674 1066 540 1066 C406 1066 382 1058 380 1040 Z" fill="rgba(255,255,255,0.34)" stroke="rgba(255,255,255,0.75)" stroke-width="8" />
+
+                <!-- Rising Ruby Liquid Inside Pitcher -->
+                <g clip-path="url(#pitcherFillClip)">
+                  <rect class="liquid-level" x="350" y="640" width="380" height="440" fill="url(#rubyDrink)" />
+                </g>
+
+                <!-- Pouring Stream through Strainer -->
+                <g class="pour-group">
+                  <path class="pour-stream" d="M510 380 Q538 495 540 760" stroke="#be123c" stroke-width="28" stroke-linecap="round" fill="none" />
+                  <!-- Mesh Strainer -->
+                  <path d="M405 585 Q540 658 675 585 Z" fill="#94a3b8" stroke="#475569" stroke-width="6" />
+                  <line x1="675" y1="585" x2="860" y2="572" stroke="#64748b" stroke-width="16" stroke-linecap="round" />
+                </g>
+
+                <!-- Ice Cubes -->
+                <g class="ice-cubes" opacity="0">
+                  <rect x="435" y="695" width="76" height="72" rx="14" transform="rotate(-14 473 731)" fill="rgba(224,242,254,0.82)" stroke="#ffffff" stroke-width="5" />
+                  <rect x="520" y="668" width="78" height="74" rx="14" transform="rotate(18 559 705)" fill="rgba(224,242,254,0.85)" stroke="#ffffff" stroke-width="5" />
+                  <rect x="578" y="732" width="70" height="68" rx="14" transform="rotate(-8 613 766)" fill="rgba(224,242,254,0.78)" stroke="#ffffff" stroke-width="5" />
+                </g>
+
+                <!-- Lime Wedge + Drops -->
+                <g class="lime-squeeze" opacity="0">
+                  <g transform="translate(650, 445) rotate(-25)">
+                    <path d="M-85 0 A85 85 0 0 0 85 0 Z" fill="#15803d" />
+                    <path d="M-72 0 A72 72 0 0 0 72 0 Z" fill="#bef264" />
+                    <path d="M-60 4 L0 58 M0 4 L0 64 M60 4 L0 58" stroke="#ecfccb" stroke-width="5" />
+                  </g>
+                  <path class="lime-drop-1" d="M598 515 C588 538 594 554 606 554 C618 554 624 538 614 515 Z" fill="#a3e635" />
+                  <path class="lime-drop-2" d="M555 545 C546 566 552 580 562 580 C572 580 578 566 569 545 Z" fill="#bef264" />
+                </g>
+
+                <!-- Glass reflection streak -->
+                <path d="M398 655 L414 1015" stroke="rgba(255,255,255,0.48)" stroke-width="14" stroke-linecap="round" />
+              </svg>
+
+              <div class="serve-banner">Cuelas + Hielo + <span>Limón</span></div>
+            </div>
+          </div>
+        </div>
+
+        <script>
+          (function () {
+            "use strict";
+            var scriptEl = document.currentScript;
+            var root =
+              (scriptEl && scriptEl.closest && scriptEl.closest('[data-scene="prep"]')) ||
+              document.querySelector('[data-scene="prep"]');
+
+            var phaseBoil = root.querySelector(".phase-boil");
+            var phasePitcher = root.querySelector(".phase-pitcher");
+            var flames = root.querySelector(".gas-flames");
+            var pot = root.querySelector(".cook-pot");
+            var brothRuby = root.querySelector(".broth-ruby");
+            var steam = root.querySelector(".steam-group");
+            var dropWater = root.querySelector(".drop-water");
+            var dropJam = root.querySelector(".drop-jamaica");
+            var dropCin = root.querySelector(".drop-canela");
+            var chipWater = root.querySelector(".chip-water");
+            var chipJam = root.querySelector(".chip-jam");
+            var chipCin = root.querySelector(".chip-cin");
+            var timerPill = root.querySelector(".timer-pill");
+
+            var liquidLevel = root.querySelector(".liquid-level");
+            var pourGroup = root.querySelector(".pour-group");
+            var iceCubes = root.querySelector(".ice-cubes");
+            var limeSqueeze = root.querySelector(".lime-squeeze");
+            var limeDrop1 = root.querySelector(".lime-drop-1");
+            var limeDrop2 = root.querySelector(".lime-drop-2");
+            var serveBanner = root.querySelector(".serve-banner");
+
+            var tl = gsap.timeline({ paused: true });
+
+            // Phase 3A: Stovetop entrance
+            tl.fromTo(pot, { scale: 0.94, transformOrigin: "540px 820px" }, { scale: 1, duration: 0.45, ease: "power3.out" }, 0);
+            tl.fromTo(flames, { scaleY: 0.86, transformOrigin: "540px 950px" }, { scaleY: 1.18, duration: 0.2, repeat: 24, yoyo: true, ease: "sine.inOut" }, 0);
+
+            // Water drop (0.45s -> "4 tazas de agua")
+            tl.fromTo(chipWater, { opacity: 0, y: 18, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.3, ease: "back.out(1.6)" }, 0.4);
+            tl.fromTo(dropWater, { opacity: 0, y: -70 }, { opacity: 1, y: 120, duration: 0.6, ease: "power2.in" }, 0.45);
+            tl.to(dropWater, { opacity: 0, duration: 0.14 }, 1.1);
+
+            // Jamaica drop (2.2s -> "media taza de jamaica")
+            tl.fromTo(chipJam, { opacity: 0, y: 18, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.3, ease: "back.out(1.6)" }, 2.1);
+            tl.fromTo(dropJam, { opacity: 0, y: -90, rotation: -12 }, { opacity: 1, y: 155, rotation: 16, duration: 0.6, ease: "power2.in" }, 2.2);
+            tl.to(dropJam, { opacity: 0, duration: 0.14 }, 2.85);
+            tl.fromTo(brothRuby, { opacity: 0 }, { opacity: 1, duration: 1.1, ease: "power2.inOut" }, 2.55);
+
+            // Cinnamon drop (3.65s -> "una raja de canela")
+            tl.fromTo(chipCin, { opacity: 0, y: 18, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.3, ease: "back.out(1.6)" }, 3.55);
+            tl.fromTo(dropCin, { opacity: 0, y: -80 }, { opacity: 1, y: 160, duration: 0.55, ease: "power2.in" }, 3.65);
+            tl.to(dropCin, { opacity: 0, duration: 0.14 }, 4.25);
+
+            // Timer 5 min + rising steam (3.9s -> "por 5 minutos")
+            tl.fromTo(timerPill, { opacity: 0, scale: 0.85, y: 14 }, { opacity: 1, scale: 1, y: 0, duration: 0.35, ease: "back.out(1.8)" }, 3.95);
+            tl.fromTo(steam, { opacity: 0, y: 35 }, { opacity: 0.95, y: -38, duration: 1.25, ease: "power1.out" }, 4.05);
+
+            // Quick zoom-cut transition at t=5.45s into Phase 3B (pitcher)
+            tl.to(phaseBoil, { scale: 1.16, opacity: 0, duration: 0.3, ease: "power3.in" }, 5.3);
+            tl.fromTo(phasePitcher, { opacity: 0, scale: 1.08 }, { opacity: 1, scale: 1, duration: 0.32, ease: "power3.out" }, 5.5);
+
+            // Phase 3B: Strain, Pour, Ice & Lime (5.55s - 8.45s)
+            tl.fromTo(serveBanner, { opacity: 0, y: -16 }, { opacity: 1, y: 0, duration: 0.32, ease: "back.out(1.5)" }, 5.65);
+            tl.fromTo(pourGroup, { opacity: 0, y: -30 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, 5.6);
+            tl.fromTo(liquidLevel, { y: 390 }, { y: 20, duration: 1.45, ease: "power2.out" }, 5.65);
+
+            // Strainer exits slightly as ice drops ("agregas hielo" at t=6.75s)
+            tl.to(pourGroup, { opacity: 0, y: -40, duration: 0.3, ease: "power2.in" }, 6.65);
+            tl.fromTo(
+              iceCubes,
+              { opacity: 0, y: -190 },
+              { opacity: 1, y: 0, duration: 0.55, ease: "bounce.out" },
+              6.78
+            );
+
+            // Lime squeeze ("y un toque de limón" at t=7.55s)
+            tl.fromTo(limeSqueeze, { opacity: 0, y: -40, rotation: 10 }, { opacity: 1, y: 0, rotation: 0, duration: 0.35, ease: "back.out(1.6)" }, 7.55);
+            tl.fromTo([limeDrop1, limeDrop2], { y: 0, opacity: 0 }, { y: 125, opacity: 1, duration: 0.5, stagger: 0.1, ease: "power2.in" }, 7.72);
+
+            tl.seek(0);
+            window.__timelines = window.__timelines || {};
+            window.__timelines["scene-prep"] = tl;
+          })();
+        </script>
+      </div>
+    </template>
+  </body>
+</html>

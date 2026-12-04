@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="es" data-composition-id="scene-contrast" data-composition-duration="6.60">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Escena 2 — Sale Refresco, Entran Jamaica y Canela</title>
+  </head>
+  <body>
+    <template>
+      <div class="hf-scene-root" data-scene="contrast" data-composition-id="scene-contrast" data-duration="6.60" data-fps="30">
+        <style>
+          *,
+          *::before,
+          *::after {
+            box-sizing: border-box;
+          }
+          [data-scene="contrast"] {
+            position: absolute;
+            inset: 0;
+            overflow: hidden;
+            background: #f5ebd9;
+            font-family: "Plus Jakarta Sans", "Segoe UI", system-ui, sans-serif;
+          }
+          .ct-cam {
+            position: absolute;
+            inset: 0;
+            transform-origin: 50% 50%;
+          }
+          .ct-wall {
+            position: absolute;
+            inset: 0;
+            background:
+              radial-gradient(circle at 75% 22%, rgba(254, 243, 199, 0.9) 0%, rgba(254, 243, 199, 0) 55%),
+              linear-gradient(180deg, #fcf4e6 0%, #eed9be 58%, #dec4a4 100%);
+          }
+          .ct-tiles {
+            position: absolute;
+            left: 0;
+            right: 0;
+            top: 690px;
+            height: 290px;
+            background-color: #f4efe6;
+            background-image:
+              linear-gradient(rgba(166, 144, 120, 0.22) 2px, transparent 2px),
+              linear-gradient(90deg, rgba(166, 144, 120, 0.22) 2px, transparent 2px);
+            background-size: 90px 56px;
+            border-top: 6px solid #c9b296;
+          }
+          .ct-svg {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+          }
+          .ct-title {
+            position: absolute;
+            top: 288px;
+            left: 50%;
+            transform: translateX(-50%);
+            padding: 14px 36px;
+            border-radius: 999px;
+            background: #2b181c;
+            border: 3px solid #f43f5e;
+            box-shadow: 0 14px 32px rgba(45, 16, 24, 0.24);
+            opacity: 0;
+          }
+          .ct-title-txt {
+            color: #fff7ed;
+            font-size: 42px;
+            font-weight: 900;
+            white-space: nowrap;
+            letter-spacing: -0.02em;
+          }
+          .ct-title-txt span {
+            color: #fde047;
+          }
+          .ct-chip {
+            position: absolute;
+            padding: 10px 22px;
+            border-radius: 16px;
+            background: #172720;
+            border: 2.5px solid #4ade80;
+            color: #ffffff;
+            font-size: 29px;
+            font-weight: 800;
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.25);
+            opacity: 0;
+            white-space: nowrap;
+          }
+          .ct-chip-jam {
+            top: 1030px;
+            left: 365px;
+            border-color: #fb7185;
+          }
+          .ct-chip-cin {
+            top: 1030px;
+            right: 120px;
+            border-color: #f59e0b;
+          }
+        </style>
+
+        <div id="clip-contrast" class="clip" data-start="0" data-duration="6.60" data-track-index="0">
+          <div class="ct-cam">
+            <div class="ct-wall"></div>
+            <div class="ct-tiles"></div>
+
+            <svg class="ct-svg" viewBox="0 0 1080 1920" aria-hidden="true">
+              <defs>
+                <clipPath id="ct-eye-l"><ellipse cx="-35" cy="-96" rx="21" ry="18" /></clipPath>
+                <clipPath id="ct-eye-r"><ellipse cx="35" cy="-96" rx="21" ry="18" /></clipPath>
+                <linearGradient id="ct-apron" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#f7efe2" />
+                  <stop offset="62%" stop-color="#efe3cf" />
+                  <stop offset="100%" stop-color="#dccbb2" />
+                </linearGradient>
+                <radialGradient id="ct-petal" cx="40%" cy="35%" r="70%">
+                  <stop offset="0%" stop-color="#e11d48" />
+                  <stop offset="55%" stop-color="#9f1239" />
+                  <stop offset="100%" stop-color="#58081e" />
+                </radialGradient>
+                <linearGradient id="ct-cin" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#c97b42" />
+                  <stop offset="55%" stop-color="#8b4513" />
+                  <stop offset="100%" stop-color="#522608" />
+                </linearGradient>
+              </defs>
+
+              <!-- MATEO CHEF RIG (Locked shoulder push-arm + welded neck + unified breathing!) -->
+              <g class="ct-mateo-body">
+                <!-- Push Arm starting deep inside right shoulder (468, 742) -->
+                <g transform="translate(468, 742)">
+                  <g class="ct-push-arm">
+                    <circle cx="0" cy="0" r="240" fill="transparent" />
+                    <path d="M0 0 C68 46 112 114 156 146" stroke="#1e402f" stroke-width="54" stroke-linecap="round" fill="none" />
+                    <path d="M156 146 L204 144" stroke="#c8865c" stroke-width="38" stroke-linecap="round" fill="none" />
+                    <circle cx="212" cy="144" r="22" fill="#c8865c" />
+                  </g>
+                </g>
+
+                <!-- Torso + Welded Neck (waist down to y=1005 behind counter) -->
+                <g class="ct-torso">
+                  <path d="M215 1005 C215 765 255 680 360 680 C465 680 510 765 510 1005 Z" fill="#2d5a43" />
+                  <path d="M368 680 C465 680 510 765 510 1005 L392 1005 C392 840 388 725 368 680 Z" fill="#1e402f" />
+                  <rect x="326" y="600" width="70" height="122" rx="22" fill="#c9855b" />
+                  <path d="M292 695 L280 1005 L450 1005 L436 695" fill="url(#ct-apron)" />
+                </g>
+
+                <!-- Head Pivot centered at Jaw/Neck Socket (361, 636) -->
+                <g transform="translate(361, 636)">
+                  <g class="ct-head">
+                    <circle cx="0" cy="0" r="250" fill="transparent" />
+                    <ellipse cx="-93" cy="-84" rx="17" ry="27" fill="#cf8d62" />
+                    <ellipse cx="93" cy="-84" rx="17" ry="27" fill="#ae6e47" />
+                    <rect x="-87" y="-214" width="174" height="218" rx="74" fill="#de9e74" />
+                    <path d="M11 -214 C63 -214 87 -174 87 -121 L87 -78 C87 -26 49 4 -1 4 C29 -24 37 -68 33 -126 C29 -171 23 -200 11 -214 Z" fill="#be7c53" />
+                    <path d="M1 -108 L13 -74 L-5 -68" stroke="#a6643e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+                    <path d="M-93 -134 C-101 -212 -61 -258 3 -258 C69 -258 103 -212 91 -132 C79 -168 63 -184 31 -190 C-5 -196 -35 -184 -65 -174 C-83 -168 -89 -150 -93 -134 Z" fill="#1e242f" />
+
+                    <g>
+                      <ellipse cx="-35" cy="-96" rx="21" ry="18" fill="#ffffff" />
+                      <ellipse cx="35" cy="-96" rx="21" ry="18" fill="#ffffff" />
+                      <g clip-path="url(#ct-eye-l)"><circle cx="-27" cy="-94" r="9.5" fill="#2b1b12" /></g>
+                      <g clip-path="url(#ct-eye-r)"><circle cx="43" cy="-94" r="9.5" fill="#2b1b12" /></g>
+                      <rect class="ct-lid" x="-59" y="-118" width="120" height="44" fill="#de9e74" opacity="0" />
+                    </g>
+
+                    <path d="M-57 -128 Q-35 -140 -15 -128" stroke="#1e242f" stroke-width="8" stroke-linecap="round" fill="none" />
+                    <path d="M15 -128 Q35 -140 57 -128" stroke="#1e242f" stroke-width="8" stroke-linecap="round" fill="none" />
+                    <path d="M-29 -46 Q1 -24 31 -48" stroke="#6f3622" stroke-width="6.5" stroke-linecap="round" fill="none" />
+                  </g>
+                </g>
+              </g>
+
+              <!-- Counter & cabinet over Mateo waist -->
+              <rect x="0" y="968" width="1080" height="110" fill="#a86d3e" />
+              <rect x="0" y="968" width="1080" height="10" fill="#d39a67" />
+              <rect x="0" y="1078" width="1080" height="842" fill="#1e3529" />
+              <rect x="85" y="1135" width="420" height="640" rx="18" fill="none" stroke="#2a4838" stroke-width="6" />
+              <rect x="575" y="1135" width="420" height="640" rx="18" fill="none" stroke="#2a4838" stroke-width="6" />
+
+              <g class="ct-soda-exit">
+                <path d="M718 744 L778 744 L796 806 L796 972 C796 984 784 990 748 990 C712 990 700 984 700 972 L700 806 Z" fill="#b91c1c" />
+                <rect x="730" y="698" width="36" height="48" rx="6" fill="#dc2626" />
+                <rect x="724" y="688" width="48" height="16" rx="5" fill="#fde047" />
+                <rect x="700" y="832" width="96" height="68" fill="#18181b" />
+                <text data-layout-ignore x="748" y="874" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="900">JARABE</text>
+                <path d="M694 750 L802 940 M802 750 L694 940" stroke="#ef4444" stroke-width="20" stroke-linecap="round" />
+              </g>
+
+              <g class="ct-board" opacity="0">
+                <ellipse cx="645" cy="1008" rx="285" ry="26" fill="rgba(35, 16, 6, 0.35)" />
+                <rect x="365" y="950" width="560" height="58" rx="18" fill="#824c25" />
+                <rect x="365" y="942" width="560" height="42" rx="16" fill="#d9a16c" stroke="#b97b45" stroke-width="4" />
+              </g>
+
+              <g class="ct-jamaica" opacity="0">
+                <ellipse cx="525" cy="962" rx="95" ry="18" fill="rgba(68, 12, 24, 0.32)" />
+                <path d="M525 910 C455 900 422 835 452 782 C486 730 538 775 525 910 Z" fill="#6b0a24" />
+                <path d="M525 910 C595 900 628 835 598 782 C564 730 512 775 525 910 Z" fill="#6b0a24" />
+                <path d="M525 925 C430 925 398 850 432 802 C466 756 520 824 525 925 Z" fill="url(#ct-petal)" />
+                <path d="M525 925 C620 925 652 850 618 802 C584 756 530 824 525 925 Z" fill="url(#ct-petal)" />
+                <path d="M525 935 C475 880 465 775 525 744 C585 775 575 880 525 935 Z" fill="#dc2653" />
+                <path d="M525 890 Q528 815 546 778" stroke="#fbbf24" stroke-width="6" stroke-linecap="round" fill="none" />
+                <circle cx="546" cy="774" r="7" fill="#fde047" />
+                <circle cx="534" cy="792" r="5" fill="#fde047" />
+                <circle cx="556" cy="794" r="5" fill="#fde047" />
+              </g>
+
+              <g class="ct-canela" opacity="0">
+                <ellipse cx="772" cy="964" rx="108" ry="18" fill="rgba(50, 22, 8, 0.35)" />
+                <g transform="translate(772, 872) rotate(-26)">
+                  <rect x="-26" y="-82" width="52" height="164" rx="22" fill="url(#ct-cin)" />
+                  <ellipse cx="0" cy="-76" rx="22" ry="12" fill="#421d06" />
+                  <path d="M-10 -76 A10 6 0 1 1 10 -76" stroke="#d98c53" stroke-width="4" fill="none" />
+                </g>
+                <g transform="translate(796, 900) rotate(14)">
+                  <rect x="-24" y="-78" width="48" height="156" rx="20" fill="url(#ct-cin)" />
+                  <ellipse cx="0" cy="-72" rx="20" ry="11" fill="#421d06" />
+                  <path d="M-9 -72 A9 5 0 1 1 9 -72" stroke="#d98c53" stroke-width="4" fill="none" />
+                </g>
+              </g>
+            </svg>
+
+            <div class="ct-title">
+              <div class="ct-title-txt">JAMAICA <span>+ CANELA</span></div>
+            </div>
+            <div class="ct-chip ct-chip-jam">Flor de Jamaica</div>
+            <div class="ct-chip ct-chip-cin">Canela en Rama</div>
+          </div>
+        </div>
+
+        <script>
+          (function () {
+            "use strict";
+            var scriptEl = document.currentScript;
+            var root =
+              (scriptEl && scriptEl.closest && scriptEl.closest('[data-scene="contrast"]')) ||
+              document.querySelector('[data-scene="contrast"]');
+
+            var cam = root.querySelector(".ct-cam");
+            var mateoBody = root.querySelector(".ct-mateo-body");
+            var head = root.querySelector(".ct-head");
+            var arm = root.querySelector(".ct-push-arm");
+            var sodaExit = root.querySelector(".ct-soda-exit");
+            var board = root.querySelector(".ct-board");
+            var jamaica = root.querySelector(".ct-jamaica");
+            var canela = root.querySelector(".ct-canela");
+            var title = root.querySelector(".ct-title");
+            var chipJ = root.querySelector(".ct-chip-jam");
+            var chipC = root.querySelector(".ct-chip-cin");
+            var lid = root.querySelector(".ct-lid");
+
+            var tl = gsap.timeline({ paused: true });
+
+            tl.fromTo(cam, { x: 240, scale: 1.03 }, { x: 0, scale: 1, duration: 0.36, ease: "power3.out" }, 0);
+            tl.fromTo(mateoBody, { y: 0 }, { y: -5, duration: 1.3, repeat: 3, yoyo: true, ease: "sine.inOut" }, 0);
+
+            // Arm rotates cleanly around locked shoulder (468, 742) -> pushes soda off-screen without detaching!
+            tl.fromTo(arm, { rotation: 8, transformOrigin: "50% 50%" }, { rotation: -14, duration: 0.48, ease: "power2.out" }, 0.35);
+            tl.fromTo(sodaExit, { x: 0, rotation: 0, opacity: 1 }, { x: 340, rotation: 18, opacity: 0, duration: 0.55, ease: "power3.in" }, 1.05);
+            tl.to(arm, { rotation: 6, duration: 0.5, ease: "power2.inOut" }, 1.55);
+
+            tl.set(lid, { opacity: 1 }, 2.1);
+            tl.set(lid, { opacity: 0 }, 2.24);
+
+            tl.fromTo(board, { opacity: 0, y: 40, scale: 0.94 }, { opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "power3.out" }, 1.95);
+            tl.fromTo(head, { rotation: 0, transformOrigin: "50% 50%" }, { rotation: 4.5, duration: 0.5, ease: "power2.out" }, 2.1);
+            tl.fromTo(title, { opacity: 0, y: -22, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(1.5)" }, 2.25);
+
+            tl.fromTo(jamaica, { opacity: 0, y: -150, scale: 0.85 }, { opacity: 1, y: 0, scale: 1, duration: 0.5, ease: "back.out(1.6)" }, 3.35);
+            tl.fromTo(chipJ, { opacity: 0, y: 16, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.35, ease: "power3.out" }, 3.5);
+
+            tl.fromTo(canela, { opacity: 0, y: -160, scale: 0.85 }, { opacity: 1, y: 0, scale: 1, duration: 0.5, ease: "back.out(1.6)" }, 4.45);
+            tl.fromTo(chipC, { opacity: 0, y: 16, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.35, ease: "power3.out" }, 4.6);
+
+            tl.to(cam, { scale: 1.08, x: -65, y: -45, duration: 0.5, ease: "power2.in" }, 6.1);
+
+            tl.seek(0);
+            window.__timelines = window.__timelines || {};
+            window.__timelines["scene-contrast"] = tl;
+          })();
+        </script>
+      </div>
+    </template>
+  </body>
+</html>

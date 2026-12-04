@@ -1,31 +1,50 @@
 /**
- * Configuración centralizada de oferta, afiliación Hotmart, WhatsApp y analítica.
- * Al pasar a un producto propio, solo actualiza hotmartCheckoutUrl y los precios aquí.
+ * Configuración centralizada de oferta 100% propia (PicoCero 2.0).
+ * Cero enlaces de afiliado externos: todo el flujo va a TU checkout de Productor Hotmart
+ * y a TU cierre directo por Mercado Pago / WhatsApp.
  */
 export const OFFER_CONFIG = {
   siteUrl: "https://www.picocero.lat",
-  // Hotlink oficial de Hotmart con Order Bump ($12.99 USD) — incluye go.hotmart.com para atribución garantizada
-  hotmartCheckoutUrl: "https://go.hotmart.com/D104886444I?ap=c7c0",
-  hotmartSalesPageUrl: "https://go.hotmart.com/D104886444I",
-  originalPriceUsd: "29.99",
-  currentPriceUsd: "12.99",
-  discountBadge: "57% DCTO HOY — PACK COMPLETO POR $12.99 USD",
+  productName: "Sistema Antojos Reales Sin Picos (50 Recetas + 3 Bonos)",
+  // Pega aquí tu link de Productor Hotmart o Mercado Pago en Vercel (.env) o reemplaza el string cuando lo des de alta:
+  hotmartCheckoutUrl: process.env.NEXT_PUBLIC_HOTMART_CHECKOUT_URL || "",
+  mercadoPagoUrl: process.env.NEXT_PUBLIC_MERCADOPAGO_URL || "",
+  originalPriceUsd: "39.99",
+  currentPriceUsd: "16.99",
+  originalPriceMxn: "699",
+  currentPriceMxn: "299",
+  discountBadge: "LANZAMIENTO PICOCERO 2.0 • 50 ANTOJOS + 3 BONOS POR $16.99 USD ($299 MXN)",
   whatsappNumber: "5212741418365",
   whatsappDefaultMessage:
-    "Hola PicoCero, quiero recibir la Guía Gratis de 7 Desayunos y Cenas sin Picos + info del Recetario Completo.",
+    "Hola PicoCero, quiero adquirir el Sistema Completo de 50 Antojos Sin Picos + 3 Bonos ($16.99 USD / $299 MXN).",
+  leadMagnetDownloadPath: "/downloads/guia-gratis-5-antojos-picocero.pdf",
   gaMeasurementId: process.env.NEXT_PUBLIC_GA_ID || "",
 } as const;
 
+export function buildWhatsAppUrl(customMessage?: string): string {
+  const text = encodeURIComponent(customMessage || OFFER_CONFIG.whatsappDefaultMessage);
+  return `https://wa.me/${OFFER_CONFIG.whatsappNumber}?text=${text}`;
+}
+
 export function buildHotmartCheckoutUrl(source = "picocero_web", customBaseUrl?: string): string {
   const base = customBaseUrl || OFFER_CONFIG.hotmartCheckoutUrl;
+  if (!base) {
+    return buildWhatsAppUrl(
+      `Hola PicoCero, vengo de ${source} y quiero comprar el Sistema Completo de 50 Antojos + 3 Bonos ($16.99 USD / $299 MXN). ¿Me pasas el enlace de pago?`
+    );
+  }
   const separator = base.includes("?") ? "&" : "?";
   const cleanSource = source.replace(/[^a-zA-Z0-9_-]/g, "_");
   return `${base}${separator}src=${encodeURIComponent(cleanSource)}`;
 }
 
-export function buildWhatsAppUrl(customMessage?: string): string {
-  const text = encodeURIComponent(customMessage || OFFER_CONFIG.whatsappDefaultMessage);
-  return `https://wa.me/${OFFER_CONFIG.whatsappNumber}?text=${text}`;
+export function buildMercadoPagoUrl(source = "picocero_mp"): string {
+  if (OFFER_CONFIG.mercadoPagoUrl) {
+    return OFFER_CONFIG.mercadoPagoUrl;
+  }
+  return buildWhatsAppUrl(
+    `Hola PicoCero, quiero pagar el Kit Completo de 50 Antojos ($299 MXN) por Mercado Pago o transferencia SPEI (${source}).`
+  );
 }
 
 export function trackEvent(eventName: string, params: Record<string, string> = {}): void {

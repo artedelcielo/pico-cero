@@ -19,20 +19,20 @@ export default function SmartBookCTA({ className = '', source = 'smart_book_cta'
       <div className="absolute -bottom-24 -left-24 w-[360px] h-[360px] bg-emerald-500/10 rounded-full blur-[120px] pointer-events-none" />
 
       <div className="relative z-10 inline-flex items-center gap-2.5 px-5 py-2 rounded-full bg-primary/15 border border-primary/25 text-primary text-[10px] font-black uppercase tracking-[0.25em]">
-        <Sparkles className="w-3.5 h-3.5 fill-primary" /> Pack Completo Digital + 5 Bonos
+        <Sparkles className="w-3.5 h-3.5 fill-primary" /> Sistema PicoCero 2.0 • Edici&oacute;n 50 Antojos + 2 Bonos
       </div>
 
       <div className="relative z-10 space-y-4 max-w-3xl">
         <h3 className="text-3xl md:text-6xl font-outfit font-black italic uppercase leading-[1] tracking-tighter text-white">
-          Deja de adivinar qué comer <br className="hidden md:block" />
-          <span className="diamond-gradient-text">todos los días</span>
+          Disfruta antojos reales <br className="hidden md:block" />
+          <span className="diamond-gradient-text">sin picos de glucosa</span>
         </h3>
         <p className="text-slate-300 text-sm md:text-xl max-w-2xl mx-auto font-medium leading-relaxed">
-          Llévate las <strong className="text-white">200 recetas completas</strong> organizadas por desayuno, comida, cena, panes y postres + 5 guías prácticas de apoyo.
+          Ll&eacute;vate las <strong className="text-white">50 recetas modernas curadas</strong> (panes 5 min, airfryer, postres reales y bebidas nocturnas) + 2 bonos t&aacute;cticos con criterio gluc&eacute;mico real.
         </p>
       </div>
 
-      {/* Precio unificado y honesto con el Hotlink ($12.99 USD) */}
+      {/* Precio unificado PicoCero 2.0 ($16.99 USD / $299 MXN) */}
       <div className="relative z-10 flex flex-col items-center py-2">
         <div className="flex items-center gap-4 mb-1">
           <div className="h-px w-8 bg-slate-800" />
@@ -55,20 +55,20 @@ export default function SmartBookCTA({ className = '', source = 'smart_book_cta'
         </div>
       </div>
 
-      {/* Bonos reales del producto */}
+      {/* Bonos reales del producto PicoCero 2.0 */}
       <div className="relative z-10 grid grid-cols-1 md:grid-cols-3 gap-5 w-full max-w-4xl">
         {[
           {
-            title: 'Jugoterapia Práctica',
-            desc: 'Bebidas y licuados frescos sin cargas altas de azúcar.',
+            title: 'Criterio Glucémico Real',
+            desc: 'Cada plato con orden de ingesta y notas prácticas de fibra, grasa y proteína.',
           },
           {
-            title: 'Panes Sin Gluten',
-            desc: 'Alternativas caseras para acompañar sin harina de trigo.',
+            title: 'Bono #1: OXXO y Taquerías',
+            desc: 'Guía callejera de supervivencia para comer fuera sin improvisar ni arruinar tu curva.',
           },
           {
-            title: 'Plan de 15–21 Días',
-            desc: 'Estructura clara para saber qué cocinar sin improvisar.',
+            title: 'Bono #2: Plan 14 Días + Súper',
+            desc: 'Menú listo para ejecutar y lista de compras en 3 columnas para el súper mexicano.',
           },
         ].map((item, i) => (
           <div

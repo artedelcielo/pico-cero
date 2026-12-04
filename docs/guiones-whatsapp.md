@@ -1,46 +1,40 @@
-# Guiones Rápidos de WhatsApp para PicoCero
+# Guiones de WhatsApp Business — PicoCero 2.0 (100% Tuyo)
 
-Guarda estos mensajes como **Respuestas Rápidas** en WhatsApp Business (`+52 1 274 141 8365`) para atender en segundos a quien pida la guía gratis desde `picocero.lat`, TikTok o YouTube Shorts.
-
----
-
-## 1. Entrega inmediata de la Guía Gratis (`/guia`)
-
-> ¡Hola! 👋 Qué gusto saludarte. Aquí tienes tu **Guía Gratuita de 7 Desayunos y Cenas Mexicanas sin Picos + Lista de Súper**:
-> 👉 https://www.picocero.lat/downloads/guia-7-desayunos-cenas-picocero.pdf
->
-> *(También te la puedo adjuntar aquí directo si prefieres abrirla desde WhatsApp).*
->
-> Si ya la revisaste o quieres tener las **200 recetas completas organizadas** (incluye panes sin harina, postres sin culpa y plan de jugos) con un pago único de **$12.99 USD** y **7 días de garantía**, dime y te paso el enlace oficial. 😊
+Configura estas 4 respuestas rápidas en **WhatsApp Business** (`/guia`, `/comprar`, `/mp`, `/dudas`) para cerrar ventas sin perder tiempo escribiendo desde cero:
 
 ---
 
-## 2. Seguimiento al Día 2 (si no compró todavía) (`/seguimiento`)
-
-> ¡Hola! ¿Cómo te fue con la guía de desayunos y cenas? 😊
+### 1. `/guia` — Entrega de Muestra Gratis (cuando llegan desde TikTok/Reels/Web)
+> ¡Hola! Claro que sí 🙌 Aquí tienes gratis nuestra **Guía Express de 5 Antojos Prohibidos Sin Picos** (incluye Pan de Ajo al Sartén en 8 min, Waffles de Canela, Chilaquiles Crujientes, Mousse de Chocolate en 5 min, Agua de Jamaica con Canela y la Mini Guía de OXXO y Taquerías):
 >
-> Hoy mucha gente nos pregunta por las recetas de **panes sin trigo y postres sin culpa** porque son lo que más se extraña. Esas vienen completas en el **Pack de 200 Recetas + 5 Bonos**.
+> 📄 Descárgala aquí: https://www.picocero.lat/downloads/guia-gratis-5-antojos-picocero.pdf
 >
-> Ahorita sigue activo el acceso de pago único por **$12.99 USD** (con 7 días de garantía directa en Hotmart; si no te sirve, te devuelven el dinero):
-> 👉 https://go.hotmart.com/D104886444I?ap=c7c0&src=whatsapp_seguimiento
+> Pruébala esta semana. Cuando quieras desbloquear las **50 recetas completas + el Plan de 14 Días**, solo escríbeme **"KIT"** y te paso el acceso de lanzamiento (`$299 MXN` / `$16.99 USD`).
 
 ---
 
-## 3. Cierre directo cuando preguntan precio o cómo pagar (`/precio`)
-
-> El acceso completo al **Pack de 200 Recetas + 5 Bonos** es un **pago único de $12.99 USD** (Hotmart te hace la conversión automática a pesos mexicanos o tu moneda local al entrar).
+### 2. `/comprar` — Cuando piden comprar el Kit Completo (`$16.99 USD` / `$299 MXN`)
+> ¡Excelente decisión! El **Sistema Antojos Reales Sin Picos** incluye:
+> ✅ **50 recetas modernas** de 5 a 15 min (panes sin trigo, airfryer, tacos, postres fríos y bebidas) con nota glucémica de cada plato
+> ✅ **Bono #1:** Guía de Supervivencia en OXXO, Súper y Taquerías
+> ✅ **Bono #2:** Plan Armado de 14 Días + Lista de Súper Semanal
+> ✅ **Bono #3:** Acceso al Buscador de Despensa en `picocero.lat`
 >
-> Te llega inmediato a tu correo en cuanto pagas, es de por vida y tienes **7 días de garantía**.
-> Puedes pagar con tarjeta, OXXO/efectivo o PayPal según tu país desde este enlace seguro:
-> 👉 https://go.hotmart.com/D104886444I?ap=c7c0&src=whatsapp_cierre
->
-> Cualquier duda al hacer tu compra aquí estoy para ayudarte. 🙌
+> Precio único de lanzamiento: **$299 MXN ($16.99 USD)** con **7 días de garantía**.
+> ¿Cómo te queda más cómodo pagar:
+> 1️⃣ Tarjeta / Apple Pay / Internacional (descarga automática al instante)
+> 2️⃣ Mercado Pago, transferencia SPEI o depósito en OXXO aquí en México?
 
 ---
 
-## 4. Manejo de objeción: "¿Sirve si tengo Diabetes Tipo 2 / ingredientes caros?" (`/duda`)
-
-> Sí, justo está pensado para comida casera y práctica (con ingredientes normales como huevo, pollo, nopal, verduras, queso fresco, pescado). No sustituye las indicaciones de tu médico, pero te quita el dolor de cabeza diario de *"¿qué cocino hoy sin que me suba el azúcar?"*.
+### 3. `/mp` — Cierre rápido México (Mercado Pago o Transferencia)
+> Perfecto, aquí tienes tu enlace directo de pago seguro por **$299 MXN** (acepta tarjeta, saldo de Mercado Pago o depósito):
+> 👉 `[PEGA AQUÍ TU LINK mpago.la/... o TU CLABE SPEI]`
 >
-> Además tienes **7 días para revisarlo por dentro** y si no es lo que esperabas, Hotmart te reembolsa completo sin preguntas:
-> 👉 https://go.hotmart.com/D104886444I?ap=c7c0&src=whatsapp_objecion
+> En cuanto quede tu pago me mandas captura por aquí mismo y en menos de 2 minutos te envío tu PDF completo de 57 páginas listo para tu celular. 📲
+
+---
+
+### 4. `/dudas` — Si preguntan *"¿Sirve para diabetes tipo 2 / son ingredientes caros?"*
+> Sí, está pensado justamente para personas con glucosa alta, prediabetes o diabetes tipo 2 (o para quien cocina en casa) que ya se cansaron de comer pura pechuga hervida.
+> Todo se hace con ingredientes reales de mercado o súper común (huevos, nopal, aguacate, pollo, queso panela, calabacita, cacao, jamaica) y cada plato explica **por qué cuida tu curva de azúcar**. Es guía práctica de alimentación (no sustituye a tu médico), y tienes **7 días de garantía** si no te encanta. ¿Te mando el enlace?

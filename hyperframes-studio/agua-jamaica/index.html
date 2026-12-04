@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Agua de Jamaica con Canela — PicoCero</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: #f5ebd9;
+        font-family: "Plus Jakarta Sans", "Segoe UI", system-ui, sans-serif;
+      }
+      #root {
+        position: relative;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+      }
+      .scene-clip,
+      .captions-clip {
+        position: absolute;
+        inset: 0;
+        width: 1080px;
+        height: 1920px;
+      }
+      #grain-overlay {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        z-index: 90;
+      }
+      #grain-overlay .grain-texture {
+        position: absolute;
+        top: -50%;
+        left: -50%;
+        width: 200%;
+        height: 200%;
+        background: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.7' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+        opacity: 0.045;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="30.5"
+      data-width="1080"
+      data-height="1920"
+    >
+      <!-- Track 0: Modular Story Scenes -->
+      <div
+        id="scene-hook"
+        class="clip scene-clip"
+        data-composition-src="compositions/scene-hook.html"
+        data-composition-id="scene-hook"
+        data-start="0"
+        data-duration="4.15"
+        data-track-index="0"
+      ></div>
+      <div
+        id="scene-contrast"
+        class="clip scene-clip"
+        data-composition-src="compositions/scene-contrast.html"
+        data-composition-id="scene-contrast"
+        data-start="4.15"
+        data-duration="6.60"
+        data-track-index="0"
+      ></div>
+      <div
+        id="scene-prep"
+        class="clip scene-clip"
+        data-composition-src="compositions/scene-prep.html"
+        data-composition-id="scene-prep"
+        data-start="10.75"
+        data-duration="8.45"
+        data-track-index="0"
+      ></div>
+      <div
+        id="scene-payoff"
+        class="clip scene-clip"
+        data-composition-src="compositions/scene-payoff.html"
+        data-composition-id="scene-payoff"
+        data-start="19.20"
+        data-duration="4.65"
+        data-track-index="0"
+      ></div>
+      <div
+        id="scene-cta"
+        class="clip scene-clip"
+        data-composition-src="compositions/scene-cta.html"
+        data-composition-id="scene-cta"
+        data-start="23.85"
+        data-duration="6.65"
+        data-track-index="0"
+        data-hold="true"
+      ></div>
+
+      <!-- Track 2: Word-synced Karaoke Captions -->
+      <div
+        id="captions"
+        class="clip captions-clip"
+        data-composition-src="compositions/captions.html"
+        data-composition-id="captions"
+        data-start="0"
+        data-duration="30.5"
+        data-track-index="2"
+        data-track-kind="captions"
+      ></div>
+
+      <!-- Subtle Texture Grain Overlay -->
+      <div id="grain-overlay" aria-hidden="true">
+        <div class="grain-texture"></div>
+      </div>
+
+      <!-- Audio Groups & Tracks -->
+      <hf-audio-group
+        id="voice"
+        data-fx-chain="{&quot;version&quot;:1,&quot;nodes&quot;:[{&quot;type&quot;:&quot;highpass&quot;,&quot;id&quot;:&quot;hp1&quot;,&quot;label&quot;:&quot;Remove rumble&quot;,&quot;params&quot;:{&quot;frequency&quot;:80}},{&quot;type&quot;:&quot;limiter&quot;,&quot;id&quot;:&quot;lim1&quot;,&quot;params&quot;:{&quot;limit&quot;:-1}}]}"
+      ></hf-audio-group>
+      <hf-audio-group id="sfx"></hf-audio-group>
+
+      <audio
+        id="voiceover"
+        src="assets/narration.wav"
+        data-start="0"
+        data-duration="28.48"
+        data-volume="1"
+        data-track-index="1"
+        data-audio-group="voice"
+      ></audio>
+
+      <audio
+        id="sfx-whoosh-1"
+        src="assets/sfx/sfx_001.mp3"
+        data-start="3.10"
+        data-duration="2.0"
+        data-volume="0.32"
+        data-fade-in="0.15"
+        data-fade-out="0.3"
+        data-track-index="3"
+        data-audio-group="sfx"
+      ></audio>
+      <audio
+        id="sfx-pop-jam"
+        src="assets/sfx/sfx_002.mp3"
+        data-start="7.52"
+        data-duration="0.15"
+        data-volume="0.45"
+        data-track-index="3"
+        data-audio-group="sfx"
+      ></audio>
+      <audio
+        id="sfx-pop-cin"
+        src="assets/sfx/sfx_002.mp3"
+        data-start="8.62"
+        data-duration="0.15"
+        data-volume="0.45"
+        data-track-index="3"
+        data-audio-group="sfx"
+      ></audio>
+      <audio
+        id="sfx-pour-ice"
+        src="assets/sfx/sfx_003.mp3"
+        data-start="16.35"
+        data-duration="3.0"
+        data-volume="0.42"
+        data-fade-in="0.12"
+        data-fade-out="0.4"
+        data-track-index="4"
+        data-audio-group="sfx"
+      ></audio>
+      <audio
+        id="sfx-pop-cta"
+        src="assets/sfx/sfx_002.mp3"
+        data-start="26.82"
+        data-duration="0.15"
+        data-volume="0.45"
+        data-track-index="3"
+        data-audio-group="sfx"
+      ></audio>
+    </div>
+
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

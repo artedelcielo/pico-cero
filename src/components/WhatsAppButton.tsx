@@ -6,7 +6,7 @@ import { buildWhatsAppUrl, trackEvent } from '@/config/offer';
 
 export default function WhatsAppButton() {
   const whatsappUrl = buildWhatsAppUrl(
-    'Hola PicoCero, quiero recibir la Guía Gratis de 7 Desayunos sin Picos y más información del recetario.'
+    'Hola PicoCero, quiero recibir la Guía Gratis de 5 Antojos Express y más información del Sistema PicoCero 2.0.'
   );
 
   return (

@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="es" data-composition-id="captions" data-composition-duration="30.5">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Subtítulos Dinámicos — Agua de Jamaica con Canela</title>
+  </head>
+  <body>
+    <template>
+      <div class="hf-scene-root" data-scene="captions" data-composition-id="captions" data-duration="30.5" data-fps="30">
+        <style>
+          *,
+          *::before,
+          *::after {
+            box-sizing: border-box;
+          }
+          [data-scene="captions"] {
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            overflow: hidden;
+            background: transparent;
+            font-family: "Plus Jakarta Sans", "Segoe UI", system-ui, sans-serif;
+          }
+          .cap-safe-zone {
+            position: absolute;
+            left: 50%;
+            bottom: 655px;
+            transform: translateX(-50%);
+            width: 800px;
+            height: 150px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+          }
+          .cap-group {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+          }
+          .cap-pill {
+            display: inline-flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 15px 34px 17px;
+            border-radius: 22px;
+            background: rgba(20, 15, 14, 0.92);
+            border: 2px solid rgba(253, 224, 71, 0.38);
+            box-shadow: 0 14px 36px rgba(0, 0, 0, 0.42);
+            max-width: 810px;
+          }
+          .cap-line {
+            display: flex;
+            flex-wrap: nowrap;
+            justify-content: center;
+            gap: 18px;
+            line-height: 1.18;
+            white-space: nowrap;
+          }
+          .cap-word {
+            display: inline-block;
+            font-size: 40px;
+            font-weight: 800;
+            letter-spacing: -0.015em;
+            color: #cfc6bd;
+            text-shadow: 0 2px 6px rgba(0, 0, 0, 0.65);
+          }
+        </style>
+
+        <div id="cap-clip" class="clip" data-start="0" data-duration="30.5" data-track-index="2">
+          <div class="cap-safe-zone" aria-hidden="true"></div>
+        </div>
+
+        <script>
+          (function () {
+            "use strict";
+            var DURATION = 30.5;
+            var MAX_WORDS = 3;
+            var PAUSE_THRESHOLD = 0.14;
+            var COLOR_INACTIVE = "#CFC6BD";
+            var COLOR_ACTIVE = "#FDE047";
+            var COLOR_ACCENT = "#4ADE80";
+
+            var scriptEl = document.currentScript;
+            var root =
+              (scriptEl && scriptEl.closest && scriptEl.closest('[data-scene="captions"]')) ||
+              document.querySelector('[data-scene="captions"]');
+            var stage = root.querySelector(".cap-safe-zone");
+
+            var TRANSCRIPT = [
+              { text: "¿Extrañas", start: 0.0, end: 0.48 },
+              { text: "tomar", start: 0.48, end: 0.78 },
+              { text: "algo", start: 0.78, end: 1.04 },
+              { text: "fresco", start: 1.04, end: 1.5 },
+              { text: "y", start: 1.5, end: 1.6 },
+              { text: "dulce", start: 1.6, end: 1.94 },
+              { text: "sin", start: 1.94, end: 2.14 },
+              { text: "que", start: 2.14, end: 2.28 },
+              { text: "tu", start: 2.28, end: 2.44 },
+              { text: "azúcar", start: 2.44, end: 2.76 },
+              { text: "suba", start: 2.76, end: 3.14 },
+              { text: "como", start: 3.14, end: 3.34 },
+              { text: "cohete?", start: 3.34, end: 3.8 },
+              { text: "El", start: 4.18, end: 4.32 },
+              { text: "refresco", start: 4.32, end: 4.78 },
+              { text: "normal", start: 4.78, end: 5.1 },
+              { text: "es", start: 5.1, end: 5.36 },
+              { text: "puro", start: 5.36, end: 5.64 },
+              { text: "jarabe,", start: 5.64, end: 6.1 },
+              { text: "pero", start: 6.28, end: 6.44 },
+              { text: "mira", start: 6.44, end: 6.68 },
+              { text: "lo", start: 6.68, end: 6.88 },
+              { text: "que", start: 6.88, end: 7.02 },
+              { text: "pasa", start: 7.02, end: 7.32 },
+              { text: "cuando", start: 7.32, end: 7.56 },
+              { text: "juntas", start: 7.56, end: 8.02 },
+              { text: "flor", start: 8.02, end: 8.22 },
+              { text: "de", start: 8.22, end: 8.38 },
+              { text: "jamaica", start: 8.38, end: 8.82 },
+              { text: "con", start: 8.82, end: 9.04 },
+              { text: "una", start: 9.04, end: 9.22 },
+              { text: "simple", start: 9.22, end: 9.54 },
+              { text: "rama", start: 9.54, end: 9.92 },
+              { text: "de", start: 9.92, end: 10.06 },
+              { text: "canela.", start: 10.06, end: 10.44 },
+              { text: "Hierves", start: 10.8, end: 11.16 },
+              { text: "4", start: 11.16, end: 11.5 },
+              { text: "tazas", start: 11.5, end: 12.0 },
+              { text: "de", start: 12.0, end: 12.14 },
+              { text: "agua", start: 12.14, end: 12.36 },
+              { text: "con", start: 12.36, end: 12.58 },
+              { text: "media", start: 12.58, end: 12.8 },
+              { text: "taza", start: 12.8, end: 13.16 },
+              { text: "de", start: 13.16, end: 13.3 },
+              { text: "jamaica", start: 13.3, end: 13.78 },
+              { text: "y", start: 13.78, end: 14.18 },
+              { text: "una", start: 14.18, end: 14.34 },
+              { text: "raja", start: 14.34, end: 14.62 },
+              { text: "de", start: 14.62, end: 14.78 },
+              { text: "canela", start: 14.78, end: 15.12 },
+              { text: "por", start: 15.12, end: 15.34 },
+              { text: "5", start: 15.34, end: 15.58 },
+              { text: "minutos.", start: 15.58, end: 16.02 },
+              { text: "Cuelas,", start: 16.56, end: 16.98 },
+              { text: "agregas", start: 17.14, end: 17.5 },
+              { text: "hielo", start: 17.5, end: 17.9 },
+              { text: "y", start: 17.9, end: 18.02 },
+              { text: "un", start: 18.02, end: 18.14 },
+              { text: "toque", start: 18.14, end: 18.44 },
+              { text: "de", start: 18.44, end: 18.54 },
+              { text: "limón.", start: 18.54, end: 18.92 },
+              { text: "Te", start: 19.26, end: 19.32 },
+              { text: "quita", start: 19.32, end: 19.58 },
+              { text: "el", start: 19.58, end: 19.7 },
+              { text: "antojo,", start: 19.7, end: 20.16 },
+              { text: "refresca", start: 20.38, end: 20.76 },
+              { text: "increíble", start: 20.76, end: 21.3 },
+              { text: "y", start: 21.3, end: 21.52 },
+              { text: "mantiene", start: 21.52, end: 21.88 },
+              { text: "tu", start: 21.88, end: 22.08 },
+              { text: "curva", start: 22.08, end: 22.44 },
+              { text: "de", start: 22.44, end: 22.56 },
+              { text: "glucosa", start: 22.56, end: 23.06 },
+              { text: "tranquila.", start: 23.06, end: 23.58 },
+              { text: "Descarga", start: 23.96, end: 24.42 },
+              { text: "gratis", start: 24.42, end: 24.86 },
+              { text: "nuestra", start: 24.86, end: 25.08 },
+              { text: "guía", start: 25.08, end: 25.4 },
+              { text: "de", start: 25.4, end: 25.52 },
+              { text: "7", start: 25.52, end: 25.76 },
+              { text: "desayunos", start: 25.76, end: 26.56 },
+              { text: "y", start: 26.56, end: 26.74 },
+              { text: "cenas", start: 26.74, end: 27.2 },
+              { text: "en", start: 27.2, end: 27.4 },
+              { text: "picocero.lat", start: 27.4, end: 28.36 }
+            ];
+
+            var groups = [];
+            var current = [];
+            for (var i = 0; i < TRANSCRIPT.length; i++) {
+              var w = TRANSCRIPT[i];
+              var next = TRANSCRIPT[i + 1];
+              current.push(w);
+              var charLen = current.reduce(function (acc, item) {
+                return acc + item.text.length + 1;
+              }, 0);
+              var hasPunct = /[,.:!?]$/.test(w.text);
+              var gap = next ? next.start - w.end : 1.0;
+              if (current.length >= MAX_WORDS || charLen >= 20 || hasPunct || gap >= PAUSE_THRESHOLD || !next) {
+                groups.push({
+                  words: current.slice(),
+                  start: current[0].start,
+                  end: current[current.length - 1].end
+                });
+                current = [];
+              }
+            }
+
+            var groupNodes = groups.map(function (g) {
+              var gEl = document.createElement("div");
+              gEl.className = "cap-group";
+              var pill = document.createElement("div");
+              pill.className = "cap-pill";
+              var line = document.createElement("div");
+              line.className = "cap-line";
+              var wordEls = g.words.map(function (w) {
+                var span = document.createElement("span");
+                span.className = "cap-word";
+                span.textContent = w.text;
+                line.appendChild(span);
+                return { el: span, data: w };
+              });
+              pill.appendChild(line);
+              gEl.appendChild(pill);
+              stage.appendChild(gEl);
+              return { el: gEl, group: g, wordEls: wordEls };
+            });
+
+            var tl = gsap.timeline({ paused: true });
+            groupNodes.forEach(function (node, gi) {
+              var g = node.group;
+              var nextNode = groupNodes[gi + 1];
+              var visibleEnd = nextNode
+                ? Math.min(nextNode.group.start - 0.02, g.end + 0.22)
+                : Math.min(DURATION, g.end + 0.35);
+              if (visibleEnd <= g.start + 0.1) visibleEnd = g.end + 0.15;
+
+              tl.fromTo(
+                node.el,
+                { opacity: 0, y: 12, scale: 0.96 },
+                { opacity: 1, y: 0, scale: 1, duration: 0.1, ease: "power2.out" },
+                g.start
+              );
+              tl.to(
+                node.el,
+                { opacity: 0, y: -6, duration: 0.09, ease: "power2.in" },
+                Math.max(g.start + 0.06, visibleEnd - 0.09)
+              );
+
+              node.wordEls.forEach(function (item, wi) {
+                var isSpecial = /jamaica|canela|picocero|glucosa|tranquila|gratis/i.test(item.data.text);
+                var targetColor = isSpecial ? COLOR_ACCENT : COLOR_ACTIVE;
+                tl.set(
+                  item.el,
+                  { color: wi === 0 ? targetColor : COLOR_INACTIVE },
+                  g.start
+                );
+                if (wi > 0) {
+                  tl.to(
+                    item.el,
+                    { color: targetColor, duration: 0.07, ease: "power1.out" },
+                    Math.max(g.start, item.data.start - 0.03)
+                  );
+                }
+              });
+            });
+
+            tl.seek(0);
+            window.__timelines = window.__timelines || {};
+            window.__timelines["captions"] = tl;
+          })();
+        </script>
+      </div>
+    </template>
+  </body>
+</html>

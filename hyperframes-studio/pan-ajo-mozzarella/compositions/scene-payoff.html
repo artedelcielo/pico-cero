@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="es" data-composition-id="scene-payoff" data-composition-duration="3.86">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Escena 4 — Glucosa Estable</title>
+  </head>
+  <body>
+    <template>
+      <div class="hf-scene-root" data-scene="payoff" data-composition-id="scene-payoff" data-duration="3.86" data-fps="30">
+        <style>
+          *, *::before, *::after { box-sizing: border-box; }
+          [data-scene="payoff"] {
+            position: absolute; inset: 0; overflow: hidden; background: #f5ebd9;
+            font-family: "Plus Jakarta Sans", "Segoe UI", system-ui, sans-serif;
+          }
+          .pp-wall {
+            position: absolute; inset: 0;
+            background: radial-gradient(circle at 22% 20%, rgba(254, 243, 199, 0.92) 0%, rgba(254, 243, 199, 0) 55%),
+                        linear-gradient(180deg, #fcf4e6 0%, #eed9be 58%, #dec4a4 100%);
+          }
+          .pp-svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+          .pp-banner {
+            position: absolute; top: 325px; left: 50%; transform: translateX(-50%);
+            padding: 13px 32px; border-radius: 999px; background: #143123; border: 3px solid #4ade80;
+            color: #fff; font-size: 36px; font-weight: 900; white-space: nowrap; opacity: 0;
+          }
+          .pp-banner span { color: #fde047; }
+          .pp-photo-card {
+            position: absolute; top: 410px; right: 175px; width: 386px; height: 300px;
+            border-radius: 28px; overflow: hidden; border: 5px solid #fffdf9;
+            box-shadow: 0 24px 48px rgba(32,18,10,0.34); opacity: 0;
+          }
+          .pp-photo-card img { width: 100%; height: 100%; object-fit: cover; }
+          .pp-photo-tag {
+            position: absolute; left: 14px; bottom: 14px; padding: 8px 18px; border-radius: 999px;
+            background: rgba(18,14,12,0.88); border: 2px solid #4ade80; color: #fff; font-size: 25px; font-weight: 800;
+          }
+          .pp-curve-card {
+            position: absolute; top: 735px; right: 175px; width: 386px; padding: 16px 18px 14px;
+            border-radius: 24px; background: #112119; border: 3px solid #10b981;
+            box-shadow: 0 20px 42px rgba(10,28,19,0.36); opacity: 0;
+          }
+          .pp-curve-label { color: #4ade80; font-size: 24px; font-weight: 900; margin-bottom: 8px; }
+        </style>
+        <div id="clip-payoff" class="clip" data-start="0" data-duration="3.86" data-track-index="0">
+          <div class="pp-wall"></div>
+          <svg class="pp-svg" viewBox="0 0 1080 1920" aria-hidden="true">
+            <defs>
+              <linearGradient id="pp-apron" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#f7efe2" />
+                <stop offset="65%" stop-color="#efe3cf" />
+                <stop offset="100%" stop-color="#dccbb2" />
+              </linearGradient>
+            </defs>
+            <g class="pp-mateo-body">
+              <g class="pp-torso">
+                <path d="M165 1005 C165 765 205 680 308 680 C412 680 456 765 456 1005 Z" fill="#2d5a43" />
+                <path d="M316 680 C412 680 456 765 456 1005 L342 1005 C342 840 338 725 316 680 Z" fill="#1e402f" />
+                <rect x="276" y="600" width="68" height="122" rx="22" fill="#c9855b" />
+                <path d="M242 695 L230 1005 L396 1005 L382 695" fill="url(#pp-apron)" />
+              </g>
+              <g transform="translate(310, 636)">
+                <g class="pp-head">
+                  <circle cx="0" cy="0" r="240" fill="transparent" />
+                  <ellipse cx="-90" cy="-84" rx="17" ry="27" fill="#cf8d62" />
+                  <ellipse cx="92" cy="-84" rx="17" ry="27" fill="#ae6e47" />
+                  <rect x="-84" y="-214" width="170" height="218" rx="74" fill="#de9e74" />
+                  <path d="M12 -214 C62 -214 86 -174 86 -121 L86 -78 C86 -26 48 4 -2 4 C28 -24 36 -68 32 -126 C28 -171 22 -200 12 -214 Z" fill="#be7c53" />
+                  <path d="M2 -108 L14 -74 L-4 -68" stroke="#a6643e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+                  <path d="M-90 -134 C-98 -212 -58 -258 4 -258 C68 -258 102 -212 90 -132 C78 -168 62 -184 32 -190 C-4 -196 -32 -184 -62 -174 C-80 -168 -86 -150 -90 -134 Z" fill="#1e242f" />
+                  <path d="M-56 -92 Q-34 -110 -12 -92" stroke="#1e242f" stroke-width="7.5" stroke-linecap="round" fill="none" />
+                  <path d="M16 -92 Q38 -110 60 -92" stroke="#1e242f" stroke-width="7.5" stroke-linecap="round" fill="none" />
+                  <path d="M-28 -48 Q2 -18 32 -50" stroke="#6f3622" stroke-width="7" stroke-linecap="round" fill="none" />
+                </g>
+              </g>
+              <g transform="translate(414, 748)">
+                <g class="pp-sip-arm">
+                  <circle cx="0" cy="0" r="240" fill="transparent" />
+                  <path d="M0 0 C38 46 56 84 42 72" stroke="#1e402f" stroke-width="52" stroke-linecap="round" fill="none" />
+                  <path d="M42 72 L34 -2" stroke="#c8865c" stroke-width="34" stroke-linecap="round" fill="none" />
+                  <ellipse cx="42" cy="-16" rx="22" ry="18" fill="#c8865c" />
+                </g>
+              </g>
+            </g>
+            <rect x="0" y="968" width="1080" height="110" fill="#a86d3e" />
+            <rect x="0" y="968" width="1080" height="10" fill="#d39a67" />
+            <rect x="0" y="1078" width="1080" height="842" fill="#1e3529" />
+          </svg>
+          <div class="pp-banner">SABOR REAL · <span>GLUCOSA TRANQUILA</span></div>
+          <div class="pp-photo-card">
+            <img src="assets/dish.jpg" alt="Pan de Ajo y Mozzarella" />
+            <div class="pp-photo-tag">Pan de Ajo y Mozzarella</div>
+          </div>
+          <div class="pp-curve-card">
+            <div class="pp-curve-label">CURVA DE GLUCOSA TRANQUILA</div>
+            <svg width="376" height="118" viewBox="0 0 392 118" aria-hidden="true">
+              <line x1="12" y1="78" x2="380" y2="78" stroke="#334155" stroke-width="2" stroke-dasharray="6 6" />
+              <path d="M12 78 Q88 76 130 14 Q175 -6 218 68 Q265 98 380 80" fill="none" stroke="rgba(239, 68, 68, 0.38)" stroke-width="4" stroke-dasharray="7 6" />
+              <path class="pp-green-curve" d="M12 76 Q105 62 195 72 T380 68" fill="none" stroke="#4ade80" stroke-width="8" stroke-linecap="round" stroke-dasharray="420" stroke-dashoffset="420" />
+            </svg>
+          </div>
+        </div>
+        <script>
+          (function () {
+            "use strict";
+            var scriptEl = document.currentScript;
+            var root = (scriptEl && scriptEl.closest && scriptEl.closest('[data-scene="payoff"]')) || document.querySelector('[data-scene="payoff"]');
+            var banner = root.querySelector(".pp-banner");
+            var mateoBody = root.querySelector(".pp-mateo-body");
+            var head = root.querySelector(".pp-head");
+            var sipArm = root.querySelector(".pp-sip-arm");
+            var photoCard = root.querySelector(".pp-photo-card");
+            var curveCard = root.querySelector(".pp-curve-card");
+            var greenCurve = root.querySelector(".pp-green-curve");
+            var tl = gsap.timeline({ paused: true });
+            tl.fromTo(banner, { opacity: 0, y: -18 }, { opacity: 1, y: 0, duration: 0.36, ease: "back.out(1.6)" }, 0.05);
+            tl.fromTo(mateoBody, { y: 0 }, { y: -5, duration: 1.4, repeat: 2, yoyo: true, ease: "sine.inOut" }, 0);
+            tl.fromTo(sipArm, { rotation: 16, transformOrigin: "50% 50%" }, { rotation: -4, duration: 0.65, ease: "power3.out" }, 0.1);
+            tl.fromTo(head, { rotation: 0, transformOrigin: "50% 50%" }, { rotation: -5, duration: 0.55, ease: "power2.out" }, 0.2);
+            tl.fromTo(photoCard, { opacity: 0, scale: 0.9, y: 20 }, { opacity: 1, scale: 1, y: 0, duration: 0.5, ease: "power3.out" }, 0.35);
+            tl.fromTo(curveCard, { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.42, ease: "power3.out" }, 1.74);
+            tl.fromTo(greenCurve, { strokeDashoffset: 420 }, { strokeDashoffset: 0, duration: 1.15, ease: "power2.out" }, 1.89);
+            tl.seek(0);
+            window.__timelines = window.__timelines || {};
+            window.__timelines["scene-payoff"] = tl;
+          })();
+        </script>
+      </div>
+    </template>
+  </body>
+</html>

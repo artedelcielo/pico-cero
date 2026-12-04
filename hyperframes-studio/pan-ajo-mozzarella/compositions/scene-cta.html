@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="es" data-composition-id="scene-cta" data-composition-duration="5.75">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Escena 5 — Guía Gratis en picocero.lat</title>
+  </head>
+  <body>
+    <template>
+      <div class="hf-scene-root" data-scene="cta" data-composition-id="scene-cta" data-duration="5.75" data-fps="30">
+        <style>
+          *, *::before, *::after { box-sizing: border-box; }
+          [data-scene="cta"] {
+            position: absolute; inset: 0; overflow: hidden; background: #10241b;
+            font-family: "Plus Jakarta Sans", "Segoe UI", system-ui, sans-serif;
+          }
+          .cta-bg {
+            position: absolute; inset: 0;
+            background: radial-gradient(circle at 25% 22%, rgba(251,113,133,0.22) 0%, rgba(251,113,133,0) 48%),
+                        radial-gradient(circle at 80% 72%, rgba(16,185,129,0.24) 0%, rgba(16,185,129,0) 54%),
+                        linear-gradient(170deg, #12291f 0%, #0c1d15 64%, #07120d 100%);
+          }
+          .cta-svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+          .cta-brand { position: absolute; top: 325px; left: 50%; transform: translateX(-50%); display: inline-flex; align-items: center; gap: 14px; }
+          .cta-dot { width: 24px; height: 24px; border-radius: 50%; background: #10b981; box-shadow: 0 0 0 8px rgba(16,185,129,0.2); }
+          .cta-brand-name { color: #fff; font-size: 48px; font-weight: 900; letter-spacing: -0.03em; }
+          .cta-brand-name span { color: #4ade80; }
+          .cta-card {
+            position: absolute; top: 410px; right: 175px; width: 396px; padding: 18px; border-radius: 28px;
+            background: #fffaf0; border: 4px solid #fde047; box-shadow: 0 28px 56px rgba(0,0,0,0.48); opacity: 0;
+          }
+          .cta-badge {
+            display: inline-block; padding: 6px 16px; border-radius: 999px; background: #9f1239; color: #fff;
+            font-size: 23px; font-weight: 900; margin-bottom: 10px;
+          }
+          .cta-title { color: #1c1917; font-size: 30px; font-weight: 900; line-height: 1.12; margin-bottom: 12px; }
+          .cta-thumb { width: 100%; height: 195px; border-radius: 16px; overflow: hidden; margin-bottom: 12px; }
+          .cta-thumb img { width: 100%; height: 100%; object-fit: cover; }
+          .cta-sub { color: #143123; font-size: 22px; font-weight: 800; }
+          .cta-url-pill {
+            position: absolute; top: 965px; left: 50%; transform: translateX(-50%);
+            padding: 14px 44px; border-radius: 999px; background: #fde047; border: 4px solid #fff;
+            color: #1c1917; font-size: 42px; font-weight: 900; box-shadow: 0 18px 36px rgba(0,0,0,0.45); opacity: 0;
+          }
+          .cta-note {
+            position: absolute; top: 1068px; left: 50%; transform: translateX(-50%);
+            color: #d1fae5; font-size: 26px; font-weight: 800; white-space: nowrap; opacity: 0;
+          }
+        </style>
+        <div id="clip-cta" class="clip" data-start="0" data-duration="5.75" data-track-index="0">
+          <div class="cta-bg"></div>
+          <svg class="cta-svg" viewBox="0 0 1080 1920" aria-hidden="true">
+            <defs>
+              <linearGradient id="cta-apron" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#f7efe2" />
+                <stop offset="65%" stop-color="#efe3cf" />
+                <stop offset="100%" stop-color="#dccbb2" />
+              </linearGradient>
+            </defs>
+            <g class="cta-mateo">
+              <g transform="translate(368, 750)">
+                <g class="cta-arm">
+                  <circle cx="0" cy="0" r="240" fill="transparent" />
+                  <path d="M0 0 C54 44 96 106 130 132" stroke="#1e402f" stroke-width="54" stroke-linecap="round" fill="none" />
+                  <path d="M130 132 L176 116" stroke="#c8865c" stroke-width="38" stroke-linecap="round" fill="none" />
+                  <circle cx="184" cy="114" r="22" fill="#c8865c" />
+                </g>
+              </g>
+              <g class="cta-torso">
+                <path d="M130 980 C130 760 168 680 268 680 C368 680 412 760 412 980 Z" fill="#2d5a43" />
+                <path d="M276 680 C368 680 412 760 412 980 L300 980 C300 835 296 725 276 680 Z" fill="#1e402f" />
+                <rect x="236" y="604" width="66" height="118" rx="22" fill="#c9855b" />
+                <path d="M204 695 L194 980 L354 980 L342 695" fill="url(#cta-apron)" />
+              </g>
+              <g transform="translate(270, 636)">
+                <g class="cta-head">
+                  <circle cx="0" cy="0" r="240" fill="transparent" />
+                  <ellipse cx="-86" cy="-82" rx="16" ry="26" fill="#cf8d62" />
+                  <ellipse cx="88" cy="-82" rx="16" ry="26" fill="#ae6e47" />
+                  <rect x="-80" y="-208" width="164" height="212" rx="72" fill="#de9e74" />
+                  <path d="M12 -208 C62 -208 84 -170 84 -120 L84 -78 C84 -28 48 4 0 4 C28 -24 36 -68 32 -124 C28 -168 22 -196 12 -208 Z" fill="#be7c53" />
+                  <path d="M2 -104 L14 -72 L-4 -66" stroke="#a6643e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+                  <path d="M-86 -132 C-92 -208 -56 -252 4 -252 C66 -252 98 -208 88 -130 C76 -164 60 -180 32 -186 C-2 -192 -30 -180 -58 -170 C-76 -164 -82 -146 -86 -132 Z" fill="#1e242f" />
+                  <circle cx="-28" cy="-94" r="10" fill="#1e242f" />
+                  <circle cx="-25" cy="-98" r="3.5" fill="#fff" />
+                  <circle cx="40" cy="-94" r="10" fill="#1e242f" />
+                  <circle cx="43" cy="-98" r="3.5" fill="#fff" />
+                  <path d="M-50 -124 Q-28 -136 -8 -124" stroke="#1e242f" stroke-width="7.5" stroke-linecap="round" fill="none" />
+                  <path d="M20 -124 Q40 -136 60 -124" stroke="#1e242f" stroke-width="7.5" stroke-linecap="round" fill="none" />
+                  <path d="M-26 -46 Q4 -16 34 -48" stroke="#6f3622" stroke-width="7" stroke-linecap="round" fill="none" />
+                </g>
+              </g>
+            </g>
+            <rect x="0" y="960" width="1080" height="960" fill="#09150f" />
+          </svg>
+          <div class="cta-brand"><div class="cta-dot"></div><div class="cta-brand-name">Pico<span>Cero</span>™</div></div>
+          <div class="cta-card">
+            <div class="cta-badge">DESCARGA GRATIS · PDF</div>
+            <div class="cta-title">Guía 5 Antojos Reales Sin Picos</div>
+            <div class="cta-thumb"><img src="assets/dish.jpg" alt="Pan de Ajo y Mozzarella" /></div>
+            <div class="cta-sub">Sistema completo 50 recetas en el enlace</div>
+          </div>
+          <div class="cta-url-pill">picocero.lat</div>
+          <div class="cta-note">Descarga la guía gratis hoy en el enlace</div>
+        </div>
+        <script>
+          (function () {
+            "use strict";
+            var scriptEl = document.currentScript;
+            var root = (scriptEl && scriptEl.closest && scriptEl.closest('[data-scene="cta"]')) || document.querySelector('[data-scene="cta"]');
+            var mateo = root.querySelector(".cta-mateo");
+            var ctaArm = root.querySelector(".cta-arm");
+            var ctaHead = root.querySelector(".cta-head");
+            var brand = root.querySelector(".cta-brand");
+            var card = root.querySelector(".cta-card");
+            var urlPill = root.querySelector(".cta-url-pill");
+            var ctaNote = root.querySelector(".cta-note");
+            var tl = gsap.timeline({ paused: true });
+            tl.fromTo(brand, { y: -14, scale: 0.94 }, { y: 0, scale: 1, duration: 0.4, ease: "power3.out" }, 0);
+            tl.fromTo(mateo, { x: -45 }, { x: 0, duration: 0.45, ease: "power3.out" }, 0);
+            tl.fromTo(ctaHead, { rotation: -4, transformOrigin: "50% 50%" }, { rotation: 0, duration: 0.5 }, 0.1);
+            tl.fromTo(ctaArm, { rotation: 14, transformOrigin: "50% 50%" }, { rotation: 0, duration: 0.45, ease: "back.out(1.6)" }, 0.15);
+            tl.fromTo(card, { opacity: 0, x: 55, rotation: 2.5, scale: 0.94 }, { opacity: 1, x: 0, rotation: 0, scale: 1, duration: 0.5, ease: "power3.out" }, 0.25);
+            tl.fromTo(urlPill, { opacity: 0, scale: 0.86, y: 20 }, { opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.6)" }, 2.2);
+            tl.fromTo(ctaNote, { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.35 }, 2.55);
+            tl.seek(0);
+            window.__timelines = window.__timelines || {};
+            window.__timelines["scene-cta"] = tl;
+          })();
+        </script>
+      </div>
+    </template>
+  </body>
+</html>

@@ -1,0 +1,512 @@
+[
+  {
+    "id": "w0",
+    "text": "¿Extrañas",
+    "start": 0.0,
+    "end": 0.48
+  },
+  {
+    "id": "w1",
+    "text": "tomar",
+    "start": 0.48,
+    "end": 0.78
+  },
+  {
+    "id": "w2",
+    "text": "algo",
+    "start": 0.78,
+    "end": 1.04
+  },
+  {
+    "id": "w3",
+    "text": "fresco",
+    "start": 1.04,
+    "end": 1.5
+  },
+  {
+    "id": "w4",
+    "text": "y",
+    "start": 1.5,
+    "end": 1.6
+  },
+  {
+    "id": "w5",
+    "text": "dulce",
+    "start": 1.6,
+    "end": 1.94
+  },
+  {
+    "id": "w6",
+    "text": "sin",
+    "start": 1.94,
+    "end": 2.14
+  },
+  {
+    "id": "w7",
+    "text": "que",
+    "start": 2.14,
+    "end": 2.28
+  },
+  {
+    "id": "w8",
+    "text": "tu",
+    "start": 2.28,
+    "end": 2.44
+  },
+  {
+    "id": "w9",
+    "text": "azúcar",
+    "start": 2.44,
+    "end": 2.76
+  },
+  {
+    "id": "w10",
+    "text": "suba",
+    "start": 2.76,
+    "end": 3.14
+  },
+  {
+    "id": "w11",
+    "text": "como",
+    "start": 3.14,
+    "end": 3.34
+  },
+  {
+    "id": "w12",
+    "text": "cohete?",
+    "start": 3.34,
+    "end": 3.8
+  },
+  {
+    "id": "w13",
+    "text": "El",
+    "start": 4.18,
+    "end": 4.32
+  },
+  {
+    "id": "w14",
+    "text": "refresco",
+    "start": 4.32,
+    "end": 4.78
+  },
+  {
+    "id": "w15",
+    "text": "normal",
+    "start": 4.78,
+    "end": 5.1
+  },
+  {
+    "id": "w16",
+    "text": "es",
+    "start": 5.1,
+    "end": 5.36
+  },
+  {
+    "id": "w17",
+    "text": "puro",
+    "start": 5.36,
+    "end": 5.64
+  },
+  {
+    "id": "w18",
+    "text": "jarabe,",
+    "start": 5.64,
+    "end": 6.1
+  },
+  {
+    "id": "w19",
+    "text": "pero",
+    "start": 6.28,
+    "end": 6.44
+  },
+  {
+    "id": "w20",
+    "text": "mira",
+    "start": 6.44,
+    "end": 6.68
+  },
+  {
+    "id": "w21",
+    "text": "lo",
+    "start": 6.68,
+    "end": 6.88
+  },
+  {
+    "id": "w22",
+    "text": "que",
+    "start": 6.88,
+    "end": 7.02
+  },
+  {
+    "id": "w23",
+    "text": "pasa",
+    "start": 7.02,
+    "end": 7.32
+  },
+  {
+    "id": "w24",
+    "text": "cuando",
+    "start": 7.32,
+    "end": 7.56
+  },
+  {
+    "id": "w25",
+    "text": "juntas",
+    "start": 7.56,
+    "end": 8.02
+  },
+  {
+    "id": "w26",
+    "text": "flor",
+    "start": 8.02,
+    "end": 8.22
+  },
+  {
+    "id": "w27",
+    "text": "de",
+    "start": 8.22,
+    "end": 8.38
+  },
+  {
+    "id": "w28",
+    "text": "jamaica",
+    "start": 8.38,
+    "end": 8.82
+  },
+  {
+    "id": "w29",
+    "text": "con",
+    "start": 8.82,
+    "end": 9.04
+  },
+  {
+    "id": "w30",
+    "text": "una",
+    "start": 9.04,
+    "end": 9.22
+  },
+  {
+    "id": "w31",
+    "text": "simple",
+    "start": 9.22,
+    "end": 9.54
+  },
+  {
+    "id": "w32",
+    "text": "rama",
+    "start": 9.54,
+    "end": 9.92
+  },
+  {
+    "id": "w33",
+    "text": "de",
+    "start": 9.92,
+    "end": 10.06
+  },
+  {
+    "id": "w34",
+    "text": "canela.",
+    "start": 10.06,
+    "end": 10.44
+  },
+  {
+    "id": "w35",
+    "text": "Hierves",
+    "start": 10.8,
+    "end": 11.16
+  },
+  {
+    "id": "w36",
+    "text": "4",
+    "start": 11.16,
+    "end": 11.5
+  },
+  {
+    "id": "w37",
+    "text": "tazas",
+    "start": 11.5,
+    "end": 12.0
+  },
+  {
+    "id": "w38",
+    "text": "de",
+    "start": 12.0,
+    "end": 12.14
+  },
+  {
+    "id": "w39",
+    "text": "agua",
+    "start": 12.14,
+    "end": 12.36
+  },
+  {
+    "id": "w40",
+    "text": "con",
+    "start": 12.36,
+    "end": 12.58
+  },
+  {
+    "id": "w41",
+    "text": "media",
+    "start": 12.58,
+    "end": 12.8
+  },
+  {
+    "id": "w42",
+    "text": "taza",
+    "start": 12.8,
+    "end": 13.16
+  },
+  {
+    "id": "w43",
+    "text": "de",
+    "start": 13.16,
+    "end": 13.3
+  },
+  {
+    "id": "w44",
+    "text": "jamaica",
+    "start": 13.3,
+    "end": 13.78
+  },
+  {
+    "id": "w45",
+    "text": "y",
+    "start": 13.78,
+    "end": 14.18
+  },
+  {
+    "id": "w46",
+    "text": "una",
+    "start": 14.18,
+    "end": 14.34
+  },
+  {
+    "id": "w47",
+    "text": "raja",
+    "start": 14.34,
+    "end": 14.62
+  },
+  {
+    "id": "w48",
+    "text": "de",
+    "start": 14.62,
+    "end": 14.78
+  },
+  {
+    "id": "w49",
+    "text": "canela",
+    "start": 14.78,
+    "end": 15.12
+  },
+  {
+    "id": "w50",
+    "text": "por",
+    "start": 15.12,
+    "end": 15.34
+  },
+  {
+    "id": "w51",
+    "text": "5",
+    "start": 15.34,
+    "end": 15.58
+  },
+  {
+    "id": "w52",
+    "text": "minutos.",
+    "start": 15.58,
+    "end": 16.02
+  },
+  {
+    "id": "w53",
+    "text": "Cuelas,",
+    "start": 16.56,
+    "end": 16.98
+  },
+  {
+    "id": "w54",
+    "text": "agregas",
+    "start": 17.14,
+    "end": 17.5
+  },
+  {
+    "id": "w55",
+    "text": "hielo",
+    "start": 17.5,
+    "end": 17.9
+  },
+  {
+    "id": "w56",
+    "text": "y",
+    "start": 17.9,
+    "end": 18.02
+  },
+  {
+    "id": "w57",
+    "text": "un",
+    "start": 18.02,
+    "end": 18.14
+  },
+  {
+    "id": "w58",
+    "text": "toque",
+    "start": 18.14,
+    "end": 18.44
+  },
+  {
+    "id": "w59",
+    "text": "de",
+    "start": 18.44,
+    "end": 18.54
+  },
+  {
+    "id": "w60",
+    "text": "limón.",
+    "start": 18.54,
+    "end": 18.92
+  },
+  {
+    "id": "w61",
+    "text": "Te",
+    "start": 19.26,
+    "end": 19.32
+  },
+  {
+    "id": "w62",
+    "text": "quita",
+    "start": 19.32,
+    "end": 19.58
+  },
+  {
+    "id": "w63",
+    "text": "el",
+    "start": 19.58,
+    "end": 19.7
+  },
+  {
+    "id": "w64",
+    "text": "antojo,",
+    "start": 19.7,
+    "end": 20.16
+  },
+  {
+    "id": "w65",
+    "text": "refresca",
+    "start": 20.38,
+    "end": 20.76
+  },
+  {
+    "id": "w66",
+    "text": "increíble",
+    "start": 20.76,
+    "end": 21.3
+  },
+  {
+    "id": "w67",
+    "text": "y",
+    "start": 21.3,
+    "end": 21.52
+  },
+  {
+    "id": "w68",
+    "text": "mantiene",
+    "start": 21.52,
+    "end": 21.88
+  },
+  {
+    "id": "w69",
+    "text": "tu",
+    "start": 21.88,
+    "end": 22.08
+  },
+  {
+    "id": "w70",
+    "text": "curva",
+    "start": 22.08,
+    "end": 22.44
+  },
+  {
+    "id": "w71",
+    "text": "de",
+    "start": 22.44,
+    "end": 22.56
+  },
+  {
+    "id": "w72",
+    "text": "glucosa",
+    "start": 22.56,
+    "end": 23.06
+  },
+  {
+    "id": "w73",
+    "text": "tranquila.",
+    "start": 23.06,
+    "end": 23.58
+  },
+  {
+    "id": "w74",
+    "text": "Descarga",
+    "start": 23.96,
+    "end": 24.42
+  },
+  {
+    "id": "w75",
+    "text": "gratis",
+    "start": 24.42,
+    "end": 24.86
+  },
+  {
+    "id": "w76",
+    "text": "nuestra",
+    "start": 24.86,
+    "end": 25.08
+  },
+  {
+    "id": "w77",
+    "text": "guía",
+    "start": 25.08,
+    "end": 25.4
+  },
+  {
+    "id": "w78",
+    "text": "de",
+    "start": 25.4,
+    "end": 25.52
+  },
+  {
+    "id": "w79",
+    "text": "7",
+    "start": 25.52,
+    "end": 25.76
+  },
+  {
+    "id": "w80",
+    "text": "desayunos",
+    "start": 25.76,
+    "end": 26.56
+  },
+  {
+    "id": "w81",
+    "text": "y",
+    "start": 26.56,
+    "end": 26.74
+  },
+  {
+    "id": "w82",
+    "text": "cenas",
+    "start": 26.74,
+    "end": 27.199
+  },
+  {
+    "id": "w83",
+    "text": "en",
+    "start": 27.199,
+    "end": 27.403
+  },
+  {
+    "id": "w84",
+    "text": "picocero.lat",
+    "start": 27.403,
+    "end": 28.36
+  }
+]

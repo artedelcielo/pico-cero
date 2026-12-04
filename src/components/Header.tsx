@@ -2,18 +2,24 @@
 
 import React, { useState } from 'react';
 import { Sparkles, Menu, X } from 'lucide-react';
-import CheckoutLink from './CheckoutLink';
-import { motion, AnimatePresence } from 'framer-motion';
 import Link from 'next/link';
+import { OFFER_CONFIG } from '@/config/offer';
 
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
+  const navItems = [
+    { href: '/#que-incluye', label: 'Qué Incluye' },
+    { href: '/#vista-platos', label: 'Los 50 Platos' },
+    { href: '/#herramienta-cocina', label: 'Buscador Gratis' },
+    { href: '/#guia-gratis', label: 'Muestra PDF' },
+  ];
+
   return (
     <header className="sticky top-0 z-50 bg-background/90 backdrop-blur-xl border-b border-white/5">
       <div className="max-w-7xl mx-auto px-4 h-16 md:h-20 flex items-center justify-between">
-        <Link href="/" className="flex items-center gap-2 md:gap-3 group">
-          <div className="w-8 h-8 md:w-10 md:h-10 rounded-xl bg-primary flex items-center justify-center text-background font-black text-xl md:text-2xl uppercase italic shadow-lg shadow-primary/20">
+        <Link href="/" className="flex items-center gap-2.5 group">
+          <div className="w-9 h-9 md:w-10 md:h-10 rounded-xl bg-primary flex items-center justify-center text-background font-black text-xl md:text-2xl uppercase italic shadow-lg shadow-primary/20">
             P
           </div>
           <div className="flex flex-col">
@@ -23,30 +29,22 @@ export default function Header() {
           </div>
         </Link>
 
-        <nav className="hidden lg:flex items-center gap-8 font-black text-[12px] uppercase tracking-[0.18em] text-white">
-          <Link href="/" className="hover:text-primary transition-all">
-            Inicio
-          </Link>
-          <Link href="/#herramienta-cocina" className="hover:text-primary transition-all">
-            ¿Qué cocino hoy?
-          </Link>
-          <Link href="/recetas" className="flex items-center gap-2 group hover:text-primary transition-all">
-            <div className="w-1.5 h-1.5 rounded-full bg-primary" />
-            Recetas Muestra
-          </Link>
-          <Link href="/consejos" className="hover:text-primary transition-all">
-            Consejos
-          </Link>
+        <nav className="hidden lg:flex items-center gap-8 font-black text-[12px] uppercase tracking-[0.16em] text-slate-200">
+          {navItems.map((item) => (
+            <Link key={item.href} href={item.href} className="hover:text-primary transition-colors">
+              {item.label}
+            </Link>
+          ))}
         </nav>
 
-        <div className="flex items-center gap-4">
+        <div className="flex items-center gap-3">
           <div className="hidden sm:block">
-            <CheckoutLink
-              source="header_desktop"
-              className="relative group bg-[#d4af37] text-background px-7 py-3 rounded-full font-black text-[11px] uppercase tracking-[0.18em] transition-all shadow-[0_10px_25px_rgba(212,175,55,0.25)] hover:scale-105 active:scale-95 overflow-hidden border border-white/20"
+            <a
+              href="/#comprar"
+              className="inline-flex items-center gap-2 bg-[#d4af37] text-background px-6 py-3 rounded-full font-black text-[11px] uppercase tracking-[0.14em] transition-all shadow-[0_10px_25px_rgba(212,175,55,0.28)] hover:scale-105 active:scale-95 border border-white/20"
             >
-              <span className="relative z-10">OBTENER PACK ($12.99)</span>
-            </CheckoutLink>
+              OBTENER KIT (${OFFER_CONFIG.currentPriceUsd} USD)
+            </a>
           </div>
 
           <button
@@ -59,57 +57,30 @@ export default function Header() {
         </div>
       </div>
 
-      <AnimatePresence>
-        {isMenuOpen && (
-          <motion.div
-            initial={{ opacity: 0, height: 0 }}
-            animate={{ opacity: 1, height: 'auto' }}
-            exit={{ opacity: 0, height: 0 }}
-            className="lg:hidden bg-background/95 backdrop-blur-2xl overflow-hidden border-b border-white/10"
-          >
-            <nav className="flex flex-col p-6 gap-3 font-black text-sm uppercase tracking-wider text-white">
+      {isMenuOpen && (
+        <div className="lg:hidden bg-background/95 backdrop-blur-2xl border-b border-white/10">
+          <nav className="flex flex-col p-5 gap-2.5 font-black text-sm uppercase tracking-wider text-white">
+            {navItems.map((item) => (
               <Link
-                href="/"
+                key={item.href}
+                href={item.href}
                 onClick={() => setIsMenuOpen(false)}
-                className="py-4 px-5 rounded-2xl bg-white/5 hover:bg-white/10"
+                className="py-3.5 px-4 rounded-xl bg-white/5 hover:bg-white/10"
               >
-                Inicio
+                {item.label}
               </Link>
-              <Link
-                href="/#herramienta-cocina"
-                onClick={() => setIsMenuOpen(false)}
-                className="py-4 px-5 rounded-2xl bg-white/5 hover:bg-white/10"
-              >
-                ¿Qué cocino hoy?
-              </Link>
-              <Link
-                href="/recetas"
-                onClick={() => setIsMenuOpen(false)}
-                className="py-4 px-5 rounded-2xl bg-primary text-background flex items-center justify-between"
-              >
-                <span>Recetas Muestra</span>
-                <Sparkles className="w-5 h-5 fill-background" />
-              </Link>
-              <Link
-                href="/consejos"
-                onClick={() => setIsMenuOpen(false)}
-                className="py-4 px-5 rounded-2xl bg-white/5 hover:bg-white/10"
-              >
-                Consejos Prácticos
-              </Link>
-
-              <div className="mt-2 sm:hidden">
-                <CheckoutLink
-                  source="header_mobile"
-                  className="w-full bg-[#d4af37] text-background py-4 rounded-2xl font-black text-center flex items-center justify-center gap-2 shadow-xl"
-                >
-                  <span>OBTENER PACK ($12.99 USD)</span>
-                </CheckoutLink>
-              </div>
-            </nav>
-          </motion.div>
-        )}
-      </AnimatePresence>
+            ))}
+            <a
+              href="/#comprar"
+              onClick={() => setIsMenuOpen(false)}
+              className="mt-1 bg-[#d4af37] text-background py-4 px-5 rounded-xl font-black text-center flex items-center justify-center gap-2 shadow-xl"
+            >
+              <Sparkles className="w-4 h-4" />
+              <span>OBTENER KIT (${OFFER_CONFIG.currentPriceUsd} USD)</span>
+            </a>
+          </nav>
+        </div>
+      )}
     </header>
   );
 }
