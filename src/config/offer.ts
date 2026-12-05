@@ -1,5 +1,5 @@
 /**
- * Configuración centralizada de oferta 100% propia (PicoCero 2.0).
+ * Configuración centralizada de oferta 100% propia (PicoCero).
  * Cero enlaces de afiliado externos: todo el flujo va a TU checkout de Productor Hotmart
  * y a TU cierre directo por Mercado Pago / WhatsApp.
  */
@@ -13,7 +13,7 @@ export const OFFER_CONFIG = {
   currentPriceUsd: "16.99",
   originalPriceMxn: "699",
   currentPriceMxn: "299",
-  discountBadge: "LANZAMIENTO PICOCERO 2.0 • 50 ANTOJOS + 2 BONOS POR $16.99 USD ($299 MXN)",
+  discountBadge: "SISTEMA COMPLETO • 50 ANTOJOS + 2 BONOS POR $16.99 USD",
   whatsappNumber: "5212741418365",
   whatsappDefaultMessage:
     "Hola PicoCero, quiero adquirir el Sistema Completo de 50 Antojos Sin Picos + 2 Bonos ($16.99 USD / $299 MXN).",

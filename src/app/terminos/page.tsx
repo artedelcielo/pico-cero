@@ -13,7 +13,7 @@ export default function TerminosPage() {
         <section className="space-y-2">
           <h2 className="font-editorial text-lg font-bold text-[#0F291E]">1. Producto Digital y Licencia</h2>
           <p>
-            La compra del Sistema PicoCero™ 2.0 otorga una licencia personal de uso doméstico para los archivos digitales entregados (libro PRO y bonos tácticos). Queda prohibida su reventa o distribución comercial no autorizada.
+            La compra del Sistema PicoCero™ otorga una licencia personal de uso doméstico para los archivos digitales entregados (libro y bonos). Queda prohibida su reventa o distribución comercial no autorizada.
           </p>
         </section>
         <section className="space-y-2">

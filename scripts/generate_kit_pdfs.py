@@ -197,7 +197,7 @@ def shared_css() -> str:
     """
 
 
-V2_HERO_BUNDLE = "/images/v2/hero-bundle-3d.jpg"
+V2_HERO_BUNDLE = "/images/v2/hero-bundle.jpg"
 V2_LEAD_MOCKUP = "/images/v2/lead-guide-mockup.jpg"
 V2_OVERRIDE_PHOTOS = {
     1: "/images/v2/pan-ajo-skillet.jpg",
@@ -268,7 +268,7 @@ def render_recipe_page(rec: dict, uri: str, page_num: int, total_pages: int) -> 
           </div>
         </div>
       </div>
-      <footer class="page-footer"><span>PicoCero™ 2.0 • Sistema Antojos Reales — www.picocero.lat</span><span>Página {page_num} de {total_pages}</span></footer>
+      <footer class="page-footer"><span>PicoCero™ • Sistema Antojos Reales — www.picocero.lat</span><span>Página {page_num} de {total_pages}</span></footer>
     </section>
     """
 
@@ -355,7 +355,7 @@ def build_pro_html(data: dict) -> str:
         <p class="cover-sub">Panes rápidos, comida de sartén y freidora de aire, postres fríos y bebidas mexicanas con criterio glucémico claro — más Guía de OXXO &amp; Taquerías y Plan de 14 Días.</p>
       </div>
       <div class="cover-gallery">
-        <div class="gal-item big"><img src="{hero_uri}" alt="Edición PicoCero 2.0" /><div class="gal-cap">Edición Oficial 2026 • Sistema Antojos Reales</div></div>
+        <div class="gal-item big"><img src="{hero_uri}" alt="Edición PicoCero" /><div class="gal-cap">Edición Oficial • Sistema Antojos Reales</div></div>
         <div class="gal-item"><img src="{uris[6]}" alt="Chilaquiles Crujientes" /><div class="gal-cap">Desayuno • Chilaquiles Crujientes</div></div>
         <div class="gal-item"><img src="{uris[31]}" alt="Cheesecake Vasco" /><div class="gal-cap">Postres • Cheesecake Vasco</div></div>
       </div>
@@ -466,7 +466,7 @@ def build_lead_magnet_html(data: dict) -> str:
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
-  <title>Guía Gratis PicoCero 2.0: 5 Antojos Sin Picos</title>
+  <title>Guía Gratis PicoCero: 5 Antojos Sin Picos</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />

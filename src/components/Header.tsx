@@ -28,7 +28,7 @@ export default function Header() {
               PicoCero<sup className="text-[10px] text-[#C89B3C] ml-0.5">™</sup>
             </span>
             <span className="text-[10px] uppercase tracking-[0.18em] text-[#78716C] font-bold">
-              Edición 2.0
+              Cocina Sin Picos
             </span>
           </div>
         </Link>

@@ -125,7 +125,7 @@ export default function PantryMatcher() {
                   <p className="text-xs text-[#57534E] mt-2 line-clamp-2">{r.desc}</p>
                 </div>
                 <div className="pt-3 border-t border-[#E6DFD3] flex items-center justify-between text-[11px] font-bold text-[#0F291E]">
-                  <span>Incluido en el Kit 2.0</span>
+                  <span>Incluido en el Kit PicoCero™</span>
                   <a href="#comprar" className="inline-flex items-center gap-1 text-[#9A7222] hover:underline">
                     Desbloquear <ArrowRight className="w-3 h-3" />
                   </a>

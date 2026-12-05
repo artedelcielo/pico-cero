@@ -26,7 +26,7 @@ import {
 } from '@/config/offer';
 
 const GALLERY_THUMBS = [
-  { src: '/images/v2/hero-bundle-3d.jpg', label: 'Edición 2.0 Completa' },
+  { src: '/images/v2/hero-bundle.jpg', label: 'Sistema Completo PicoCero™' },
   { src: '/images/v2/pan-ajo-skillet.jpg', label: 'Pan de Ajo 8 Min' },
   { src: '/images/v2/chilaquiles-verdes.jpg', label: 'Chilaquiles Verdes' },
   { src: '/images/v2/cheesecake-vasco.jpg', label: 'Cheesecake Vasco' },
@@ -385,7 +385,7 @@ export default function HomePage() {
       {/* 4. EXPLORADOR INTERACTIVO DE ANTOJOS */}
       <PantryMatcher />
 
-      {/* 5. COMPARATIVA HONESTA: RECETARIO GENÉRICO VS PICOCERO 2.0 */}
+      {/* 5. COMPARATIVA HONESTA: RECETARIO GENÉRICO VS PICOCERO */}
       <section className="max-w-5xl mx-auto px-4 md:px-6 my-16 md:my-24">
         <div className="text-center space-y-2 mb-10">
           <span className="text-[11px] font-extrabold uppercase tracking-[0.2em] text-[#C89B3C]">
@@ -419,7 +419,7 @@ export default function HomePage() {
           <div className="p-8 rounded-3xl bg-white border-2 border-[#0F291E] shadow-lg space-y-4">
             <div className="flex items-center justify-between">
               <h3 className="font-editorial text-xl font-bold text-[#0F291E]">
-                Sistema PicoCero™ 2.0
+                Sistema PicoCero™
               </h3>
               <span className="px-2.5 py-1 rounded-full bg-[#0F291E] text-[#C89B3C] text-[10px] font-extrabold uppercase">
                 Curado
@@ -523,7 +523,7 @@ export default function HomePage() {
       <div className="fixed bottom-0 inset-x-0 z-50 md:hidden bg-white/95 backdrop-blur-md border-t border-[#E6DFD3] px-4 py-3 flex items-center justify-between gap-3">
         <div className="leading-tight">
           <div className="text-[10px] font-extrabold uppercase tracking-wider text-[#78716C]">
-            Sistema 2.0 + 2 Bonos
+            Sistema Completo + Bonos
           </div>
           <div className="font-editorial font-bold text-lg text-[#0F291E]">
             ${OFFER_CONFIG.currentPriceUsd} USD <span className="text-xs font-sans text-[#78716C]">/ $299 MXN</span>

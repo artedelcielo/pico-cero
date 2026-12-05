@@ -29,7 +29,7 @@ export default function NosotrosPage() {
           <ShieldCheck className="w-6 h-6 text-[#0F291E]" />
           <h2 className="font-editorial text-2xl font-bold text-[#0F291E]">Criterio Honesto</h2>
           <p className="text-sm text-[#57534E] leading-relaxed">
-            Cada fórmula en la Edición 2.0 indica porciones mexicanas claras, orden de ingesta y sustituciones disponibles en cualquier súper o mercado local.
+            Cada fórmula indica porciones claras, orden de ingesta y sustituciones disponibles en cualquier súper o mercado local.
           </p>
         </div>
       </div>
@@ -39,7 +39,7 @@ export default function NosotrosPage() {
           <div className="flex items-center gap-2 text-[#C89B3C] text-xs font-extrabold uppercase tracking-widest">
             <Users className="w-4 h-4" /> Comunidad en México y LATAM
           </div>
-          <h3 className="font-editorial text-2xl font-bold">¿Listo para conocer el Sistema 2.0?</h3>
+          <h3 className="font-editorial text-2xl font-bold">¿Listo para conocer PicoCero™?</h3>
         </div>
         <a
           href="/#comprar"

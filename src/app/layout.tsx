@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Fraunces, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
-import { ShieldCheck, Sparkles } from "lucide-react";
+import { ShieldCheck } from "lucide-react";
 import Header from "@/components/Header";
 import Link from "next/link";
 import Script from "next/script";
@@ -23,7 +23,7 @@ const jakarta = Plus_Jakarta_Sans({
 
 export const metadata: Metadata = {
   metadataBase: new URL(OFFER_CONFIG.siteUrl),
-  title: "PicoCero™ 2.0 | Sistema Antojos Reales Sin Picos de Glucosa",
+  title: "PicoCero™ | Antojos Reales Sin Picos de Glucosa",
   description:
     "Edición oficial 2026: 50 recetas modernas en 5–15 min (panes, tacos crujientes, postres fríos y bebidas) + Guía de OXXO & Taquerías y Plan de 14 Días. Pago seguro por Hotmart o Mercado Pago.",
   verification: {
@@ -56,14 +56,6 @@ gtag('config', '${gaId}');`}
           </>
         )}
 
-        {/* Announcement Bar estilo Shopify */}
-        <div className="w-full bg-[#0F291E] text-[#FAF7F2] py-2.5 px-4 flex items-center justify-center gap-2.5 border-b border-[#C89B3C]/30">
-          <Sparkles className="w-3.5 h-3.5 text-[#C89B3C] shrink-0" />
-          <span className="text-[11px] md:text-xs font-bold tracking-[0.06em] uppercase text-center leading-tight">
-            Lanzamiento PicoCero™ 2.0 • 50 Antojos + Guía OXXO &amp; Plan 14 Días • Entrega Digital Inmediata
-          </span>
-        </div>
-
         <Header />
 
         <main className="flex-1 relative z-10">{children}</main>
@@ -72,7 +64,7 @@ gtag('config', '${gaId}');`}
           <div className="max-w-7xl mx-auto px-4 md:px-6 grid grid-cols-1 md:grid-cols-3 gap-12 text-sm">
             <div>
               <h3 className="font-editorial font-bold text-2xl mb-4 text-[#0F291E]">
-                PicoCero™ <span className="text-[#C89B3C]">2.0</span>
+                PicoCero™
               </h3>
               <p className="text-[#57534E] leading-relaxed text-sm">
                 Editorial gastronómica enfocada en antojos reales sin picos glucémicos, diseñada con ingredientes accesibles y criterio nutricional práctico.
@@ -120,7 +112,7 @@ gtag('config', '${gaId}');`}
                 Aviso Nutricional Responsable
               </h4>
               <p className="text-xs text-[#57534E] leading-relaxed">
-                PicoCero™ 2.0 es una guía digital práctica de cocina y hábitos glucémicos. No sustituye diagnóstico ni tratamiento médico profesional; consulta siempre a tu especialista.
+                PicoCero™ es una guía digital práctica de cocina y hábitos glucémicos. No sustituye diagnóstico ni tratamiento médico profesional; consulta siempre a tu especialista.
               </p>
             </div>
           </div>
