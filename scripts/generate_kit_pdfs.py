@@ -69,9 +69,9 @@ def shared_css() -> str:
         padding: 36px 42px; display: flex; flex-direction: column; justify-content: space-between;
       }
       .cover-top { display: flex; justify-content: space-between; align-items: center; }
-      .brand-lockup { display: inline-flex; align-items: center; gap: 10px; font-size: 21px; font-weight: 800; letter-spacing: -0.02em; }
-      .brand-dot { width: 12px; height: 12px; border-radius: 50%; background: #10b981; box-shadow: 0 0 0 5px rgba(16,185,129,0.25); }
-      .brand-lockup span { color: #4ade80; }
+      .brand-lockup { display: inline-flex; align-items: center; gap: 10px; font-size: 21px; font-weight: 900; letter-spacing: -0.02em; }
+      .brand-badge-p { width: 28px; height: 28px; border-radius: 8px; background: #059669; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: 900; font-style: italic; font-size: 16px; box-shadow: 0 4px 12px rgba(5,150,105,0.35); }
+      .brand-lockup span.c-accent { color: #34d399; }
       .edition-pill {
         padding: 6px 14px; border-radius: 999px;
         background: rgba(253, 224, 71, 0.14); border: 1.5px solid #fde047;
@@ -346,7 +346,7 @@ def build_pro_html(data: dict) -> str:
   <section class="page cover-page">
     <div class="cover-frame">
       <div class="cover-top">
-        <div class="brand-lockup"><span class="brand-dot"></span><div>Pico<span>Cero</span>™</div></div>
+        <div class="brand-lockup"><span class="brand-badge-p">P</span><div>PICO<span class="c-accent">CERO</span>™</div></div>
         <div class="edition-pill">EDICIÓN COMPLETA • PROPIEDAD DEL CLIENTE</div>
       </div>
       <div>
@@ -476,7 +476,7 @@ def build_lead_magnet_html(data: dict) -> str:
   <section class="page cover-page">
     <div class="cover-frame">
       <div class="cover-top">
-        <div class="brand-lockup"><span class="brand-dot"></span><div>Pico<span>Cero</span>™</div></div>
+        <div class="brand-lockup"><span class="brand-badge-p">P</span><div>PICO<span class="c-accent">CERO</span>™</div></div>
         <div class="edition-pill">MUESTRA GRATUITA • 5 ANTOJOS EXPRESS</div>
       </div>
       <div>

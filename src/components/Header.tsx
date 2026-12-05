@@ -19,16 +19,17 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-50 w-full border-b border-[#E6DFD3] bg-[#FAF7F2]/92 backdrop-blur-md">
       <div className="max-w-7xl mx-auto px-4 md:px-6 h-16 md:h-20 flex items-center justify-between gap-4">
+        {/* Logo Oficial PicoCero */}
         <Link href="/" className="flex items-center gap-2.5 group shrink-0">
-          <div className="w-9 h-9 rounded-full bg-[#0F291E] flex items-center justify-center text-[#FAF7F2] font-editorial font-bold text-lg shadow-sm group-hover:bg-[#183d2d] transition-colors">
+          <div className="w-9 h-9 md:w-10 md:h-10 rounded-xl bg-[#059669] flex items-center justify-center text-white font-black text-xl italic shadow-sm group-hover:bg-[#047857] transition-colors">
             P
           </div>
-          <div className="flex flex-col leading-none">
-            <span className="font-editorial font-bold text-xl tracking-tight text-[#0F291E]">
-              PicoCero<sup className="text-[10px] text-[#C89B3C] ml-0.5">™</sup>
+          <div className="flex items-baseline gap-1 leading-none">
+            <span className="font-sans font-black text-xl md:text-2xl tracking-tight text-[#0F291E]">
+              PICO
             </span>
-            <span className="text-[10px] uppercase tracking-[0.18em] text-[#78716C] font-bold">
-              Cocina Sin Picos
+            <span className="font-sans font-black text-xl md:text-2xl tracking-tight text-[#059669]">
+              CERO
             </span>
           </div>
         </Link>
