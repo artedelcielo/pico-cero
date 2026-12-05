@@ -235,13 +235,13 @@ export default function RecipeLayout({
           {/* CTA de Conversión Lateral */}
           <div className="glass-card p-6 rounded-3xl bg-gradient-to-br from-[#d4af37]/20 to-slate-900 border border-[#d4af37]/30 space-y-4">
             <h4 className="text-[#d4af37] font-black text-xs uppercase tracking-widest">
-              Sistema PicoCero 2.0 (${OFFER_CONFIG.currentPriceUsd} USD)
+              Sistema PicoCero™ (${OFFER_CONFIG.currentPriceUsd} USD)
             </h4>
             <p className="text-white font-black text-lg leading-tight italic uppercase">
               ¿Quieres 50 Antojos Reales + 2 Bonos en tu celular?
             </p>
             <p className="text-slate-300 text-xs leading-relaxed">
-              Incluye panes de sart&eacute;n 5 min, comidas airfryer, postres reales, Gu&iacute;a OXXO/Taquer&iacute;as y Plan 14 D&iacute;as con garant&iacute;a de 7 d&iacute;as.
+              Incluye panes de sart&eacute;n 5 min, comidas airfryer, postres reales, Gu&iacute;a para Comer Fuera de Casa y Plan 14 D&iacute;as con garant&iacute;a de 7 d&iacute;as.
             </p>
             <CheckoutLink
               source="recipe_sidebar"

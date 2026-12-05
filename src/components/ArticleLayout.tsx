@@ -116,10 +116,10 @@ export default function ArticleLayout({
             <div className="sticky top-24 space-y-6">
               <div className="p-6 rounded-3xl bg-slate-900 border border-white/10 space-y-4">
                 <h5 className="text-primary font-black text-xs uppercase tracking-widest">
-                  Sistema PicoCero 2.0 (${OFFER_CONFIG.currentPriceUsd} USD)
+                  Sistema PicoCero™ (${OFFER_CONFIG.currentPriceUsd} USD)
                 </h5>
                 <p className="text-slate-300 text-sm leading-relaxed">
-                  Accede a las 50 recetas modernas en 5-18 min + Gu&iacute;a OXXO/Taquer&iacute;as y Plan de 14 D&iacute;as para cocinar sin picos.
+                  Accede a las 50 recetas modernas en 5-18 min + Gu&iacute;a para Comer Fuera de Casa y Plan de 14 D&iacute;as para cocinar sin picos.
                 </p>
                 <CheckoutLink
                   source="article_sidebar"

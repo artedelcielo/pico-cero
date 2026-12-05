@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(OFFER_CONFIG.siteUrl),
   title: "PicoCero™ | Antojos Reales Sin Picos de Glucosa",
   description:
-    "Edición oficial 2026: 50 recetas modernas en 5–15 min (panes, tacos crujientes, postres fríos y bebidas) + Guía de OXXO & Taquerías y Plan de 14 Días. Pago seguro por Hotmart o Mercado Pago.",
+    "Edición oficial 2026: 50 recetas modernas en 5–15 min (panes, tacos crujientes, postres fríos y bebidas) + Guía para Comer Fuera de Casa y Plan de 14 Días. Pago seguro por Hotmart.",
   verification: {
     google: "WVY5w25B8whEaxu6gM1XjsccSwRQkMpeHQQ0ua-oYMY",
   },

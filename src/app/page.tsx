@@ -2,7 +2,6 @@
 
 import React, { useState } from 'react';
 import {
-  Star,
   ShieldCheck,
   Check,
   Lock,
@@ -15,6 +14,9 @@ import {
   CreditCard,
   Zap,
   X,
+  Eye,
+  Utensils,
+  Award,
 } from 'lucide-react';
 import PantryMatcher from '@/components/PantryMatcher';
 import LeadMagnetWhatsApp from '@/components/LeadMagnetWhatsApp';
@@ -91,7 +93,66 @@ const FEATURED_PLATES = [
   },
 ];
 
+const INSIDE_PREVIEWS = [
+  {
+    num: 'Receta #01',
+    title: 'Pan de Ajo y Mozzarella al Sartén',
+    category: 'Desayunos & Panes 5 Min',
+    time: '8 min',
+    portions: '2 porciones',
+    img: '/images/v2/pan-ajo-skillet.jpg',
+    curveNote:
+      'La harina de almendra más la grasa natural del mozzarella frenan casi por completo el vaciamiento gástrico, evitando el pico brusco del pan blanco.',
+    ingredients: [
+      '4 cdas de harina de almendra',
+      '1 huevo entero + 1 cda de queso crema',
+      '1/2 cdita de polvo para hornear',
+      '60 g de queso mozzarella rallado',
+      '1 cda de mantequilla + 1 diente de ajo picado y perejil',
+    ],
+    steps: [
+      'Mezcla la harina de almendra, huevo, queso crema y polvo para hornear en un tazón.',
+      'Cocina 90 segundos en microondas o 4 minutos en sartén tapado hasta formar un pan firme; corta en rebanadas.',
+      'Unta la mantequilla suavizada con ajo picado y perejil sobre cada rebanada.',
+      'Cubre con mozzarella y dora 3 minutos en sartén tapado o freidora de aire a 190 °C hasta gratinar.',
+    ],
+    tip: 'Si agregas una pizca de orégano seco antes de gratinar, sabe idéntico al pan de pizzería artesanal.',
+  },
+  {
+    num: 'Receta #22',
+    title: 'Tacos al Pastor en Hoja de Jícama',
+    category: 'Comida & Airfryer',
+    time: '15 min',
+    portions: '2 porciones (6 tacos)',
+    img: '/images/v2/tacos-pastor.jpg',
+    curveNote:
+      'Mantienes intacto el sabor del adobo de achiote y piña taquera sustituyendo la tortilla refinada por fibra fresca de jícama crocante.',
+    ingredients: [
+      '250 g de lomo de cerdo o pollo en tiras finas',
+      '1 cda de pasta de achiote + jugo de 1/2 naranja',
+      '6 láminas delgadas de jícama fresca (tortillas naturales)',
+      'Cilantro fresco, cebolla picada y limón al gusto',
+      '2 cdas de piña fresca en cubitos mini',
+    ],
+    steps: [
+      'Marina la carne 5 minutos con el achiote disuelto en jugo de naranja, sal y una pizca de comino.',
+      'Sella en sartén bien caliente o airfryer a 200 °C por 8–10 minutos hasta que los bordes doren.',
+      'Calienta ligeramente las láminas de jícama 15 segundos por lado para flexibilizarlas.',
+      'Sirve la carne encima con cebolla, cilantro, piña en cubitos y abundante limón.',
+    ],
+    tip: 'Acompaña con aguacate machacado antes del primer bocado para mayor saciedad.',
+  },
+];
+
 const FAQS = [
+  {
+    q: '¿Y si no sé cocinar o tengo muy poco tiempo?',
+    a: 'No necesitas experiencia en cocina. Todas las recetas están diseñadas en 3 a 4 pasos claros de 5 a 15 minutos usando sartén común, microondas o freidora de aire.',
+  },
+  {
+    q: '¿Me sirve si vivo con mi familia y no quiero cocinar doble?',
+    a: 'Sí. Nadie siente que está "a dieta": pan de ajo gratinado, pizza, tacos al pastor, chilaquiles crujientes y cheesecake vasco le encantan a toda la familia.',
+  },
   {
     q: '¿Necesito ingredientes caros o raros de tienda naturista?',
     a: 'No. Cada fórmula está adaptada al súper y mercado común en México y Latinoamérica: huevo, queso real, aguacate, harina de almendra o coco, cacao puro, jamaica y limón.',
@@ -102,23 +163,22 @@ const FAQS = [
   },
   {
     q: '¿Cómo recibo el libro completo y cuánto tarda en llegar?',
-    a: 'La entrega es 100% digital e inmediata. Pagas una sola vez con tarjeta, OXXO, PayPal o SPEI vía Hotmart / Mercado Pago y descargas el Sistema Completo + los 2 Bonos al instante en tu celular o computadora.',
+    a: 'La entrega es 100% digital e inmediata. Pagas una sola vez con tarjeta, OXXO, PayPal o moneda local vía Hotmart (o SPEI / Mercado Pago en México) y descargas el Sistema Completo + los 2 Bonos al instante en tu celular o computadora.',
   },
   {
     q: '¿Tengo garantía si siento que no es para mí?',
-    a: 'Sí. Tienes garantía total de satisfacción de 7 días respaldada directamente por la plataforma de pago y soporte personalizado por WhatsApp.',
+    a: 'Sí. Tienes garantía incondicional de satisfacción de 7 días respaldada directamente por Hotmart: si no te convence, solicitas el reembolso del 100% con un clic.',
   },
 ];
 
 export default function HomePage() {
   const [selectedThumb, setSelectedThumb] = useState(0);
-  const [payMethod, setPayMethod] = useState<'hotmart' | 'mercadopago'>('hotmart');
+  const [selectedPreview, setSelectedPreview] = useState(0);
   const [openFaq, setOpenFaq] = useState<number | null>(0);
 
-  const checkoutUrl =
-    payMethod === 'hotmart'
-      ? buildHotmartCheckoutUrl('store_hero_hotmart')
-      : buildMercadoPagoUrl('store_hero_mp');
+  const checkoutUrl = buildHotmartCheckoutUrl('store_hero_hotmart');
+  const mpUrl = buildMercadoPagoUrl('store_hero_mp');
+  const preview = INSIDE_PREVIEWS[selectedPreview];
 
   return (
     <div className="bg-[#FAF7F2] text-[#1C1917] pb-20 md:pb-0">
@@ -160,11 +220,9 @@ export default function HomePage() {
           <div className="lg:col-span-5 bg-white rounded-3xl border border-[#E6DFD3] p-7 md:p-9 shadow-[0_20px_50px_-24px_rgba(15,41,30,0.12)] space-y-6">
             <div className="flex items-center justify-between gap-2 flex-wrap">
               <div className="flex items-center gap-1.5">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="w-4 h-4 fill-[#C89B3C] text-[#C89B3C]" />
-                ))}
-                <span className="text-xs font-bold text-[#1C1917] ml-1">4.9/5</span>
-                <span className="text-xs text-[#78716C]">• Edición 2026</span>
+                <Award className="w-4 h-4 text-[#C89B3C]" />
+                <span className="text-xs font-bold text-[#0F291E]">Edición Oficial 2026</span>
+                <span className="text-xs text-[#78716C]">• Criterio Nutricional</span>
               </div>
               <span className="px-3 py-1 rounded-full bg-[#E9F2EC] text-[#0F291E] text-[11px] font-extrabold uppercase tracking-wider">
                 Acceso Inmediato
@@ -173,78 +231,61 @@ export default function HomePage() {
 
             <div className="space-y-3">
               <h1 className="font-editorial text-3xl md:text-4xl font-bold text-[#0F291E] leading-[1.08] tracking-tight">
-                Sistema Antojos Reales Sin Picos de Glucosa
+                Disfruta pan caliente, tacos y postre sin disparar tu glucosa
               </h1>
               <p className="text-sm md:text-base text-[#57534E] leading-relaxed">
-                Edición digital completa: <strong>50 recetas modernas en 5–15 min</strong> (panes de sartén, comida mexicana real, postres cremosos y bebidas) con criterio glucémico + <strong>2 Bonos incluidos</strong>.
+                Vuelve a comer rico en familia sin miedo a tu próximo chequeo: <strong>50 recetas modernas en 5–15 min</strong> con criterio glucémico claro + <strong>2 Bonos exclusivos</strong>.
               </p>
             </div>
 
             {/* Price Anchor */}
             <div className="flex items-baseline gap-2.5 flex-wrap pt-1">
               <span className="font-editorial text-3xl xl:text-4xl font-bold text-[#0F291E] whitespace-nowrap">
-                {payMethod === 'hotmart' ? `$${OFFER_CONFIG.currentPriceUsd} USD` : `$${OFFER_CONFIG.currentPriceMxn} MXN`}
+                ${OFFER_CONFIG.currentPriceUsd} USD
               </span>
               <span className="text-sm xl:text-base text-[#78716C] line-through font-semibold whitespace-nowrap">
-                {payMethod === 'hotmart' ? `$${OFFER_CONFIG.originalPriceUsd} USD` : `$${OFFER_CONFIG.originalPriceMxn} MXN`}
+                ${OFFER_CONFIG.originalPriceUsd} USD
               </span>
               <span className="ml-auto px-2.5 py-1 rounded-md bg-[#FDF3D7] text-[#8C6513] text-[11px] font-extrabold whitespace-nowrap">
                 AHORRAS 57%
               </span>
             </div>
 
-            {/* Variant / Payment Method Selector */}
+            {/* Single Dominant Primary CTA (Hotmart) */}
             <div className="space-y-2.5">
-              <span className="text-[11px] font-extrabold uppercase tracking-[0.16em] text-[#78716C]">
-                Elige tu pasarela segura
-              </span>
-              <div className="grid grid-cols-2 gap-2.5">
-                <button
-                  type="button"
-                  onClick={() => setPayMethod('hotmart')}
-                  className={`p-3.5 rounded-2xl border text-left transition-all ${
-                    payMethod === 'hotmart'
-                      ? 'border-[#0F291E] bg-[#0F291E]/5 ring-1 ring-[#0F291E]'
-                      : 'border-[#E6DFD3] bg-[#FAF7F2] hover:bg-white'
-                  }`}
+              <a
+                href={checkoutUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() =>
+                  trackEvent('begin_checkout', {
+                    method: 'hotmart',
+                    value: OFFER_CONFIG.currentPriceUsd,
+                  })
+                }
+                className="w-full py-4 px-6 rounded-full bg-[#0F291E] hover:bg-[#194030] text-white font-bold text-base flex items-center justify-center gap-2.5 shadow-[0_12px_28px_-8px_rgba(15,41,30,0.45)] transition-all"
+              >
+                <ShoppingBag className="w-4 h-4 text-[#C89B3C]" />
+                <span>Comprar Ahora — Acceso Inmediato</span>
+              </a>
+              <p className="text-center text-[11px] text-[#57534E]">
+                Pago seguro vía <strong>Hotmart</strong> (Tarjeta, OXXO, PayPal y moneda local automática).{' '}
+                <a
+                  href={mpUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() =>
+                    trackEvent('begin_checkout', {
+                      method: 'mercadopago',
+                      value: OFFER_CONFIG.currentPriceMxn,
+                    })
+                  }
+                  className="underline font-semibold text-[#0F291E] hover:text-[#C89B3C] transition-colors"
                 >
-                  <div className="text-xs font-extrabold text-[#0F291E]">Hotmart Global</div>
-                  <div className="text-[11px] text-[#57534E] mt-0.5">Tarjeta / OXXO / PayPal</div>
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setPayMethod('mercadopago')}
-                  className={`p-3.5 rounded-2xl border text-left transition-all ${
-                    payMethod === 'mercadopago'
-                      ? 'border-[#0F291E] bg-[#0F291E]/5 ring-1 ring-[#0F291E]'
-                      : 'border-[#E6DFD3] bg-[#FAF7F2] hover:bg-white'
-                  }`}
-                >
-                  <div className="text-xs font-extrabold text-[#0F291E]">Mercado Pago MX</div>
-                  <div className="text-[11px] text-[#57534E] mt-0.5">SPEI / Débito / Efectivo</div>
-                </button>
-              </div>
+                  ¿En México? Prefieres SPEI / Mercado Pago (${OFFER_CONFIG.currentPriceMxn} MXN)
+                </a>
+              </p>
             </div>
-
-            {/* Primary Action Button */}
-            <a
-              href={checkoutUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() =>
-                trackEvent('begin_checkout', {
-                  method: payMethod,
-                  value: payMethod === 'hotmart' ? OFFER_CONFIG.currentPriceUsd : OFFER_CONFIG.currentPriceMxn,
-                })
-              }
-              className="w-full py-4 px-6 rounded-full bg-[#0F291E] hover:bg-[#194030] text-white font-bold text-base flex items-center justify-center gap-2.5 shadow-[0_12px_28px_-8px_rgba(15,41,30,0.45)] transition-all"
-            >
-              <ShoppingBag className="w-4 h-4 text-[#C89B3C]" />
-              <span>
-                Descargar Pack Completo •{' '}
-                {payMethod === 'hotmart' ? `$${OFFER_CONFIG.currentPriceUsd} USD` : `$${OFFER_CONFIG.currentPriceMxn} MXN`}
-              </span>
-            </a>
 
             {/* Micro-bullets */}
             <div className="space-y-2 pt-2 border-t border-[#E6DFD3] text-xs text-[#44403C] font-medium">
@@ -254,7 +295,7 @@ export default function HomePage() {
               </div>
               <div className="flex items-center gap-2">
                 <Check className="w-4 h-4 text-[#0F291E] shrink-0" />
-                <span><strong>Bono #1 Gratis:</strong> Guía OXXO, Taquerías y Restaurantes</span>
+                <span><strong>Bono #1 Gratis:</strong> Guía para Comer Fuera de Casa (Restaurantes, Cafeterías y Reuniones)</span>
               </div>
               <div className="flex items-center gap-2">
                 <Check className="w-4 h-4 text-[#0F291E] shrink-0" />
@@ -310,7 +351,7 @@ export default function HomePage() {
                 icon: Gift,
                 num: '03',
                 title: 'Incluye Vida Real Fuera de Casa',
-                desc: '¿Tacos con tu familia o parada rápida en OXXO? El Bono #1 te dice exactamente qué pedir y en qué orden comerlo.',
+                desc: '¿Restaurantes, taquerías, cafeterías o reuniones familiares? El Bono #1 te dice exactamente qué pedir y en qué orden comerlo.',
               },
             ].map((p) => (
               <div
@@ -382,6 +423,99 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* 3B. MIRA POR DENTRO DEL LIBRO (PRUEBA EDITORIAL REAL) */}
+      <section className="max-w-6xl mx-auto px-4 md:px-6 pb-16 md:pb-24">
+        <div className="rounded-[2rem] bg-white border border-[#E6DFD3] p-6 md:p-10 shadow-[0_20px_50px_-24px_rgba(15,41,30,0.12)] space-y-8">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-[#F1EBE0] pb-6">
+            <div className="space-y-2">
+              <span className="inline-flex items-center gap-1.5 text-[11px] font-extrabold uppercase tracking-[0.2em] text-[#C89B3C]">
+                <Eye className="w-3.5 h-3.5" /> Mira por Dentro del Manual
+              </span>
+              <h2 className="font-editorial text-2xl md:text-4xl font-bold text-[#0F291E]">
+                Así viene explicada cada una de las 50 recetas
+              </h2>
+              <p className="text-sm text-[#57534E] max-w-xl">
+                Sin paja ni texto plano aburrido: ingredientes exactos de súper común, Nota de Curva Glucémica y pasos claros en 5–15 minutos.
+              </p>
+            </div>
+            <div className="flex gap-2 shrink-0">
+              {INSIDE_PREVIEWS.map((item, idx) => (
+                <button
+                  key={item.num}
+                  type="button"
+                  onClick={() => setSelectedPreview(idx)}
+                  className={`px-4 py-2.5 rounded-full text-xs font-extrabold transition-all ${
+                    selectedPreview === idx
+                      ? 'bg-[#0F291E] text-white shadow-sm'
+                      : 'bg-[#FAF7F2] text-[#57534E] border border-[#E6DFD3] hover:text-[#0F291E]'
+                  }`}
+                >
+                  {item.num}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <div className="lg:col-span-5 space-y-4">
+              <div className="aspect-[4/3] rounded-2xl overflow-hidden border border-[#E6DFD3] relative bg-[#FAF7F2]">
+                <img src={preview.img} alt={preview.title} className="w-full h-full object-cover" />
+                <span className="absolute top-3 left-3 px-3 py-1 rounded-full bg-[#0F291E] text-white text-[10px] font-extrabold uppercase tracking-wider">
+                  {preview.category}
+                </span>
+                <span className="absolute bottom-3 right-3 px-3 py-1 rounded-full bg-white/95 text-[#0F291E] text-[11px] font-extrabold shadow-sm">
+                  {preview.time} • {preview.portions}
+                </span>
+              </div>
+              <div className="p-4 rounded-2xl bg-[#E9F2EC]/70 border border-[#C5DDD0] space-y-1">
+                <span className="text-[10px] font-extrabold uppercase tracking-widest text-[#0F291E]">
+                  Criterio Glucémico PicoCero
+                </span>
+                <p className="text-xs text-[#1C1917] leading-relaxed font-medium">{preview.curveNote}</p>
+              </div>
+            </div>
+
+            <div className="lg:col-span-7 space-y-6">
+              <div>
+                <span className="text-xs font-extrabold text-[#C89B3C] uppercase tracking-wider">{preview.num}</span>
+                <h3 className="font-editorial text-2xl md:text-3xl font-bold text-[#0F291E] mt-1">{preview.title}</h3>
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <div className="space-y-2.5">
+                  <h4 className="text-xs font-extrabold uppercase tracking-wider text-[#0F291E] flex items-center gap-1.5">
+                    <Utensils className="w-3.5 h-3.5 text-[#C89B3C]" /> Ingredientes Exactos
+                  </h4>
+                  <ul className="space-y-2 text-xs md:text-sm text-[#44403C]">
+                    {preview.ingredients.map((ing) => (
+                      <li key={ing} className="flex items-start gap-2">
+                        <Check className="w-3.5 h-3.5 text-[#0F291E] shrink-0 mt-1" />
+                        <span>{ing}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                <div className="space-y-2.5">
+                  <h4 className="text-xs font-extrabold uppercase tracking-wider text-[#0F291E] flex items-center gap-1.5">
+                    <Clock className="w-3.5 h-3.5 text-[#C89B3C]" /> Paso a Paso Real
+                  </h4>
+                  <ol className="space-y-2 text-xs md:text-sm text-[#44403C] list-decimal list-inside">
+                    {preview.steps.map((st) => (
+                      <li key={st} className="leading-relaxed">{st}</li>
+                    ))}
+                  </ol>
+                </div>
+              </div>
+
+              <div className="p-4 rounded-2xl bg-[#FAF7F2] border border-[#E6DFD3] text-xs text-[#57534E]">
+                <strong className="text-[#0F291E]">Tip de cocina:</strong> {preview.tip}
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* 4. EXPLORADOR INTERACTIVO DE ANTOJOS */}
       <PantryMatcher />
 
@@ -405,7 +539,7 @@ export default function HomePage() {
               {[
                 '200 títulos de relleno repetitivos sin criterio clínico',
                 'Ingredientes europeos o mieles que sí disparan picos',
-                'Te dejan solo cuando sales a comer o vas al OXXO',
+                'Te dejan solo cuando sales a comer o vas de viaje',
                 'Sin orden práctico ni menú real semanal',
               ].map((txt) => (
                 <li key={txt} className="flex items-start gap-2.5">
@@ -429,7 +563,7 @@ export default function HomePage() {
               {[
                 '50 fórmulas probadas de pan, tacos, postres y bebidas',
                 'Nota práctica "Criterio Glucémico" y sustituciones mexicanas',
-                'Incluye Guía de Supervivencia en OXXO y Taquerías',
+                'Incluye Guía para Comer Fuera de Casa (Restaurantes y Reuniones)',
                 'Plan Táctico de 14 Días + Lista de Súper en 3 columnas',
               ].map((txt) => (
                 <li key={txt} className="flex items-start gap-2.5">
@@ -444,6 +578,26 @@ export default function HomePage() {
 
       {/* 6. LEAD MAGNET GRATIS EDITORIAL */}
       <LeadMagnetWhatsApp />
+
+      {/* 6B. SELLO DE CONFIANZA Y GARANTÍA HOTMART 7 DÍAS */}
+      <section className="max-w-5xl mx-auto px-4 md:px-6 my-12 md:my-16">
+        <div className="rounded-3xl bg-white border border-[#E6DFD3] p-6 md:p-8 flex flex-col md:flex-row items-center gap-6 shadow-sm">
+          <div className="w-16 h-16 rounded-2xl bg-[#E9F2EC] text-[#0F291E] flex items-center justify-center shrink-0">
+            <ShieldCheck className="w-9 h-9 text-[#0F291E]" />
+          </div>
+          <div className="space-y-1.5 text-center md:text-left">
+            <span className="text-[11px] font-extrabold uppercase tracking-[0.2em] text-[#C89B3C]">
+              Compra Protegida • Riesgo Cero
+            </span>
+            <h3 className="font-editorial text-xl md:text-2xl font-bold text-[#0F291E]">
+              Garantía Incondicional de 7 Días respaldada por Hotmart
+            </h3>
+            <p className="text-sm text-[#57534E] leading-relaxed">
+              Descarga el manual completo y las guías hoy mismo. Si en los próximos 7 días sientes que las recetas no son prácticas para tu cocina, solicitas el reembolso del 100% directamente en la plataforma sin preguntas incómodas.
+            </p>
+          </div>
+        </div>
+      </section>
 
       {/* 7. FAQ ACORDEÓN */}
       <section id="faq" className="max-w-3xl mx-auto px-4 md:px-6 my-16 md:my-24 scroll-mt-24">
@@ -495,26 +649,28 @@ export default function HomePage() {
             Empieza hoy con el Sistema completo en tu celular
           </h2>
           <p className="text-white/80 text-sm md:text-base max-w-xl mx-auto">
-            Pago único sin suscripciones: llévate los 50 Antojos Reales + Guía OXXO &amp; Taquerías + Plan de 14 Días con garantía de 7 días.
+            Pago único sin suscripciones: llévate los 50 Antojos Reales + Guía para Comer Fuera de Casa + Plan de 14 Días con garantía de 7 días.
           </p>
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
+          <div className="space-y-3 pt-2">
             <a
               href={buildHotmartCheckoutUrl('store_bottom_hotmart')}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full sm:w-auto px-8 py-4 rounded-full bg-[#C89B3C] hover:bg-[#b58a2e] text-[#1C1917] font-extrabold text-sm flex items-center justify-center gap-2 transition-all"
+              className="w-full sm:w-auto inline-flex px-8 py-4 rounded-full bg-[#C89B3C] hover:bg-[#b58a2e] text-[#1C1917] font-extrabold text-sm items-center justify-center gap-2 transition-all"
             >
               <CreditCard className="w-4 h-4" />
-              Comprar en Hotmart • ${OFFER_CONFIG.currentPriceUsd} USD
+              Comprar Ahora — Acceso Inmediato • ${OFFER_CONFIG.currentPriceUsd} USD
             </a>
-            <a
-              href={buildMercadoPagoUrl('store_bottom_mp')}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="w-full sm:w-auto px-8 py-4 rounded-full bg-white text-[#0F291E] hover:bg-[#FAF7F2] font-extrabold text-sm flex items-center justify-center gap-2 transition-all"
-            >
-              Pagar en México • ${OFFER_CONFIG.currentPriceMxn} MXN
-            </a>
+            <div className="text-xs text-white/70">
+              <a
+                href={buildMercadoPagoUrl('store_bottom_mp')}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline hover:text-white transition-colors"
+              >
+                ¿En México? Prefieres transferencia SPEI / Mercado Pago (${OFFER_CONFIG.currentPriceMxn} MXN)
+              </a>
+            </div>
           </div>
         </div>
       </section>
@@ -526,7 +682,7 @@ export default function HomePage() {
             Sistema Completo + Bonos
           </div>
           <div className="font-editorial font-bold text-lg text-[#0F291E]">
-            ${OFFER_CONFIG.currentPriceUsd} USD <span className="text-xs font-sans text-[#78716C]">/ $299 MXN</span>
+            ${OFFER_CONFIG.currentPriceUsd} USD
           </div>
         </div>
         <a

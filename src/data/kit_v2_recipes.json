@@ -1,7 +1,7 @@
 {
   "brand": "PicoCero™",
   "productTitle": "Sistema Antojos Reales Sin Picos",
-  "subtitle": "50 Recetas Modernas para la Vida Real + Guía de OXXO & Taquerías + Plan de 14 Días",
+  "subtitle": "50 Recetas Modernas para la Vida Real + Guía para Comer Fuera de Casa + Plan de 14 Días",
   "recipes": [
     {
       "num": 1,
@@ -1237,7 +1237,7 @@
   ],
   "bonuses": {
     "oxxo_taquerias": {
-      "title": "Bono #1 — Guía de Supervivencia: OXXO, Súper y Taquerías",
+      "title": "Bono #1 — Guía para Comer Fuera de Casa (Restaurantes, Eventos y Antojos de Paso)",
       "subtitle": "Qué pedir y qué comprar en la vida real sin ser el raro de la mesa ni disparar tu glucosa.",
       "sections": [
         {
@@ -1256,7 +1256,7 @@
           ]
         },
         {
-          "place": "En el OXXO / Tiendita de Paso",
+          "place": "En Tiendas de Paso y Emergencias",
           "badge": "EMERGENCIA",
           "eat": [
             "Cacahuates naturales o nueces/almendras mixtas (revisa que NO sean japoneses ni garapiñados).",

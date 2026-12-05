@@ -55,7 +55,7 @@ export default function SmartBookCTA({ className = '', source = 'smart_book_cta'
         </div>
       </div>
 
-      {/* Bonos reales del producto PicoCero 2.0 */}
+      {/* Bonos reales del producto PicoCero */}
       <div className="relative z-10 grid grid-cols-1 md:grid-cols-3 gap-5 w-full max-w-4xl">
         {[
           {
@@ -63,8 +63,8 @@ export default function SmartBookCTA({ className = '', source = 'smart_book_cta'
             desc: 'Cada plato con orden de ingesta y notas prácticas de fibra, grasa y proteína.',
           },
           {
-            title: 'Bono #1: OXXO y Taquerías',
-            desc: 'Guía callejera de supervivencia para comer fuera sin improvisar ni arruinar tu curva.',
+            title: 'Bono #1: Comer Fuera de Casa',
+            desc: 'Guía práctica para pedir en restaurantes, taquerías, cafeterías y eventos sin arruinar tu curva.',
           },
           {
             title: 'Bono #2: Plan 14 Días + Súper',

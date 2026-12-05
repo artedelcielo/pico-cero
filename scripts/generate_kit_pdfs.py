@@ -352,7 +352,7 @@ def build_pro_html(data: dict) -> str:
       <div>
         <div class="cover-kicker">SISTEMA PRÁCTICO DE VIDA MODERNA • CERO DIETA TRISTE</div>
         <h1 class="cover-title">50 <em>Antojos Reales</em> en 5 a 15 Minutos Sin Picos de Azúcar</h1>
-        <p class="cover-sub">Panes rápidos, comida de sartén y freidora de aire, postres fríos y bebidas mexicanas con criterio glucémico claro — más Guía de OXXO &amp; Taquerías y Plan de 14 Días.</p>
+        <p class="cover-sub">Panes rápidos, comida de sartén y freidora de aire, postres fríos y bebidas mexicanas con criterio glucémico claro — más Guía para Comer Fuera de Casa y Plan de 14 Días.</p>
       </div>
       <div class="cover-gallery">
         <div class="gal-item big"><img src="{hero_uri}" alt="Edición PicoCero" /><div class="gal-cap">Edición Oficial • Sistema Antojos Reales</div></div>
@@ -360,7 +360,7 @@ def build_pro_html(data: dict) -> str:
         <div class="gal-item"><img src="{uris[31]}" alt="Cheesecake Vasco" /><div class="gal-cap">Postres • Cheesecake Vasco</div></div>
       </div>
       <div class="cover-bottom">
-        <div class="cover-perks"><span><b>✓</b> 50 Recetas Ilustradas</span><span><b>✓</b> Bono OXXO y Taquerías</span><span><b>✓</b> Plan 14 Días</span></div>
+        <div class="cover-perks"><span><b>✓</b> 50 Recetas Ilustradas</span><span><b>✓</b> Guía Fuera de Casa</span><span><b>✓</b> Plan 14 Días</span></div>
         <div class="cover-url">picocero.lat</div>
       </div>
     </div>
@@ -404,7 +404,7 @@ def build_pro_html(data: dict) -> str:
       <div class="oxxo-card">
         <div class="oxxo-top"><h3>Herramientas Extras Incluidas en Este Manual</h3><span class="oxxo-pill">BONOS</span></div>
         <p style="font-size:11.5px; line-height:1.55; color:#334155; margin:0;">
-          • <strong>Página 55:</strong> Bono #1 — Guía de Supervivencia en OXXO, Súper y Taquerías<br/>
+          • <strong>Página 55:</strong> Bono #1 — Guía para Comer Fuera de Casa (Restaurantes, Eventos y Antojos de Paso)<br/>
           • <strong>Página 56:</strong> Bono #2 — Plan Express de 14 Días (Desayuno, Comida y Snack)<br/>
           • <strong>Página 57:</strong> Lista de Súper Semanal + Buscador Interactivo Web
         </p>
@@ -482,15 +482,15 @@ def build_lead_magnet_html(data: dict) -> str:
       <div>
         <div class="cover-kicker">COCINA REAL DE HOY • LISTOS EN 5 A 12 MINUTOS</div>
         <h1 class="cover-title">5 Antojos <em>Prohibidos</em> que Puedes Comer Sin Disparar tu Glucosa</h1>
-        <p class="cover-sub">Pan de ajo gratinado, waffles de canela, chilaquiles crujientes, brownie/mousse en 5 minutos y bebida sin picos + Mini Guía de OXXO y Taquerías.</p>
+        <p class="cover-sub">Pan de ajo gratinado, waffles de canela, chilaquiles crujientes, brownie/mousse en 5 minutos y bebida sin picos + Mini Guía para Comer Fuera de Casa.</p>
       </div>
       <div class="cover-gallery">
-        <div class="gal-item big"><img src="{lead_hero_uri}" alt="Guía Express PicoCero 2.0" /><div class="gal-cap">Edición Gratuita • Guía Express PicoCero</div></div>
+        <div class="gal-item big"><img src="{lead_hero_uri}" alt="Guía Express PicoCero" /><div class="gal-cap">Edición Gratuita • Guía Express PicoCero</div></div>
         <div class="gal-item"><img src="{uris[1]}" alt="Pan de Ajo" /><div class="gal-cap">Pan de Ajo en Sartén (8 min)</div></div>
         <div class="gal-item"><img src="{uris[32]}" alt="Postre Cacao" /><div class="gal-cap">Postre Cacao Real (5 min)</div></div>
       </div>
       <div class="cover-bottom">
-        <div class="cover-perks"><span><b>✓</b> 5 Recetas Modernas</span><span><b>✓</b> Mini Guía OXXO</span><span><b>✓</b> Cero Dieta Triste</span></div>
+        <div class="cover-perks"><span><b>✓</b> 5 Recetas Modernas</span><span><b>✓</b> Guía Fuera de Casa</span><span><b>✓</b> Cero Dieta Triste</span></div>
         <div class="cover-url">picocero.lat</div>
       </div>
     </div>
@@ -517,7 +517,7 @@ def build_lead_magnet_html(data: dict) -> str:
         <p class="offer-sub">Pago único (o $299 MXN en México vía Mercado Pago / transferencia). Acceso inmediato para leer en tu celular o imprimir, con 7 días de garantía total.</p>
         <div class="offer-perks">
           <span><b>✓</b> 50 Recetas modernas de 5–15 min</span>
-          <span><b>✓</b> Bono #1: Guía OXXO y Taquerías</span>
+          <span><b>✓</b> Bono #1: Guía para Comer Fuera de Casa</span>
           <span><b>✓</b> Bono #2: Plan 14 Días + Súper</span>
           <span><b>✓</b> Garantía total de 7 días</span>
         </div>
