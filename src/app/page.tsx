@@ -181,11 +181,11 @@ export default function HomePage() {
   const preview = INSIDE_PREVIEWS[selectedPreview];
 
   return (
-    <div className="bg-[#FAF7F2] text-[#1C1917] pb-20 md:pb-0">
+    <div className="bg-doodle-navidad text-[#1C1917] pb-20 md:pb-0">
       {/* CINTILLO EDICIÓN LIMITADA DICIEMBRE */}
-      <div className="bg-[#0F291E] text-[#FAF7F2] border-b border-[#C89B3C]/30 px-4 py-2.5 text-center text-xs md:text-[13px] font-medium">
-        <span className="inline-block px-2 py-0.5 rounded bg-[#C89B3C] text-[#1C1917] font-extrabold text-[10px] uppercase tracking-wider mr-2 align-middle">
-          Edición Limitada Diciembre
+      <div className="bg-gradient-to-r from-[#0F291E] via-[#133325] to-[#0F291E] text-[#FAF7F2] border-b border-[#C89B3C]/35 px-4 py-2.5 text-center text-xs md:text-[13px] font-medium">
+        <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#9F1239] text-[#FFFDF7] font-extrabold text-[10px] uppercase tracking-wider mr-2 align-middle border border-[#C89B3C]/40">
+          <span className="text-[#FDE047]">✦</span> Edición Limitada Diciembre
         </span>
         Incluye <strong>GRATIS el Bono #3: Especial Posadas &amp; Cena Navideña Sin Picos</strong> (hasta el 31 de dic).
       </div>
@@ -225,8 +225,31 @@ export default function HomePage() {
           </div>
 
           {/* Right: Shopify High-Converting Buy Box */}
-          <div className="lg:col-span-5 bg-white rounded-3xl border border-[#E6DFD3] p-7 md:p-9 shadow-[0_20px_50px_-24px_rgba(15,41,30,0.12)] space-y-6">
-            <div className="flex items-center justify-between gap-2 flex-wrap">
+          <div className="lg:col-span-5 bg-white rounded-3xl border border-[#E6DFD3] p-7 md:p-9 shadow-[0_20px_50px_-24px_rgba(15,41,30,0.12)] space-y-6 relative overflow-hidden">
+            {/* Adorno botánico navideño sutil en esquina superior derecha */}
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 120 90"
+              className="pointer-events-none absolute -top-2 -right-2 w-24 h-20 opacity-85"
+            >
+              <path
+                d="M118 4 C92 14, 70 22, 46 18 M104 12 C94 28, 86 38, 72 44 M90 16 C82 8, 72 6, 62 10 M112 24 C102 38, 98 50, 92 60"
+                fill="none"
+                stroke="#0F291E"
+                strokeWidth="2.2"
+                strokeLinecap="round"
+                opacity="0.35"
+              />
+              <circle cx="88" cy="20" r="3.6" fill="#9F1239" />
+              <circle cx="96" cy="24" r="3.2" fill="#9F1239" />
+              <circle cx="91" cy="28" r="2.8" fill="#C89B3C" />
+              <path
+                d="M42 12 L44 17 L49 18 L45 21 L46 26 L42 23 L38 26 L39 21 L35 18 L40 17 Z"
+                fill="#C89B3C"
+                opacity="0.65"
+              />
+            </svg>
+            <div className="flex items-center justify-between gap-2 flex-wrap relative">
               <div className="flex items-center gap-1.5">
                 <Award className="w-4 h-4 text-[#C89B3C]" />
                 <span className="text-xs font-bold text-[#0F291E]">Edición Diciembre</span>
@@ -271,9 +294,9 @@ export default function HomePage() {
                     value: OFFER_CONFIG.currentPriceUsd,
                   })
                 }
-                className="w-full py-4 px-6 rounded-full bg-[#0F291E] hover:bg-[#194030] text-white font-bold text-base flex items-center justify-center gap-2.5 shadow-[0_12px_28px_-8px_rgba(15,41,30,0.45)] transition-all"
+                className="w-full py-4 px-6 rounded-full bg-[#059669] hover:bg-[#047857] text-white font-extrabold text-base flex items-center justify-center gap-2.5 shadow-[0_14px_30px_-8px_rgba(5,150,105,0.5)] hover:shadow-[0_16px_34px_-8px_rgba(4,120,87,0.6)] transition-all"
               >
-                <ShoppingBag className="w-4 h-4 text-[#C89B3C]" />
+                <ShoppingBag className="w-4 h-4 text-[#FEF08A]" />
                 <span>Comprar Ahora — Acceso Inmediato</span>
               </a>
               <p className="text-center text-[11px] text-[#57534E] leading-relaxed">
@@ -699,7 +722,7 @@ export default function HomePage() {
         </div>
         <a
           href="#comprar"
-          className="px-5 py-3 rounded-full bg-[#0F291E] text-white font-bold text-xs uppercase tracking-wider shrink-0"
+          className="px-5 py-3 rounded-full bg-[#059669] hover:bg-[#047857] text-white font-extrabold text-xs uppercase tracking-wider shrink-0 shadow-md"
         >
           Obtener Ahora
         </a>
