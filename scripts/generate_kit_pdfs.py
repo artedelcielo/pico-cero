@@ -190,10 +190,16 @@ def shared_css() -> str:
       .cta-actions { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
       .btn-hotmart { display: inline-block; padding: 12px 20px; border-radius: 999px; background: #fde047; color: #0b2419; font-size: 13px; font-weight: 900; text-decoration: none; }
       .btn-wa { display: inline-block; padding: 10px 16px; border-radius: 999px; background: rgba(255,255,255,0.1); border: 1.5px solid #4ade80; color: #fff; font-size: 11.5px; font-weight: 700; text-decoration: none; }
-      .idx-compact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 14px; font-size: 10.3px; }
-      .idx-compact-row { display: flex; justify-content: space-between; align-items: center; padding: 4.5px 9px; background: #fff; border: 1px solid #e7decb; border-radius: 8px; }
+      .idx-compact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 14px; font-size: 11px; }
+      .idx-compact-row { display: flex; justify-content: space-between; align-items: center; padding: 5.5px 10px; background: #fff; border: 1px solid #e7decb; border-radius: 9px; }
       .idx-compact-row strong { color: #0b2419; }
-      .idx-compact-pg { color: #9f1239; font-weight: 800; font-size: 9.8px; }
+      .idx-compact-pg { color: #9f1239; font-weight: 800; font-size: 10.8px; white-space: nowrap; margin-left: 6px; }
+      .idx-sec-tag { grid-column: 1 / -1; font-size: 11.5px; font-weight: 900; color: #0b2419; background: #ecfdf5; border-left: 4px solid #059669; padding: 5px 10px; border-radius: 6px; margin-top: 4px; }
+      .mag-grid { display: grid; grid-template-columns: 0.92fr 1.28fr; gap: 18px; align-items: start; margin-top: 6px; }
+      .mag-photo-card { position: relative; height: 295px; border-radius: 18px; overflow: hidden; border: 3px solid #fff; box-shadow: 0 14px 28px rgba(11,36,25,0.16); margin-bottom: 12px; }
+      .mag-photo-card img { width: 100%; height: 100%; object-fit: cover; display: block; }
+      .mag-num-pill { position: absolute; top: 12px; left: 12px; padding: 5px 12px; border-radius: 999px; background: #0b2419; color: #fde047; font-family: "Fraunces", Georgia, serif; font-size: 16px; font-weight: 900; border: 1.5px solid #fde047; }
+      .doodle-underline { display: block; margin: 2px 0 6px; }
       .macro-strip {
         display: grid; grid-template-columns: repeat(5, 1fr); gap: 7px; margin-bottom: 10px;
       }
@@ -260,6 +266,10 @@ def resolve_v2_photo(rec: dict) -> str:
     return rec["image"]
 
 
+DOODLE_UNDERLINE = '<svg class="doodle-underline" width="160" height="10" viewBox="0 0 160 10" xmlns="http://www.w3.org/2000/svg"><path d="M2,7 Q45,1 92,6 T158,4" fill="none" stroke="#e09f1f" stroke-width="3" stroke-linecap="round"/></svg>'
+DOODLE_LEAF = '<svg width="34" height="34" viewBox="0 0 36 36" xmlns="http://www.w3.org/2000/svg" style="opacity:0.85;"><path d="M6,30 C8,14 20,6 31,5 C30,17 22,28 6,30 Z" fill="none" stroke="#4ade80" stroke-width="2"/><path d="M6,30 C14,22 21,15 28,8" fill="none" stroke="#fde047" stroke-width="1.6" stroke-linecap="round"/></svg>'
+
+
 def render_recipe_page(rec: dict, uri: str, page_num: int, total_pages: int) -> str:
     ing_html = "".join(f'<li><span class="dot"></span><span>{html.escape(i)}</span></li>' for i in rec["ingredients"])
     steps_html = "".join(
@@ -269,6 +279,52 @@ def render_recipe_page(rec: dict, uri: str, page_num: int, total_pages: int) -> 
     m = rec.get("macros", {"netCarbs": "4g", "protein": "12g", "fiber": "4g", "impact": "Bajo"})
     method = rec.get("method", "Sartén / Express")
     pair = rec.get("pairWith", "Inicia con una porción verde o aguacate antes de comer.")
+
+    if rec["num"] % 2 == 0:
+        # Layout B (Pares): Revista dinámica con foto vertical grande a la izquierda + ingredientes, pasos a la derecha
+        return f"""
+        <section class="page">
+          <div class="top-accent"></div>
+          <div class="page-inner">
+            <div class="rec-header">
+              <div>
+                <div class="kicker">RECETA #{rec["num"]:02d} • {html.escape(rec["category"].upper())}</div>
+                <h2 class="rec-title">{html.escape(rec["title"])}</h2>
+                {DOODLE_UNDERLINE}
+                <p class="rec-desc">{html.escape(rec["desc"])}</p>
+              </div>
+              <div class="meta-pills">
+                <div class="meta-badge"><span class="m-lbl">TIEMPO</span><span class="m-val">{html.escape(rec["prepTime"])}</span></div>
+                <div class="meta-badge"><span class="m-lbl">RINDE</span><span class="m-val">{html.escape(rec["portions"])}</span></div>
+              </div>
+            </div>
+            <div class="mag-grid">
+              <div>
+                <div class="mag-photo-card">
+                  <img src="{uri}" alt="{html.escape(rec["title"])}" />
+                  <span class="mag-num-pill">#{rec["num"]:02d}</span>
+                </div>
+                <aside class="ing-card"><div class="card-head">Ingredientes Exactos</div><ul class="ing-list">{ing_html}</ul></aside>
+              </div>
+              <div>
+                <div class="macro-strip" style="grid-template-columns: repeat(3, 1fr); margin-bottom: 10px;">
+                  <div class="macro-pill highlight"><span class="macro-lbl">Carbs Netos</span><span class="macro-val">{html.escape(m["netCarbs"])}</span></div>
+                  <div class="macro-pill"><span class="macro-lbl">Proteína</span><span class="macro-val">{html.escape(m["protein"])}</span></div>
+                  <div class="macro-pill highlight"><span class="macro-lbl">Impacto</span><span class="macro-val">{html.escape(m["impact"])}</span></div>
+                </div>
+                <div class="curve-banner"><strong>Criterio Glucémico:</strong> {html.escape(rec["curveNote"])}</div>
+                <div class="steps-head">Preparación ({html.escape(method)})</div>
+                {steps_html}
+                <div class="tip-box"><div class="tip-title">★ Ajuste Culinario del Chef</div><p>{html.escape(rec["tip"])}</p></div>
+                <div class="pair-box"><strong>Con qué acompañarlo:</strong> {html.escape(pair)}</div>
+              </div>
+            </div>
+          </div>
+          <footer class="page-footer"><span>PicoCero™ • Sistema Antojos Reales — www.picocero.lat</span><span>Página {page_num} de {total_pages}</span></footer>
+        </section>
+        """
+
+    # Layout A (Impares): Foto panorámica arriba + barra de 5 macros + 2 columnas abajo
     return f"""
     <section class="page">
       <div class="top-accent"></div>
@@ -277,6 +333,7 @@ def render_recipe_page(rec: dict, uri: str, page_num: int, total_pages: int) -> 
           <div>
             <div class="kicker">RECETA #{rec["num"]:02d} • {html.escape(rec["category"].upper())}</div>
             <h2 class="rec-title">{html.escape(rec["title"])}</h2>
+            {DOODLE_UNDERLINE}
             <p class="rec-desc">{html.escape(rec["desc"])}</p>
           </div>
           <div class="meta-pills">
@@ -284,7 +341,7 @@ def render_recipe_page(rec: dict, uri: str, page_num: int, total_pages: int) -> 
             <div class="meta-badge"><span class="m-lbl">RINDE</span><span class="m-val">{html.escape(rec["portions"])}</span></div>
           </div>
         </div>
-        <div class="hero-photo-wrap" style="height: 185px;"><img src="{uri}" alt="{html.escape(rec["title"])}" /></div>
+        <div class="hero-photo-wrap" style="height: 180px;"><img src="{uri}" alt="{html.escape(rec["title"])}" /></div>
         <div class="macro-strip">
           <div class="macro-pill highlight"><span class="macro-lbl">Carbs Netos</span><span class="macro-val">{html.escape(m["netCarbs"])}</span></div>
           <div class="macro-pill"><span class="macro-lbl">Proteína</span><span class="macro-val">{html.escape(m["protein"])}</span></div>
@@ -309,13 +366,17 @@ def render_recipe_page(rec: dict, uri: str, page_num: int, total_pages: int) -> 
 
 
 def render_divider_page(num: str, title: str, accent: str, desc: str, rule_title: str, rule_body: str, items: list[dict], page_num: int, total_pages: int) -> str:
-    chips = "".join(f'<div style="padding:5px 10px;border-radius:8px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);font-size:10.5px;color:#e2ede6;"><strong>#{r["num"]:02d}</strong> {html.escape(r["title"])}</div>' for r in items)
+    chips = "".join(f'<div style="padding:6px 11px;border-radius:9px;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.14);font-size:11.5px;color:#f1f5f9;"><strong>#{r["num"]:02d}</strong> {html.escape(r["title"])}</div>' for r in items)
     return f"""
     <section class="page divider-page">
       <div class="divider-inner">
         <div>
-          <div class="div-num">BLOQUE {num}</div>
+          <div style="display:flex;align-items:center;justify-content:space-between;">
+            <div class="div-num">BLOQUE {num}</div>
+            {DOODLE_LEAF}
+          </div>
           <h2 class="div-title">{html.escape(title)} <span>{html.escape(accent)}</span></h2>
+          {DOODLE_UNDERLINE}
           <p class="div-desc">{html.escape(desc)}</p>
           <div class="div-rule"><h4>Regla de Oro de este Bloque</h4><p>{html.escape(rule_body)}</p></div>
         </div>
@@ -376,13 +437,19 @@ def build_pro_html(data: dict) -> str:
             return num + 9      # Div3=39, Rec31..40 = 40..49
         return num + 10         # Div4=50, Rec41..50 = 51..60
 
-    idx_part1 = "".join(
-        f'<div class="idx-compact-row"><span><strong>•</strong> {html.escape(r["title"])}</span><span class="idx-compact-pg">Pág. {recipe_page_num(r["num"])}</span></div>'
-        for r in recipes[:26]
+    idx_part1 = (
+        '<div class="idx-sec-tag">BLOQUE 1 • DESAYUNOS &amp; PANES EN 5 MIN (Pág. 7)</div>'
+        + "".join(f'<div class="idx-compact-row"><span><strong>#{r["num"]:02d}</strong> {html.escape(r["title"])}</span><span class="idx-compact-pg">Pág. {recipe_page_num(r["num"])}</span></div>' for r in recipes[:15])
+        + '<div class="idx-sec-tag">BLOQUE 2 • COMIDAS RÁPIDAS &amp; AIRFRYER (Pág. 23)</div>'
+        + "".join(f'<div class="idx-compact-row"><span><strong>#{r["num"]:02d}</strong> {html.escape(r["title"])}</span><span class="idx-compact-pg">Pág. {recipe_page_num(r["num"])}</span></div>' for r in recipes[15:24])
     )
-    idx_part2 = "".join(
-        f'<div class="idx-compact-row"><span><strong>•</strong> {html.escape(r["title"])}</span><span class="idx-compact-pg">Pág. {recipe_page_num(r["num"])}</span></div>'
-        for r in recipes[26:]
+    idx_part2 = (
+        '<div class="idx-sec-tag">BLOQUE 2 (CONT.) • COMIDAS RÁPIDAS</div>'
+        + "".join(f'<div class="idx-compact-row"><span><strong>#{r["num"]:02d}</strong> {html.escape(r["title"])}</span><span class="idx-compact-pg">Pág. {recipe_page_num(r["num"])}</span></div>' for r in recipes[24:30])
+        + '<div class="idx-sec-tag">BLOQUE 3 • POSTRES REALES SIN AZÚCAR (Pág. 39)</div>'
+        + "".join(f'<div class="idx-compact-row"><span><strong>#{r["num"]:02d}</strong> {html.escape(r["title"])}</span><span class="idx-compact-pg">Pág. {recipe_page_num(r["num"])}</span></div>' for r in recipes[30:40])
+        + '<div class="idx-sec-tag">BLOQUE 4 • BEBIDAS &amp; SNACKS NOCTURNOS (Pág. 50)</div>'
+        + "".join(f'<div class="idx-compact-row"><span><strong>#{r["num"]:02d}</strong> {html.escape(r["title"])}</span><span class="idx-compact-pg">Pág. {recipe_page_num(r["num"])}</span></div>' for r in recipes[40:])
     )
 
     div1 = render_divider_page("01", "Desayunos &", "Panes en 5 Min", "Arranca la mañana con proteína, fibra y panes crujientes sin disparar el hambre ni el sueño de media mañana.", "Regla de la Mañana", "Evita el dulce con el estómago vacío. Si inicias con huevo, queso, aguacate o harina de almendra, mantienes la energía estable hasta la tarde.", recipes[:15], 7, total_pages)
