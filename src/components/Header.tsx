@@ -4,7 +4,7 @@ import React, { useState } from 'react';
 import Link from 'next/link';
 import { Menu, X, ShoppingBag } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { OFFER_CONFIG, trackEvent } from '@/config/offer';
+import { OFFER_CONFIG, buildHotmartCheckoutUrl, trackEvent } from '@/config/offer';
 
 export default function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -54,11 +54,13 @@ export default function Header() {
             Guía Gratis
           </Link>
           <a
-            href="#comprar"
+            href={buildHotmartCheckoutUrl('navbar_hotmart')}
+            target="_blank"
+            rel="noopener noreferrer"
             onClick={() => trackEvent('header_cta_click', { location: 'header' })}
-            className="px-5 py-2.5 rounded-full bg-[#0F291E] hover:bg-[#194030] text-white font-bold text-xs uppercase tracking-wider shadow-sm transition-all flex items-center gap-2"
+            className="px-5 py-2.5 rounded-full bg-[#059669] hover:bg-[#047857] text-white font-bold text-xs uppercase tracking-wider shadow-sm transition-all flex items-center gap-2"
           >
-            <ShoppingBag className="w-3.5 h-3.5 text-[#C89B3C]" />
+            <ShoppingBag className="w-3.5 h-3.5 text-[#FEF08A]" />
             <span>Comprar • ${OFFER_CONFIG.currentPriceUsd}</span>
           </a>
         </div>
@@ -94,11 +96,13 @@ export default function Header() {
             </nav>
             <div className="pt-3 border-t border-[#E6DFD3] flex flex-col gap-2.5">
               <a
-                href="#comprar"
+                href={buildHotmartCheckoutUrl('navbar_mobile_hotmart')}
+                target="_blank"
+                rel="noopener noreferrer"
                 onClick={() => setMobileMenuOpen(false)}
-                className="w-full py-3.5 rounded-full bg-[#0F291E] text-white font-bold text-sm flex items-center justify-center gap-2"
+                className="w-full py-3.5 rounded-full bg-[#059669] text-white font-bold text-sm flex items-center justify-center gap-2"
               >
-                <ShoppingBag className="w-4 h-4 text-[#C89B3C]" />
+                <ShoppingBag className="w-4 h-4 text-[#FEF08A]" />
                 Obtener Pack Completo • ${OFFER_CONFIG.currentPriceUsd} USD
               </a>
             </div>
