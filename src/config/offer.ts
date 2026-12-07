@@ -7,7 +7,9 @@ export const OFFER_CONFIG = {
   siteUrl: "https://www.picocero.lat",
   productName: "Sistema Antojos Reales Sin Picos (50 Recetas + 2 Bonos)",
   // Pega aquí tu link de Productor Hotmart o Mercado Pago en Vercel (.env) o reemplaza el string cuando lo des de alta:
-  hotmartCheckoutUrl: process.env.NEXT_PUBLIC_HOTMART_CHECKOUT_URL || "",
+  hotmartCheckoutUrl:
+    process.env.NEXT_PUBLIC_HOTMART_CHECKOUT_URL ||
+    "https://pay.hotmart.com/E108842629M",
   mercadoPagoUrl: process.env.NEXT_PUBLIC_MERCADOPAGO_URL || "",
   originalPriceUsd: "39.99",
   currentPriceUsd: "16.99",
