@@ -182,6 +182,14 @@ export default function HomePage() {
 
   return (
     <div className="bg-[#FAF7F2] text-[#1C1917] pb-20 md:pb-0">
+      {/* CINTILLO EDICIÓN LIMITADA DICIEMBRE */}
+      <div className="bg-[#0F291E] text-[#FAF7F2] border-b border-[#C89B3C]/30 px-4 py-2.5 text-center text-xs md:text-[13px] font-medium">
+        <span className="inline-block px-2 py-0.5 rounded bg-[#C89B3C] text-[#1C1917] font-extrabold text-[10px] uppercase tracking-wider mr-2 align-middle">
+          Edición Limitada Diciembre
+        </span>
+        Incluye <strong>GRATIS el Bono #3: Especial Posadas &amp; Cena Navideña Sin Picos</strong> (hasta el 31 de dic).
+      </div>
+
       {/* 1. HERO SHOPIFY SPLIT PRODUCT SHOWCASE */}
       <section id="comprar" className="max-w-7xl mx-auto px-4 md:px-6 pt-8 pb-16 md:py-16 scroll-mt-24">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
@@ -221,20 +229,20 @@ export default function HomePage() {
             <div className="flex items-center justify-between gap-2 flex-wrap">
               <div className="flex items-center gap-1.5">
                 <Award className="w-4 h-4 text-[#C89B3C]" />
-                <span className="text-xs font-bold text-[#0F291E]">Edición Oficial 2026</span>
+                <span className="text-xs font-bold text-[#0F291E]">Edición Diciembre</span>
                 <span className="text-xs text-[#78716C]">• Criterio Nutricional</span>
               </div>
-              <span className="px-3 py-1 rounded-full bg-[#E9F2EC] text-[#0F291E] text-[11px] font-extrabold uppercase tracking-wider">
-                Acceso Inmediato
+              <span className="px-3 py-1 rounded-full bg-[#FDF3D7] text-[#8C6513] text-[11px] font-extrabold uppercase tracking-wider">
+                + Bono Navidad Gratis
               </span>
             </div>
 
             <div className="space-y-3">
               <h1 className="font-editorial text-3xl md:text-4xl font-bold text-[#0F291E] leading-[1.08] tracking-tight">
-                Disfruta pan caliente, tacos y postre sin disparar tu glucosa
+                Disfruta cenas de Navidad, pan caliente y postre sin disparar tu glucosa
               </h1>
               <p className="text-sm md:text-base text-[#57534E] leading-relaxed">
-                Vuelve a comer rico en familia sin miedo a tu próximo chequeo: <strong>50 recetas modernas en 5–15 min</strong> con criterio glucémico claro + <strong>2 Bonos exclusivos</strong>.
+                No cenes lechuga en diciembre ni esperes hasta enero: <strong>50 recetas en 5–15 min</strong> con criterio glucémico claro + <strong>3 Bonos exclusivos</strong> (incluye Especial Posadas).
               </p>
             </div>
 
@@ -300,6 +308,10 @@ export default function HomePage() {
               <div className="flex items-center gap-2">
                 <Check className="w-4 h-4 text-[#0F291E] shrink-0" />
                 <span><strong>Bono #2 Gratis:</strong> Menú 14 Días + Lista de Súper</span>
+              </div>
+              <div className="flex items-center gap-2 bg-[#FDF3D7]/60 -mx-2 px-2 py-1.5 rounded-lg border border-[#C89B3C]/30">
+                <Check className="w-4 h-4 text-[#8C6513] shrink-0" />
+                <span><strong>Bono #3 (Solo Diciembre):</strong> Especial Posadas &amp; Cena Navideña (Buñuelos, Ponche, Chocolate y Protocolo)</span>
               </div>
             </div>
 
@@ -649,7 +661,7 @@ export default function HomePage() {
             Empieza hoy con el Sistema completo en tu celular
           </h2>
           <p className="text-white/80 text-sm md:text-base max-w-xl mx-auto">
-            Pago único sin suscripciones: llévate los 50 Antojos Reales + Guía para Comer Fuera de Casa + Plan de 14 Días con garantía de 7 días.
+            Pago único sin suscripciones: llévate los 50 Antojos Reales + Guía para Comer Fuera + Plan 14 Días + <strong>Bono #3 Especial Navidad &amp; Posadas</strong> (solo diciembre) con garantía de 7 días.
           </p>
           <div className="space-y-3 pt-2">
             <a
