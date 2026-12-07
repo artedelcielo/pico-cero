@@ -26,7 +26,15 @@
         "Mezcla la mantequilla suavizada con el ajo picado y perejil, y unta sobre cada rebanada.",
         "Cubre con queso mozzarella y dora 3 minutos en sartén tapado o freidora de aire a 190 °C hasta que gratine."
       ],
-      "tip": "Si le pones una pizca de orégano seco antes de gratinar, sabe idéntico al pan de pizzería artesanal."
+      "tip": "Si le pones una pizca de orégano seco antes de gratinar, sabe idéntico al pan de pizzería artesanal.",
+      "method": "Airfryer",
+      "macros": {
+        "netCarbs": "4g",
+        "protein": "15g",
+        "fiber": "4g",
+        "impact": "Muy Bajo"
+      },
+      "pairWith": "Acompaña con café americano o té verde sin azúcar y medio aguacate."
     },
     {
       "num": 2,
@@ -51,7 +59,15 @@
         "Divide en 4 bolas, forma rollos y une las puntas en aro. Barniza con un poco de clara o agua y cubre con ajonjolí.",
         "Hornea o usa freidora de aire a 180 °C por 12–14 minutos hasta dorar parejo."
       ],
-      "tip": "Rellénalos con queso panela asado, aguacate y huevo estrellado: desayuno completo para aguantar hasta la comida."
+      "tip": "Rellénalos con queso panela asado, aguacate y huevo estrellado: desayuno completo para aguantar hasta la comida.",
+      "method": "Airfryer",
+      "macros": {
+        "netCarbs": "4g",
+        "protein": "15g",
+        "fiber": "4g",
+        "impact": "Muy Bajo"
+      },
+      "pairWith": "Acompaña con café americano o té verde sin azúcar y medio aguacate."
     },
     {
       "num": 3,
@@ -76,7 +92,15 @@
         "Vierte la mitad de la mezcla y cocina 3 minutos hasta que deje de salir vapor y quede crujiente por fuera.",
         "Sirve con 4–5 zarzamoras o fresas frescas y un toque extra de canela."
       ],
-      "tip": "Congela los waffles que sobren en bolsa sellada y tuéstalos 2 minutos entre semana como pan listo en segundos."
+      "tip": "Congela los waffles que sobren en bolsa sellada y tuéstalos 2 minutos entre semana como pan listo en segundos.",
+      "method": "Horno / Airfryer",
+      "macros": {
+        "netCarbs": "4g",
+        "protein": "15g",
+        "fiber": "4g",
+        "impact": "Muy Bajo"
+      },
+      "pairWith": "Acompaña con café americano o té verde sin azúcar y medio aguacate."
     },
     {
       "num": 4,
@@ -101,7 +125,15 @@
         "En sartén antiadherente a fuego medio-bajo, vierte porciones pequeñas (no muy grandes para voltear fácil).",
         "Voltea cuando las orillas se vean firmes y doradas, y cocina 1 minuto más."
       ],
-      "tip": "Acompaña con mantequilla de cacahuate natural sin azúcar o yogur griego con 3 fresas picadas."
+      "tip": "Acompaña con mantequilla de cacahuate natural sin azúcar o yogur griego con 3 fresas picadas.",
+      "method": "Sartén / Express",
+      "macros": {
+        "netCarbs": "4g",
+        "protein": "15g",
+        "fiber": "4g",
+        "impact": "Muy Bajo"
+      },
+      "pairWith": "Acompaña con café americano o té verde sin azúcar y medio aguacate."
     },
     {
       "num": 5,
@@ -126,7 +158,15 @@
         "Cocina los huevos en agua hirviendo suave o sartén antiadherente con gota de aceite hasta cuajar la clara.",
         "Coloca los huevos encima, termina con semillas tostadas y un toque de chile seco."
       ],
-      "tip": "Agregar gotitas de limón al aguacate no solo evita que se oxide: la acidez también suaviza la respuesta glucémica."
+      "tip": "Agregar gotitas de limón al aguacate no solo evita que se oxide: la acidez también suaviza la respuesta glucémica.",
+      "method": "Sartén / Express",
+      "macros": {
+        "netCarbs": "4g",
+        "protein": "15g",
+        "fiber": "4g",
+        "impact": "Muy Bajo"
+      },
+      "pairWith": "Acompaña con café americano o té verde sin azúcar y medio aguacate."
     },
     {
       "num": 6,
@@ -151,7 +191,15 @@
         "Coloca los triángulos ya crujientes en el plato y báñalos al momento con la salsa caliente (sin dejar remojar de más).",
         "Corona con el pollo deshebrado, queso panela, un hilo de yogur griego y cilantro."
       ],
-      "tip": "Baña los totopos justo antes de llevar a la mesa: es el secreto para que sigan tronando en cada bocado."
+      "tip": "Baña los totopos justo antes de llevar a la mesa: es el secreto para que sigan tronando en cada bocado.",
+      "method": "Airfryer",
+      "macros": {
+        "netCarbs": "6g",
+        "protein": "16g",
+        "fiber": "5g",
+        "impact": "Bajo"
+      },
+      "pairWith": "Acompaña con café americano o té verde sin azúcar y medio aguacate."
     },
     {
       "num": 7,
@@ -176,7 +224,15 @@
         "Prepara los huevos estrellados a fuego bajo con una gota de aceite de aguacate para no quemar bordes.",
         "Coloca un huevo sobre cada nopal, baña uno con salsa verde, otro con roja y pon el aguacate en medio."
       ],
-      "tip": "Si les haces dos cortes superficiales en cruz a los nopales antes de asar, no se doblan ni se encojen."
+      "tip": "Si les haces dos cortes superficiales en cruz a los nopales antes de asar, no se doblan ni se encojen.",
+      "method": "Sin Cocción / Frío",
+      "macros": {
+        "netCarbs": "4g",
+        "protein": "15g",
+        "fiber": "4g",
+        "impact": "Muy Bajo"
+      },
+      "pairWith": "Acompaña con café americano o té verde sin azúcar y medio aguacate."
     },
     {
       "num": 8,
@@ -201,7 +257,15 @@
         "Haz 3 huecos en la salsa con una cuchara y rompe un huevo en cada hueco.",
         "Tapa y cocina 4 minutos a fuego bajo hasta cuajar claras; termina con queso panela y aguacate."
       ],
-      "tip": "Sirve el sartén directo al centro de la mesa con rebanadas de pepino o tiras de nopal para chopear."
+      "tip": "Sirve el sartén directo al centro de la mesa con rebanadas de pepino o tiras de nopal para chopear.",
+      "method": "Sartén / Express",
+      "macros": {
+        "netCarbs": "4g",
+        "protein": "15g",
+        "fiber": "4g",
+        "impact": "Muy Bajo"
+      },
+      "pairWith": "Acompaña con café americano o té verde sin azúcar y medio aguacate."
     },
     {
       "num": 9,
@@ -226,7 +290,15 @@
         "Vierte el huevo en sartén tibio; cuando los bordes cuajen, agrega las espinacas y el queso de cabra en el centro.",
         "Dobla por la mitad con espátula y deja 30 segundos más para fundir el queso."
       ],
-      "tip": "Nunca cocines el omelette a fuego alto: a fuego bajo-medio queda jugoso como de bistró."
+      "tip": "Nunca cocines el omelette a fuego alto: a fuego bajo-medio queda jugoso como de bistró.",
+      "method": "Sartén / Express",
+      "macros": {
+        "netCarbs": "4g",
+        "protein": "15g",
+        "fiber": "4g",
+        "impact": "Muy Bajo"
+      },
+      "pairWith": "Acompaña con café americano o té verde sin azúcar y medio aguacate."
     },
     {
       "num": 10,
@@ -251,7 +323,15 @@
         "Rellena cada molde con huevo hasta 3/4 de su capacidad.",
         "Hornea a 180 °C (o en freidora de aire a 165 °C) por 12–14 minutos hasta inflar y cuajar al centro."
       ],
-      "tip": "Duran hasta 4 días refrigerados en recipiente hermético; calienta 25 segundos antes de salir de casa."
+      "tip": "Duran hasta 4 días refrigerados en recipiente hermético; calienta 25 segundos antes de salir de casa.",
+      "method": "Airfryer",
+      "macros": {
+        "netCarbs": "4g",
+        "protein": "15g",
+        "fiber": "4g",
+        "impact": "Muy Bajo"
+      },
+      "pairWith": "Acompaña con café americano o té verde sin azúcar y medio aguacate."
     },
     {
       "num": 11,
@@ -276,7 +356,15 @@
         "Dora en sartén con aceite de coco a fuego medio-bajo 3–4 minutos por lado sin presionar.",
         "Ábrelas por un costado mientras están tibias y rellena con queso fresco o pollo deshebrado."
       ],
-      "tip": "No las hagas muy delgadas ni las voltees antes de tiempo para que conserven forma perfecta."
+      "tip": "No las hagas muy delgadas ni las voltees antes de tiempo para que conserven forma perfecta.",
+      "method": "Sartén / Express",
+      "macros": {
+        "netCarbs": "6g",
+        "protein": "16g",
+        "fiber": "5g",
+        "impact": "Bajo"
+      },
+      "pairWith": "Acompaña con café americano o té verde sin azúcar y medio aguacate."
     },
     {
       "num": 12,
@@ -301,7 +389,15 @@
         "Apaga y deja reposar tapado 2 minutos para lograr textura sedosa.",
         "Sirve en tazón tibio decorando con nueces troceadas y pizca extra de canela."
       ],
-      "tip": "Si quieres extra proteína, mezcla media cucharada de yogur griego natural o una medida de proteína sin azúcar al apagar el fuego."
+      "tip": "Si quieres extra proteína, mezcla media cucharada de yogur griego natural o una medida de proteína sin azúcar al apagar el fuego.",
+      "method": "Sin Cocción / Frío",
+      "macros": {
+        "netCarbs": "6g",
+        "protein": "16g",
+        "fiber": "5g",
+        "impact": "Bajo"
+      },
+      "pairWith": "Acompaña con café americano o té verde sin azúcar y medio aguacate."
     },
     {
       "num": 13,
@@ -326,7 +422,15 @@
         "Haz hoyuelos con tus dedos lubricados en aceite de oliva, coloca hojitas de romero y sal gruesa.",
         "Hornea a 195 °C por 14–16 minutos hasta dorar; corta en cuadros."
       ],
-      "tip": "Queda espectacular tostada al comal para untar aguacate o servir con una crema caliente."
+      "tip": "Queda espectacular tostada al comal para untar aguacate o servir con una crema caliente.",
+      "method": "Horno / Airfryer",
+      "macros": {
+        "netCarbs": "4g",
+        "protein": "15g",
+        "fiber": "4g",
+        "impact": "Muy Bajo"
+      },
+      "pairWith": "Acompaña con café americano o té verde sin azúcar y medio aguacate."
     },
     {
       "num": 14,
@@ -351,7 +455,15 @@
         "Cocina porciones medianas en sartén engrasado a fuego bajo-medio tapando 2 minutos para cocer parejo.",
         "Voltea y cocina 1 minuto más hasta dorar."
       ],
-      "tip": "Sirve con una cucharada de yogur griego sin azúcar en lugar de miel tradicional: contrasta ácido y cremoso."
+      "tip": "Sirve con una cucharada de yogur griego sin azúcar en lugar de miel tradicional: contrasta ácido y cremoso.",
+      "method": "Sartén / Express",
+      "macros": {
+        "netCarbs": "4g",
+        "protein": "15g",
+        "fiber": "4g",
+        "impact": "Muy Bajo"
+      },
+      "pairWith": "Acompaña con café americano o té verde sin azúcar y medio aguacate."
     },
     {
       "num": 15,
@@ -376,7 +488,15 @@
         "Espolvorea el queso encima y cocina a fuego bajo tapado 6 minutos (o mete al horno/broil 5 min) hasta inflar.",
         "Deja asentar 1 minuto y corta en rebanadas como pizza."
       ],
-      "tip": "Puedes aprovechar sobras de pollo deshebrado o champiñones que tengas en el refri."
+      "tip": "Puedes aprovechar sobras de pollo deshebrado o champiñones que tengas en el refri.",
+      "method": "Sartén / Express",
+      "macros": {
+        "netCarbs": "4g",
+        "protein": "15g",
+        "fiber": "4g",
+        "impact": "Muy Bajo"
+      },
+      "pairWith": "Acompaña con café americano o té verde sin azúcar y medio aguacate."
     },
     {
       "num": 16,
@@ -401,7 +521,15 @@
         "Lleva a freidora de aire a 195 °C por 9–11 minutos (o al horno a 200 °C por 15 min) hasta crujir.",
         "Sirve sobre cama generosa de lechuga fresca primero, luego los tacos, queso y salsa."
       ],
-      "tip": "Comer primero la lechuga crujiente de la base y luego la flauta reduce hasta en 30% la subida posprandial."
+      "tip": "Comer primero la lechuga crujiente de la base y luego la flauta reduce hasta en 30% la subida posprandial.",
+      "method": "Airfryer",
+      "macros": {
+        "netCarbs": "5g",
+        "protein": "28g",
+        "fiber": "5g",
+        "impact": "Muy Bajo"
+      },
+      "pairWith": "Inicia con una entrada verde (ensalada o aguacate) antes del plato fuerte."
     },
     {
       "num": 17,
@@ -426,7 +554,15 @@
         "Cocina en freidora de aire a 195 °C por 18 minutos, agitando la canasta a mitad de tiempo.",
         "Baña al salir en la mezcla tibia de mantequilla y salsa búfalo; acompaña con bastones de apio."
       ],
-      "tip": "El polvo para hornear cambia el pH de la piel y crea burbujitas doradas sin usar ni una gota de aceite extra."
+      "tip": "El polvo para hornear cambia el pH de la piel y crea burbujitas doradas sin usar ni una gota de aceite extra.",
+      "method": "Airfryer",
+      "macros": {
+        "netCarbs": "5g",
+        "protein": "28g",
+        "fiber": "5g",
+        "impact": "Muy Bajo"
+      },
+      "pairWith": "Inicia con una entrada verde (ensalada o aguacate) antes del plato fuerte."
     },
     {
       "num": 18,
@@ -451,7 +587,15 @@
         "Seca muy bien las hojas de lechuga y úsalas dobles como barquito.",
         "Sirve la carne caliente encima y termina con cebolla, cilantro, mucha salsa verde y gotas de limón."
       ],
-      "tip": "El vinagre de manzana del adobo junto con el limón final ayudan a moderar el pico glucémico de la comida."
+      "tip": "El vinagre de manzana del adobo junto con el limón final ayudan a moderar el pico glucémico de la comida.",
+      "method": "Sartén / Express",
+      "macros": {
+        "netCarbs": "5g",
+        "protein": "28g",
+        "fiber": "5g",
+        "impact": "Muy Bajo"
+      },
+      "pairWith": "Inicia con una entrada verde (ensalada o aguacate) antes del plato fuerte."
     },
     {
       "num": 19,
@@ -474,7 +618,15 @@
         "Forma un medallón de carne y ásalo en sartén caliente 3–4 minutos por lado; coloca el queso al final para fundir.",
         "Arma la hamburguesa con lechuga crujiente, rodaja de jitomate, cebolla y aderezo."
       ],
-      "tip": "Si tienes prisa extrema, envuelve el medallón directo en 3 capas de lechuga francesa firme: igual de jugoso."
+      "tip": "Si tienes prisa extrema, envuelve el medallón directo en 3 capas de lechuga francesa firme: igual de jugoso.",
+      "method": "Sartén / Express",
+      "macros": {
+        "netCarbs": "5g",
+        "protein": "28g",
+        "fiber": "5g",
+        "impact": "Muy Bajo"
+      },
+      "pairWith": "Inicia con una entrada verde (ensalada o aguacate) antes del plato fuerte."
     },
     {
       "num": 20,
@@ -499,7 +651,15 @@
         "Cubre cada pieza con salsa de jitomate caliente y mozzarella; gratina 2 minutos más.",
         "Decora con hojas de albahaca y acompaña con ensalada verde."
       ],
-      "tip": "Revisa siempre la etiqueta de las salsas de frasco: muchas esconden azúcar; licuar jitomate cocido con ajo toma 3 minutos."
+      "tip": "Revisa siempre la etiqueta de las salsas de frasco: muchas esconden azúcar; licuar jitomate cocido con ajo toma 3 minutos.",
+      "method": "Airfryer",
+      "macros": {
+        "netCarbs": "5g",
+        "protein": "28g",
+        "fiber": "5g",
+        "impact": "Muy Bajo"
+      },
+      "pairWith": "Inicia con una entrada verde (ensalada o aguacate) antes del plato fuerte."
     },
     {
       "num": 21,
@@ -524,7 +684,15 @@
         "Agrega las tiras de calabacita al final y cocina SOLO 90 segundos para que queden al dente y no suelten agua.",
         "Sirve al instante con queso parmesano y pimienta negra recién molida."
       ],
-      "tip": "Nunca sobrecuezas los zoodles: 90 segundos bastan para templarlos conservando mordida firme tipo pasta."
+      "tip": "Nunca sobrecuezas los zoodles: 90 segundos bastan para templarlos conservando mordida firme tipo pasta.",
+      "method": "Sartén / Express",
+      "macros": {
+        "netCarbs": "5g",
+        "protein": "28g",
+        "fiber": "5g",
+        "impact": "Muy Bajo"
+      },
+      "pairWith": "Inicia con una entrada verde (ensalada o aguacate) antes del plato fuerte."
     },
     {
       "num": 22,
@@ -549,7 +717,15 @@
         "Arma capas alternando calabacita, carne, cucharaditas de ricotta y termina con mozzarella arriba.",
         "Hornea o cocina tapado en sartén profundo / airfryer a 185 °C por 10 minutos hasta gratinar."
       ],
-      "tip": "Pre-asar las láminas de calabacita en comal evita por completo que la lasaña quede aguada."
+      "tip": "Pre-asar las láminas de calabacita en comal evita por completo que la lasaña quede aguada.",
+      "method": "Airfryer",
+      "macros": {
+        "netCarbs": "5g",
+        "protein": "28g",
+        "fiber": "5g",
+        "impact": "Muy Bajo"
+      },
+      "pairWith": "Inicia con una entrada verde (ensalada o aguacate) antes del plato fuerte."
     },
     {
       "num": 23,
@@ -574,7 +750,15 @@
         "Vierte la mezcla en el sartén y deja burbujear 60–90 segundos bañando los filetes con cuchara.",
         "Sirve sobre arroz de coliflor o brócoli al vapor con ajonjolí y cebollín."
       ],
-      "tip": "Si no encuentras salmón económico, la misma técnica teriyaki funciona de maravilla con trucha o pechuga de pollo."
+      "tip": "Si no encuentras salmón económico, la misma técnica teriyaki funciona de maravilla con trucha o pechuga de pollo.",
+      "method": "Sartén / Express",
+      "macros": {
+        "netCarbs": "5g",
+        "protein": "28g",
+        "fiber": "5g",
+        "impact": "Muy Bajo"
+      },
+      "pairWith": "Inicia con una entrada verde (ensalada o aguacate) antes del plato fuerte."
     },
     {
       "num": 24,
@@ -599,7 +783,15 @@
         "Cocina en freidora de aire a 190 °C por 9–10 minutos o en sartén 4 minutos por lado.",
         "Sirve acompañado de ensalada de col o pepino con limón."
       ],
-      "tip": "Usa coco rallado natural sin endulzar (de tienda naturista/súper); el coco de repostería suele traer azúcar."
+      "tip": "Usa coco rallado natural sin endulzar (de tienda naturista/súper); el coco de repostería suele traer azúcar.",
+      "method": "Airfryer",
+      "macros": {
+        "netCarbs": "5g",
+        "protein": "28g",
+        "fiber": "5g",
+        "impact": "Muy Bajo"
+      },
+      "pairWith": "Inicia con una entrada verde (ensalada o aguacate) antes del plato fuerte."
     },
     {
       "num": 25,
@@ -624,7 +816,15 @@
         "Sella en sartén con aceite de oliva 4 minutos por lado, luego tapa a fuego bajo 6 minutos hasta cocer al centro.",
         "Retira palillos y rebana en medallones mostrando el relleno."
       ],
-      "tip": "Dejar reposar las pechugas 3 minutos antes de rebanar mantiene todos sus jugos adentro."
+      "tip": "Dejar reposar las pechugas 3 minutos antes de rebanar mantiene todos sus jugos adentro.",
+      "method": "Sartén / Express",
+      "macros": {
+        "netCarbs": "5g",
+        "protein": "28g",
+        "fiber": "5g",
+        "impact": "Muy Bajo"
+      },
+      "pairWith": "Inicia con una entrada verde (ensalada o aguacate) antes del plato fuerte."
     },
     {
       "num": 26,
@@ -649,7 +849,15 @@
         "Añade especias, soya y limón al final para desglasar el sartén.",
         "Sirve bien caliente con aguacate en abanico y hojas de lechuga o jícama para taquear."
       ],
-      "tip": "Cocinar a fuego fuerte sin tapa dora el portobello sin que suelte agua y concentra sabor a parrilla."
+      "tip": "Cocinar a fuego fuerte sin tapa dora el portobello sin que suelte agua y concentra sabor a parrilla.",
+      "method": "Sartén / Express",
+      "macros": {
+        "netCarbs": "5g",
+        "protein": "28g",
+        "fiber": "5g",
+        "impact": "Muy Bajo"
+      },
+      "pairWith": "Inicia con una entrada verde (ensalada o aguacate) antes del plato fuerte."
     },
     {
       "num": 27,
@@ -674,7 +882,15 @@
         "Vierte el caldo caliente y acomoda los camarones encima; cocina 4 minutos más hasta que cambien a rosa.",
         "Termina con perejil picado y gajos de limón."
       ],
-      "tip": "El secreto del arroz de coliflor es rallarlo en crudo y no tapar el sartén: queda suelto como grano real."
+      "tip": "El secreto del arroz de coliflor es rallarlo en crudo y no tapar el sartén: queda suelto como grano real.",
+      "method": "Sartén / Express",
+      "macros": {
+        "netCarbs": "5g",
+        "protein": "28g",
+        "fiber": "5g",
+        "impact": "Muy Bajo"
+      },
+      "pairWith": "Inicia con una entrada verde (ensalada o aguacate) antes del plato fuerte."
     },
     {
       "num": 28,
@@ -699,7 +915,15 @@
         "Coloca la mezcla de atún y tiras de aguacate en el centro.",
         "Dobla los lados y enrolla apretado como burrito; parte por la mitad en diagonal."
       ],
-      "tip": "Si pasas la hoja de col solo 10 segundos por agua caliente y luego agua fría, se vuelve mega flexible sin perder firmeza."
+      "tip": "Si pasas la hoja de col solo 10 segundos por agua caliente y luego agua fría, se vuelve mega flexible sin perder firmeza.",
+      "method": "Sin Cocción / Frío",
+      "macros": {
+        "netCarbs": "5g",
+        "protein": "28g",
+        "fiber": "5g",
+        "impact": "Muy Bajo"
+      },
+      "pairWith": "Inicia con una entrada verde (ensalada o aguacate) antes del plato fuerte."
     },
     {
       "num": 29,
@@ -724,7 +948,15 @@
         "Integra el cilantro fresco y al final añade suavemente los cubos de aguacate.",
         "Sirve bien frío acompañado de rodajas de jícama o tostaditas horneadas de nopal."
       ],
-      "tip": "Agrega unas gotas de salsa inglesa o jugo sazonador sin azúcar para darle toque de marisquería real."
+      "tip": "Agrega unas gotas de salsa inglesa o jugo sazonador sin azúcar para darle toque de marisquería real.",
+      "method": "Horno / Airfryer",
+      "macros": {
+        "netCarbs": "5g",
+        "protein": "28g",
+        "fiber": "5g",
+        "impact": "Muy Bajo"
+      },
+      "pairWith": "Inicia con una entrada verde (ensalada o aguacate) antes del plato fuerte."
     },
     {
       "num": 30,
@@ -749,7 +981,15 @@
         "Coloca porciones generosas sobre las tostadas de nopal al momento de servir.",
         "Decora con rebanadas de aguacate y salsa picante casera."
       ],
-      "tip": "Cocer un kilo de falda el domingo te resuelve cenas de salpicón y tacos en 5 minutos toda la semana."
+      "tip": "Cocer un kilo de falda el domingo te resuelve cenas de salpicón y tacos en 5 minutos toda la semana.",
+      "method": "Sin Cocción / Frío",
+      "macros": {
+        "netCarbs": "5g",
+        "protein": "28g",
+        "fiber": "5g",
+        "impact": "Muy Bajo"
+      },
+      "pairWith": "Inicia con una entrada verde (ensalada o aguacate) antes del plato fuerte."
     },
     {
       "num": 31,
@@ -758,7 +998,7 @@
       "category": "Postres Reales Sin Azúcar",
       "prepTime": "15 min",
       "portions": "4 porciones",
-      "image": "/images/recetas/mousse_choco_aguacate_elite.png",
+      "image": "/images/recetas/cheesecake_arandanos_elite.png",
       "desc": "Pay frío de queso crema con base de nuez y cobertura real de moras/arándanos.",
       "curveNote": "Grasa láctea + fibra de almendra + antioxidantes de frutos rojos en vez de galleta dulce y leche condensada.",
       "ingredients": [
@@ -773,7 +1013,15 @@
         "Reparte la crema sobre la base y cubre con frutos rojos ligeramente machacados.",
         "Refrigera al menos 1 hora para que tome cuerpo firme tipo pastelería."
       ],
-      "tip": "Hacerlo en vasitos individuales controla automáticamente la porción y evita repetir de más."
+      "tip": "Hacerlo en vasitos individuales controla automáticamente la porción y evita repetir de más.",
+      "method": "Sin Cocción / Frío",
+      "macros": {
+        "netCarbs": "4g",
+        "protein": "6g",
+        "fiber": "4g",
+        "impact": "Bajo"
+      },
+      "pairWith": "Disfrútalo como cierre justo después de una comida con proteína o con café negro/té."
     },
     {
       "num": 32,
@@ -782,7 +1030,7 @@
       "category": "Postres Reales Sin Azúcar",
       "prepTime": "5 min",
       "portions": "2 porciones",
-      "image": "/images/recetas/cheesecake_arandanos_elite.png",
+      "image": "/images/recetas/mousse_choco_aguacate_elite.png",
       "desc": "Postre espeso, chocolatoso y brillante sin crema pesada ni azúcares añadidos.",
       "curveNote": "El aguacate maduro no sabe a aguacate cuando se licúa con cacao puro; aporta fibra y textura de trufa.",
       "ingredients": [
@@ -798,7 +1046,15 @@
         "Prueba el dulzor y ajusta si hace falta antes de servir en copas.",
         "Decora con frambuesas frescas o almendra fileteada."
       ],
-      "tip": "Añadir una pizca de café soluble intensifica el sabor a chocolate oscuro como de repostería fina."
+      "tip": "Añadir una pizca de café soluble intensifica el sabor a chocolate oscuro como de repostería fina.",
+      "method": "Sin Cocción / Frío",
+      "macros": {
+        "netCarbs": "4g",
+        "protein": "6g",
+        "fiber": "4g",
+        "impact": "Bajo"
+      },
+      "pairWith": "Disfrútalo como cierre justo después de una comida con proteína o con café negro/té."
     },
     {
       "num": 33,
@@ -823,7 +1079,15 @@
         "Cocina a baño maría tapado 12 minutos (o microondas en intervalos de 60 s al 70% potencia) hasta cuajar bordes.",
         "Enfría completamente antes de desmoldar y espolvorea canela."
       ],
-      "tip": "Colar la mezcla elimina burbujas y deja el flan liso por dentro como de fonda gourmet."
+      "tip": "Colar la mezcla elimina burbujas y deja el flan liso por dentro como de fonda gourmet.",
+      "method": "Sartén / Express",
+      "macros": {
+        "netCarbs": "4g",
+        "protein": "6g",
+        "fiber": "4g",
+        "impact": "Bajo"
+      },
+      "pairWith": "Disfrútalo como cierre justo después de una comida con proteína o con café negro/té."
     },
     {
       "num": 34,
@@ -848,7 +1112,15 @@
         "Agrega la mitad de las nueces a la masa, pasa a un molde pequeño engrasado y pon el resto arriba.",
         "Hornea a 175 °C por 14–16 minutos (debe salir ligeramente húmedo al centro para textura brownie)."
       ],
-      "tip": "Cortar en 6 cuadros pequeños y enfriar en refri los vuelve aún más densos y deliciosos."
+      "tip": "Cortar en 6 cuadros pequeños y enfriar en refri los vuelve aún más densos y deliciosos.",
+      "method": "Horno / Airfryer",
+      "macros": {
+        "netCarbs": "4g",
+        "protein": "6g",
+        "fiber": "4g",
+        "impact": "Bajo"
+      },
+      "pairWith": "Disfrútalo como cierre justo después de una comida con proteína o con café negro/té."
     },
     {
       "num": 35,
@@ -873,7 +1145,15 @@
         "Forma 8 bolitas sobre charola con papel encerado y aplástalas ligeramente con un tenedor.",
         "Hornea a 180 °C por 10–12 minutos (se endurecen al enfriar 10 minutos afuera)."
       ],
-      "tip": "No intentes levantarlas recién salidas del horno: déjalas enfriar en la charola para que no se deshagan."
+      "tip": "No intentes levantarlas recién salidas del horno: déjalas enfriar en la charola para que no se deshagan.",
+      "method": "Horno / Airfryer",
+      "macros": {
+        "netCarbs": "4g",
+        "protein": "6g",
+        "fiber": "4g",
+        "impact": "Bajo"
+      },
+      "pairWith": "Disfrútalo como cierre justo después de una comida con proteína o con café negro/té."
     },
     {
       "num": 36,
@@ -897,7 +1177,15 @@
         "Hornea o cocina en freidora de aire a 165 °C por 10–11 minutos hasta dorar puntas.",
         "Deja enfriar por completo antes de comer."
       ],
-      "tip": "Puedes sumergir la base en 1 cuadrito de chocolate amargo derretido para un acabado de pastelería."
+      "tip": "Puedes sumergir la base en 1 cuadrito de chocolate amargo derretido para un acabado de pastelería.",
+      "method": "Airfryer",
+      "macros": {
+        "netCarbs": "4g",
+        "protein": "6g",
+        "fiber": "4g",
+        "impact": "Bajo"
+      },
+      "pairWith": "Disfrútalo como cierre justo después de una comida con proteína o con café negro/té."
     },
     {
       "num": 37,
@@ -922,7 +1210,15 @@
         "Reparte en 4 moldes para muffin.",
         "Hornea a 180 °C por 14 minutos hasta dorar y que el palillo salga limpio."
       ],
-      "tip": "Un panquecito partido a la mitad con un poco de mantequilla es un desayuno o merienda de lujo."
+      "tip": "Un panquecito partido a la mitad con un poco de mantequilla es un desayuno o merienda de lujo.",
+      "method": "Horno / Airfryer",
+      "macros": {
+        "netCarbs": "4g",
+        "protein": "6g",
+        "fiber": "4g",
+        "impact": "Bajo"
+      },
+      "pairWith": "Disfrútalo como cierre justo después de una comida con proteína o con café negro/té."
     },
     {
       "num": 38,
@@ -946,7 +1242,15 @@
         "Vierte en moldes o vasitos individuales.",
         "Refrigera 2 horas hasta cuajar con doble textura cremosa arriba."
       ],
-      "tip": "Espolvorea un poco de canela o cocoa al momento de servir para presentación de restaurante."
+      "tip": "Espolvorea un poco de canela o cocoa al momento de servir para presentación de restaurante.",
+      "method": "Sin Cocción / Frío",
+      "macros": {
+        "netCarbs": "4g",
+        "protein": "6g",
+        "fiber": "4g",
+        "impact": "Bajo"
+      },
+      "pairWith": "Disfrútalo como cierre justo después de una comida con proteína o con café negro/té."
     },
     {
       "num": 39,
@@ -970,7 +1274,15 @@
         "Forma 8 bolitas con tus manos y ruédalas sobre el cacao restante.",
         "Guarda en frasco dentro del refri para tener antojo listo toda la semana."
       ],
-      "tip": "1 o 2 trufas acompañando un café negro quitan por completo la ansiedad por pan dulce."
+      "tip": "1 o 2 trufas acompañando un café negro quitan por completo la ansiedad por pan dulce.",
+      "method": "Horno / Airfryer",
+      "macros": {
+        "netCarbs": "4g",
+        "protein": "6g",
+        "fiber": "4g",
+        "impact": "Bajo"
+      },
+      "pairWith": "Disfrútalo como cierre justo después de una comida con proteína o con café negro/té."
     },
     {
       "num": 40,
@@ -995,7 +1307,15 @@
         "Retira la pera y deja reducir el líquido 3 minutos más para formar un jarabe ligero.",
         "Sirve tibia bañada con la reducción y 1 cucharada de yogur griego."
       ],
-      "tip": "Comer media pera cocida con su piel y yogur griego desacelera la absorción de la fructosa natural."
+      "tip": "Comer media pera cocida con su piel y yogur griego desacelera la absorción de la fructosa natural.",
+      "method": "Sin Cocción / Frío",
+      "macros": {
+        "netCarbs": "4g",
+        "protein": "6g",
+        "fiber": "4g",
+        "impact": "Bajo"
+      },
+      "pairWith": "Disfrútalo como cierre justo después de una comida con proteína o con café negro/té."
     },
     {
       "num": 41,
@@ -1020,7 +1340,15 @@
         "Cuela sobre una jarra con las otras 2 tazas de agua fría y hielos abundantes.",
         "Añade el jugo de limón fresco justo antes de servir."
       ],
-      "tip": "Dejar la canela infusionando da un dulzor aromático natural que te hace necesitar cero azúcar."
+      "tip": "Dejar la canela infusionando da un dulzor aromático natural que te hace necesitar cero azúcar.",
+      "method": "Sin Cocción / Frío",
+      "macros": {
+        "netCarbs": "2g",
+        "protein": "2g",
+        "fiber": "2g",
+        "impact": "Muy Bajo"
+      },
+      "pairWith": "Tómalo antes o junto con tu comida principal para suavizar la respuesta postprandial."
     },
     {
       "num": 42,
@@ -1043,7 +1371,15 @@
         "Agrega el jugo de limón y la pizca de canela mezclando bien.",
         "Toma con popote 10 minutos antes del almuerzo principal."
       ],
-      "tip": "Tómalo con popote y enjuaga tu boca con agua simple después para proteger el esmalte de tus dientes."
+      "tip": "Tómalo con popote y enjuaga tu boca con agua simple después para proteger el esmalte de tus dientes.",
+      "method": "Sin Cocción / Frío",
+      "macros": {
+        "netCarbs": "2g",
+        "protein": "2g",
+        "fiber": "2g",
+        "impact": "Muy Bajo"
+      },
+      "pairWith": "Tómalo antes o junto con tu comida principal para suavizar la respuesta postprandial."
     },
     {
       "num": 43,
@@ -1066,7 +1402,15 @@
         "Calienta y espuma (o sirve con hielo) la leche de almendra.",
         "Vierte la leche sobre el matcha, añade gotita de vainilla y disfruta."
       ],
-      "tip": "En cafeterías un matcha comercial lleva hasta 5 cucharadas de azúcar en polvo; hacerlo en casa toma 3 minutos."
+      "tip": "En cafeterías un matcha comercial lleva hasta 5 cucharadas de azúcar en polvo; hacerlo en casa toma 3 minutos.",
+      "method": "Sin Cocción / Frío",
+      "macros": {
+        "netCarbs": "2g",
+        "protein": "2g",
+        "fiber": "2g",
+        "impact": "Muy Bajo"
+      },
+      "pairWith": "Tómalo antes o junto con tu comida principal para suavizar la respuesta postprandial."
     },
     {
       "num": 44,
@@ -1089,7 +1433,15 @@
         "Retira la bolsita y vierte la leche vegetal caliente espumada.",
         "Endulza ligeramente al gusto y espolvorea canela arriba."
       ],
-      "tip": "Los concentrados líquidos de chai de caja suelen tener tanta azúcar como un refresco; usar té negro + especias lo evita."
+      "tip": "Los concentrados líquidos de chai de caja suelen tener tanta azúcar como un refresco; usar té negro + especias lo evita.",
+      "method": "Sin Cocción / Frío",
+      "macros": {
+        "netCarbs": "2g",
+        "protein": "2g",
+        "fiber": "2g",
+        "impact": "Muy Bajo"
+      },
+      "pairWith": "Tómalo antes o junto con tu comida principal para suavizar la respuesta postprandial."
     },
     {
       "num": 45,
@@ -1112,7 +1464,15 @@
         "Agrega el jugo de limón, endulzante al gusto y hielos.",
         "Rellena con agua mineral fría y mezcla; suma la chía si quieres extra textura y fibra."
       ],
-      "tip": "Acompañar la comida con agua mineral y limón ayuda a cortar la sed mejor que cualquier refresco de dieta."
+      "tip": "Acompañar la comida con agua mineral y limón ayuda a cortar la sed mejor que cualquier refresco de dieta.",
+      "method": "Sin Cocción / Frío",
+      "macros": {
+        "netCarbs": "2g",
+        "protein": "2g",
+        "fiber": "2g",
+        "impact": "Muy Bajo"
+      },
+      "pairWith": "Tómalo antes o junto con tu comida principal para suavizar la respuesta postprandial."
     },
     {
       "num": 46,
@@ -1136,7 +1496,15 @@
         "Licúa 30 segundos a alta potencia hasta que quede espeso y cremoso.",
         "Sirve de inmediato en vaso frío."
       ],
-      "tip": "Usa fresas o zarzamoras en lugar de plátano o mango en tus licuados para mantener la glucosa súper tranquila."
+      "tip": "Usa fresas o zarzamoras en lugar de plátano o mango en tus licuados para mantener la glucosa súper tranquila.",
+      "method": "Sin Cocción / Frío",
+      "macros": {
+        "netCarbs": "2g",
+        "protein": "2g",
+        "fiber": "2g",
+        "impact": "Muy Bajo"
+      },
+      "pairWith": "Tómalo antes o junto con tu comida principal para suavizar la respuesta postprandial."
     },
     {
       "num": 47,
@@ -1159,7 +1527,15 @@
         "Apaga, añade la menta o manzanilla y deja reposar 2 minutos.",
         "Cuela a tu taza favorita y exprime el medio limón tibio."
       ],
-      "tip": "Tomar una bebida tibia sin azúcar a las 9 PM corta psicológicamente el hambre emocional de ver la tele."
+      "tip": "Tomar una bebida tibia sin azúcar a las 9 PM corta psicológicamente el hambre emocional de ver la tele.",
+      "method": "Sin Cocción / Frío",
+      "macros": {
+        "netCarbs": "2g",
+        "protein": "2g",
+        "fiber": "2g",
+        "impact": "Muy Bajo"
+      },
+      "pairWith": "Tómalo antes o junto con tu comida principal para suavizar la respuesta postprandial."
     },
     {
       "num": 48,
@@ -1183,7 +1559,15 @@
         "Hornea o usa freidora de aire a 175 °C por 11–13 minutos hasta dorar parejo.",
         "Deja enfriar 5 minutos para que endurezcan totalmente."
       ],
-      "tip": "Guárdalos en frasco de vidrio; quedan increíbles para chopear en jocoque, guacamole o salsa verde."
+      "tip": "Guárdalos en frasco de vidrio; quedan increíbles para chopear en jocoque, guacamole o salsa verde.",
+      "method": "Airfryer",
+      "macros": {
+        "netCarbs": "3g",
+        "protein": "12g",
+        "fiber": "3g",
+        "impact": "Muy Bajo"
+      },
+      "pairWith": "Ideal como snack de media tarde o cena ligera sin carga glucémica."
     },
     {
       "num": 49,
@@ -1207,7 +1591,15 @@
         "Unta queso crema, coloca el pavo enrollado y rebanadas de aguacate.",
         "Une ambas tapas o cómelos tipo barquito con chile en polvo y limón."
       ],
-      "tip": "Secar el centro del pepino con servilleta hace que no se resbale el relleno al morder."
+      "tip": "Secar el centro del pepino con servilleta hace que no se resbale el relleno al morder.",
+      "method": "Sin Cocción / Frío",
+      "macros": {
+        "netCarbs": "3g",
+        "protein": "12g",
+        "fiber": "3g",
+        "impact": "Muy Bajo"
+      },
+      "pairWith": "Ideal como snack de media tarde o cena ligera sin carga glucémica."
     },
     {
       "num": 50,
@@ -1232,7 +1624,15 @@
         "Cubre con queso manchego rallado y gratina en sartén tapado o freidora de aire 3 minutos.",
         "Sirve caliente de inmediato."
       ],
-      "tip": "Añadir apio picado al relleno le da un crujido fresco que contrasta espectacular con el queso derretido."
+      "tip": "Añadir apio picado al relleno le da un crujido fresco que contrasta espectacular con el queso derretido.",
+      "method": "Airfryer",
+      "macros": {
+        "netCarbs": "3g",
+        "protein": "12g",
+        "fiber": "3g",
+        "impact": "Muy Bajo"
+      },
+      "pairWith": "Ideal como snack de media tarde o cena ligera sin carga glucémica."
     }
   ],
   "bonuses": {

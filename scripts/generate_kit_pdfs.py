@@ -194,6 +194,51 @@ def shared_css() -> str:
       .idx-compact-row { display: flex; justify-content: space-between; align-items: center; padding: 4.5px 9px; background: #fff; border: 1px solid #e7decb; border-radius: 8px; }
       .idx-compact-row strong { color: #0b2419; }
       .idx-compact-pg { color: #9f1239; font-weight: 800; font-size: 9.8px; }
+      .macro-strip {
+        display: grid; grid-template-columns: repeat(5, 1fr); gap: 7px; margin-bottom: 10px;
+      }
+      .macro-pill {
+        background: #fff; border: 1.5px solid #dfd1b8; border-radius: 10px; padding: 5px 8px; text-align: center;
+      }
+      .macro-pill.highlight { background: #ecfdf5; border-color: #10b981; }
+      .macro-lbl { display: block; font-size: 8px; font-weight: 800; color: #64748b; letter-spacing: 0.06em; text-transform: uppercase; }
+      .macro-val { font-size: 11px; font-weight: 800; color: #0b2419; }
+      .pair-box {
+        margin-top: 8px; background: #f0fdf4; border: 1.5px solid #bbf7d0; border-left: 5px solid #16a34a;
+        border-radius: 12px; padding: 7px 12px; font-size: 10.6px; line-height: 1.35; color: #14532d;
+      }
+      .divider-page {
+        background: radial-gradient(circle at 85% 20%, rgba(16,185,129,0.22) 0%, rgba(16,185,129,0) 52%), linear-gradient(165deg, #0b2419 0%, #071911 100%);
+        color: #fffdf7;
+      }
+      .divider-inner {
+        position: absolute; inset: 34px; border: 1.5px solid rgba(253,224,71,0.35); border-radius: 22px;
+        padding: 46px 48px; display: flex; flex-direction: column; justify-content: space-between;
+      }
+      .div-num { font-family: "Fraunces", Georgia, serif; font-size: 68px; font-weight: 900; color: rgba(253,224,71,0.26); line-height: 1; }
+      .div-title { font-family: "Fraunces", Georgia, serif; font-size: 40px; font-weight: 900; line-height: 1.06; margin: 10px 0 14px; color: #fffdf7; }
+      .div-title span { color: #fde047; }
+      .div-desc { font-size: 14px; line-height: 1.55; color: #d6e4dc; max-width: 560px; margin: 0 0 22px; }
+      .div-rule { background: rgba(255,255,255,0.06); border: 1px solid rgba(74,222,128,0.35); border-radius: 16px; padding: 16px 20px; }
+      .div-rule h4 { margin: 0 0 6px; font-size: 12px; font-weight: 800; color: #4ade80; letter-spacing: 0.08em; text-transform: uppercase; }
+      .div-rule p { margin: 0; font-size: 12.2px; line-height: 1.48; color: #ecfdf5; }
+      .semaforo-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 11px; margin-bottom: 14px; }
+      .sem-card { border-radius: 14px; padding: 11px 13px; border: 1.5px solid; background: #fff; }
+      .sem-card.v { border-color: #10b981; }
+      .sem-card.a { border-color: #f59e0b; }
+      .sem-card.r { border-color: #ef4444; }
+      .sem-head { font-size: 11px; font-weight: 900; margin-bottom: 6px; letter-spacing: 0.04em; }
+      .sem-card.v .sem-head { color: #047857; }
+      .sem-card.a .sem-head { color: #b45309; }
+      .sem-card.r .sem-head { color: #be123c; }
+      .sem-ul { margin: 0; padding-left: 14px; font-size: 10.2px; line-height: 1.38; color: #334155; }
+      .sub-table { width: 100%; border-collapse: collapse; font-size: 10.4px; background: #fff; border: 1px solid #dfd1b8; border-radius: 12px; overflow: hidden; }
+      .sub-table th { background: #0b2419; color: #fde047; padding: 7px 10px; text-align: left; font-weight: 800; }
+      .sub-table td { padding: 6.5px 10px; border-bottom: 1px solid #efe7d6; color: #1e293b; }
+      .batch-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 10px; }
+      .batch-card { background: #fff; border: 1.5px solid #dfd1b8; border-radius: 15px; padding: 13px 15px; }
+      .batch-card h3 { margin: 0 0 6px; font-size: 13.5px; font-weight: 800; color: #0b2419; }
+      .batch-card p { margin: 0; font-size: 11px; line-height: 1.45; color: #334155; }
     """
 
 
@@ -201,38 +246,17 @@ V2_HERO_BUNDLE = "/images/v2/hero-bundle.jpg"
 V2_LEAD_MOCKUP = "/images/v2/lead-guide-mockup.jpg"
 V2_OVERRIDE_PHOTOS = {
     1: "/images/v2/pan-ajo-skillet.jpg",
-    3: "/images/v2/pancakes-almendra.jpg",
+    4: "/images/v2/pancakes-almendra.jpg",
     6: "/images/v2/chilaquiles-verdes.jpg",
-    16: "/images/v2/tacos-pastor.jpg",
-    19: "/images/v2/pizza-sarten.jpg",
-    26: "/images/v2/tacos-pastor.jpg",
+    18: "/images/v2/tacos-pastor.jpg",
     31: "/images/v2/cheesecake-vasco.jpg",
-    32: "/images/v2/brownie-fudge.jpg",
-    33: "/images/v2/brownie-fudge.jpg",
-    41: "/images/v2/frappe-moka.jpg",
-    43: "/images/v2/frappe-moka.jpg",
+    34: "/images/v2/brownie-fudge.jpg",
 }
 
 
 def resolve_v2_photo(rec: dict) -> str:
     if rec["num"] in V2_OVERRIDE_PHOTOS:
         return V2_OVERRIDE_PHOTOS[rec["num"]]
-    cat = rec["category"]
-    t = rec["title"].lower()
-    if "chilaquil" in t:
-        return "/images/v2/chilaquiles-verdes.jpg"
-    if "pizza" in t:
-        return "/images/v2/pizza-sarten.jpg"
-    if "taco" in t or "enchilada" in t or "pastor" in t:
-        return "/images/v2/tacos-pastor.jpg"
-    if "pancake" in t or "waffle" in t:
-        return "/images/v2/pancakes-almendra.jpg"
-    if "cheesecake" in t or "flan" in t:
-        return "/images/v2/cheesecake-vasco.jpg"
-    if "brownie" in t or "mousse" in t or "trufa" in t or "galleta" in t:
-        return "/images/v2/brownie-fudge.jpg"
-    if "bebida" in cat.lower() or "frappe" in t or "latte" in t or "chai" in t or "jamaica" in t:
-        return "/images/v2/frappe-moka.jpg"
     return rec["image"]
 
 
@@ -242,13 +266,16 @@ def render_recipe_page(rec: dict, uri: str, page_num: int, total_pages: int) -> 
         f'<div class="step-row"><div class="step-num">{n}</div><div class="step-txt">{html.escape(s)}</div></div>'
         for n, s in enumerate(rec["steps"], 1)
     )
+    m = rec.get("macros", {"netCarbs": "4g", "protein": "12g", "fiber": "4g", "impact": "Bajo"})
+    method = rec.get("method", "Sartén / Express")
+    pair = rec.get("pairWith", "Inicia con una porción verde o aguacate antes de comer.")
     return f"""
     <section class="page">
       <div class="top-accent"></div>
       <div class="page-inner">
         <div class="rec-header">
           <div>
-            <div class="kicker">{html.escape(rec["category"].upper())} • PREPARACIÓN PASO A PASO</div>
+            <div class="kicker">RECETA #{rec["num"]:02d} • {html.escape(rec["category"].upper())}</div>
             <h2 class="rec-title">{html.escape(rec["title"])}</h2>
             <p class="rec-desc">{html.escape(rec["desc"])}</p>
           </div>
@@ -257,7 +284,14 @@ def render_recipe_page(rec: dict, uri: str, page_num: int, total_pages: int) -> 
             <div class="meta-badge"><span class="m-lbl">RINDE</span><span class="m-val">{html.escape(rec["portions"])}</span></div>
           </div>
         </div>
-        <div class="hero-photo-wrap"><img src="{uri}" alt="{html.escape(rec["title"])}" /></div>
+        <div class="hero-photo-wrap" style="height: 205px;"><img src="{uri}" alt="{html.escape(rec["title"])}" /></div>
+        <div class="macro-strip">
+          <div class="macro-pill highlight"><span class="macro-lbl">Carbs Netos</span><span class="macro-val">{html.escape(m["netCarbs"])}</span></div>
+          <div class="macro-pill"><span class="macro-lbl">Proteína</span><span class="macro-val">{html.escape(m["protein"])}</span></div>
+          <div class="macro-pill"><span class="macro-lbl">Fibra</span><span class="macro-val">{html.escape(m["fiber"])}</span></div>
+          <div class="macro-pill highlight"><span class="macro-lbl">Impacto</span><span class="macro-val">{html.escape(m["impact"])}</span></div>
+          <div class="macro-pill"><span class="macro-lbl">Método</span><span class="macro-val">{html.escape(method)}</span></div>
+        </div>
         <div class="curve-banner"><strong>Criterio Glucémico PicoCero™:</strong> {html.escape(rec["curveNote"])}</div>
         <div class="rec-cols">
           <aside class="ing-card"><div class="card-head">Ingredientes Exactos</div><ul class="ing-list">{ing_html}</ul></aside>
@@ -265,10 +299,32 @@ def render_recipe_page(rec: dict, uri: str, page_num: int, total_pages: int) -> 
             <div class="steps-head">Preparación Paso a Paso</div>
             {steps_html}
             <div class="tip-box"><div class="tip-title">★ Ajuste Culinario del Chef</div><p>{html.escape(rec["tip"])}</p></div>
+            <div class="pair-box"><strong>Con qué acompañarlo:</strong> {html.escape(pair)}</div>
           </div>
         </div>
       </div>
       <footer class="page-footer"><span>PicoCero™ • Sistema Antojos Reales — www.picocero.lat</span><span>Página {page_num} de {total_pages}</span></footer>
+    </section>
+    """
+
+
+def render_divider_page(num: str, title: str, accent: str, desc: str, rule_title: str, rule_body: str, items: list[dict], page_num: int, total_pages: int) -> str:
+    chips = "".join(f'<div style="padding:5px 10px;border-radius:8px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);font-size:10.5px;color:#e2ede6;"><strong>#{r["num"]:02d}</strong> {html.escape(r["title"])}</div>' for r in items)
+    return f"""
+    <section class="page divider-page">
+      <div class="divider-inner">
+        <div>
+          <div class="div-num">BLOQUE {num}</div>
+          <h2 class="div-title">{html.escape(title)} <span>{html.escape(accent)}</span></h2>
+          <p class="div-desc">{html.escape(desc)}</p>
+          <div class="div-rule"><h4>Regla de Oro de este Bloque</h4><p>{html.escape(rule_body)}</p></div>
+        </div>
+        <div>
+          <div style="font-size:10.5px;font-weight:800;letter-spacing:0.12em;color:#fde047;margin-bottom:10px;">INCLUIDO EN ESTE CAPÍTULO ({len(items)} RECETAS)</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 10px;">{chips}</div>
+        </div>
+      </div>
+      <footer class="page-footer" style="border-top-color:rgba(255,255,255,0.18);color:#94a3b8;"><span>PicoCero™ • Sistema Antojos Reales Sin Picos</span><span>Página {page_num} de {total_pages}</span></footer>
     </section>
     """
 
@@ -308,18 +364,36 @@ def build_pro_html(data: dict) -> str:
     bonuses = data["bonuses"]
     uris: Dict[int, str] = {r["num"]: image_to_data_uri(resolve_v2_photo(r), max_w=780, max_h=500, quality=76) for r in recipes}
     hero_uri = image_to_data_uri(V2_HERO_BUNDLE, max_w=920, max_h=620, quality=82)
-    # Total pages: 1 Cover + 1 Rules + 2 Master Index (25 + 25) + 50 Recipes + 1 OXXO + 1 Plan14 + 1 Grocery/Close = 57 pages
-    total_pages = 57
+    # 6 Intro (Cover + Curva SVG + Semaforo/Sustituciones + Batch Cooking + 2 Index) + 4 Dividers + 50 Recipes + 3 Bonus = 63 pages
+    total_pages = 63
+
+    def recipe_page_num(num: int) -> int:
+        if num <= 15:
+            return num + 7      # Div1=7, Rec1..15 = 8..22
+        if num <= 30:
+            return num + 8      # Div2=23, Rec16..30 = 24..38
+        if num <= 40:
+            return num + 9      # Div3=39, Rec31..40 = 40..49
+        return num + 10         # Div4=50, Rec41..50 = 51..60
 
     idx_part1 = "".join(
-        f'<div class="idx-compact-row"><span><strong>•</strong> {html.escape(r["title"])}</span><span class="idx-compact-pg">Pág. {r["num"] + 4}</span></div>'
+        f'<div class="idx-compact-row"><span><strong>•</strong> {html.escape(r["title"])}</span><span class="idx-compact-pg">Pág. {recipe_page_num(r["num"])}</span></div>'
         for r in recipes[:26]
     )
     idx_part2 = "".join(
-        f'<div class="idx-compact-row"><span><strong>•</strong> {html.escape(r["title"])}</span><span class="idx-compact-pg">Pág. {r["num"] + 4}</span></div>'
+        f'<div class="idx-compact-row"><span><strong>•</strong> {html.escape(r["title"])}</span><span class="idx-compact-pg">Pág. {recipe_page_num(r["num"])}</span></div>'
         for r in recipes[26:]
     )
-    recipe_pages = "".join(render_recipe_page(r, uris[r["num"]], r["num"] + 4, total_pages) for r in recipes)
+
+    div1 = render_divider_page("01", "Desayunos &", "Panes en 5 Min", "Arranca la mañana con proteína, fibra y panes crujientes sin disparar el hambre ni el sueño de media mañana.", "Regla de la Mañana", "Evita el dulce con el estómago vacío. Si inicias con huevo, queso, aguacate o harina de almendra, mantienes la energía estable hasta la tarde.", recipes[:15], 7, total_pages)
+    r_b1 = "".join(render_recipe_page(r, uris[r["num"]], recipe_page_num(r["num"]), total_pages) for r in recipes[:15])
+    div2 = render_divider_page("02", "Comidas Rápidas", "& Airfryer", "Tacos, alitas, hamburguesas, salmón y platillos completos que le encantan a toda la familia sin tener que cocinar doble.", "Regla del Plato Fuerte", "Come primero un par de bocados de verdura o aguacate antes del plato principal para aplanar hasta un 40 % la curva postprandial.", recipes[15:30], 23, total_pages)
+    r_b2 = "".join(render_recipe_page(r, uris[r["num"]], recipe_page_num(r["num"]), total_pages) for r in recipes[15:30])
+    div3 = render_divider_page("03", "Postres Reales", "Sin Azúcar", "Cheesecake vasco, brownies húmedos, flan y galletas preparados con cacao real y endulzantes que no disparan insulina.", "Regla del Postre", "Disfruta tu postre justo después de una comida con proteína o acompañado de café negro, nunca como comida aislada en ayunas.", recipes[30:40], 39, total_pages)
+    r_b3 = "".join(render_recipe_page(r, uris[r["num"]], recipe_page_num(r["num"]), total_pages) for r in recipes[30:40])
+    div4 = render_divider_page("04", "Bebidas &", "Snacks Nocturnos", "Bebidas funcionales, matcha, jamaica sin jarabes y botanas crujientes para controlar antojos de tarde o noche.", "Regla de la Noche", "Cierra el día con hidratación limpia, fibra o snacks salados ligeros al menos 2 horas antes de dormir para despertar con glucosa estable.", recipes[40:], 50, total_pages)
+    r_b4 = "".join(render_recipe_page(r, uris[r["num"]], recipe_page_num(r["num"]), total_pages) for r in recipes[40:])
+    recipe_pages = div1 + r_b1 + div2 + r_b2 + div3 + r_b3 + div4 + r_b4
 
     plan_rows = "".join(
         f"<tr><td><strong>{html.escape(d)}</strong></td><td>{html.escape(b)}</td><td>{html.escape(l)}</td><td>{html.escape(s)}</td></tr>"
@@ -377,12 +451,72 @@ def build_pro_html(data: dict) -> str:
         <div class="rule-card"><span class="rule-num">REGLA 02</span><h3>Sustituye Solo la Base</h3><p>Conserva tus salsas, chiles, quesos y especias mexicanas; cambia únicamente la harina blanca o totopo frito por almendra, coco, nopal o airfryer.</p></div>
         <div class="rule-card"><span class="rule-num">REGLA 03</span><h3>10 Minutos Post-Comida</h3><p>Caminar suave o recoger la cocina 10 minutos tras comer activa tus músculos para consumir glucosa sin picos ni bajones.</p></div>
       </div>
+      <div class="oxxo-card" style="margin-bottom: 14px;">
+        <div class="oxxo-top"><h3>Curva Tradicional vs. Curva Plana PicoCero™</h3><span class="oxxo-pill">GRÁFICA COMPARATIVA</span></div>
+        <svg viewBox="0 0 680 175" width="100%" height="165" xmlns="http://www.w3.org/2000/svg">
+          <rect x="0" y="0" width="680" height="175" rx="12" fill="#faf6ed"/>
+          <line x1="50" y1="145" x2="645" y2="145" stroke="#cbd5e1" stroke-width="1.5"/>
+          <line x1="50" y1="30" x2="50" y2="145" stroke="#cbd5e1" stroke-width="1.5"/>
+          <line x1="50" y1="88" x2="645" y2="88" stroke="#94a3b8" stroke-dasharray="5 5" stroke-width="1"/>
+          <path d="M55,120 C110,118 145,22 195,22 C245,22 275,152 335,148 C395,144 435,34 485,34 C535,34 575,138 635,130" fill="none" stroke="#e11d48" stroke-width="4" stroke-linecap="round"/>
+          <path d="M55,120 C140,104 220,96 340,98 C460,100 540,105 635,108" fill="none" stroke="#059669" stroke-width="4.5" stroke-linecap="round"/>
+          <circle cx="195" cy="22" r="5" fill="#e11d48"/>
+          <text x="208" y="25" font-size="11" font-weight="800" fill="#be123c">Pico + Bajón (Sueño y Ansiedad)</text>
+          <text x="415" y="84" font-size="11.5" font-weight="800" fill="#047857">Curva Estable PicoCero™</text>
+          <text x="55" y="162" font-size="10" fill="#64748b">0 min (Comida)</text>
+          <text x="290" y="162" font-size="10" fill="#64748b">45 min</text>
+          <text x="565" y="162" font-size="10" fill="#64748b">120 min</text>
+        </svg>
+      </div>
       <div class="oxxo-card">
         <div class="oxxo-top"><h3>Aviso Práctico Importante</h3><span class="oxxo-pill">EDUCATIVO</span></div>
-        <p style="font-size:11.5px; line-height:1.5; color:#334155; margin:0;">Este sistema digital es una guía práctica de alimentación casera pensada para ayudarte a elegir mejores ingredientes y porciones en tu día a día. No sustituye diagnóstico, ajuste de medicamentos ni consulta médica personalizada.</p>
+        <p style="font-size:11px; line-height:1.45; color:#334155; margin:0;">Este sistema digital es una guía práctica de alimentación casera pensada para ayudarte a elegir mejores ingredientes y porciones en tu día a día. No sustituye diagnóstico, ajuste de medicamentos ni consulta médica personalizada.</p>
       </div>
     </div>
     <footer class="page-footer"><span>PicoCero™ • Sistema Antojos Reales Sin Picos — www.picocero.lat</span><span>Página 2 de {total_pages}</span></footer>
+  </section>
+
+  <section class="page">
+    <div class="top-accent"></div>
+    <div class="page-inner">
+      <div class="kicker">SISTEMA PRÁCTICO • SEMÁFORO DE COCINA &amp; EQUIVALENCIAS</div>
+      <h2 class="intro-title">Semáforo PicoCero™ y Sustituciones</h2>
+      <p class="intro-lead">Compra sin dudas en cualquier súper de México o Latinoamérica usando esta referencia rápida de ingredientes:</p>
+      <div class="semaforo-grid">
+        <div class="sem-card v"><div class="sem-head">● VERDE (Uso Libre)</div><ul class="sem-ul"><li>Huevo, pollo, res, salmón, atún</li><li>Aguacate, nopal, espinaca, calabacita</li><li>Quesos reales (panela, mozzarella, feta)</li><li>Harina de almendra, coco, chía, cacao puro</li></ul></div>
+        <div class="sem-card a"><div class="sem-head">● AMARILLO (Medido)</div><ul class="sem-ul"><li>Frutos rojos (arándanos, fresa, frambuesa)</li><li>Crema de cacahuate o almendra natural</li><li>Yogur griego natural sin azúcar</li><li>Tortilla de maíz (máx. 1–2 al cierre)</li></ul></div>
+        <div class="sem-card r"><div class="sem-head">● ROJO (Evitar / Sustituir)</div><ul class="sem-ul"><li>Harina blanca, bolillo común, pan dulce</li><li>Jugos de fruta, refrescos, miel o agave</li><li>Aceites refinados baratos y margarinas</li><li>Granola comercial y barritas "light"</li></ul></div>
+      </div>
+      <div class="steps-head" style="margin-top:6px;">Tabla Maestra de Sustituciones y Endulzantes</div>
+      <table class="sub-table">
+        <thead><tr><th>Si no tienes / quieres cambiar</th><th>Usa en su lugar</th><th>Proporción exacta</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Harina de Almendra</strong></td><td>Harina de coco o linaza molida</td><td>1 taza almendra = 1/3 taza coco + 1 huevo extra</td></tr>
+          <tr><td><strong>Monk Fruit (Fruta del Monje)</strong></td><td>Eritritol puro o Stevia limpia</td><td>1 cda monk fruit = 1 cda eritritol o 8 gotas stevia</td></tr>
+          <tr><td><strong>Crema para batir / Queso crema</strong></td><td>Yogur griego espeso o crema de coco</td><td>Sustitución directa 1:1 en frío</td></tr>
+          <tr><td><strong>Totopos fritos de maíz</strong></td><td>Nopal asado o tortilla de ajonjolí horneada</td><td>Tostar en airfryer 6 min a 180 °C</td></tr>
+          <tr><td><strong>Arroz blanco o pasta de trigo</strong></td><td>Arroz de coliflor o tiras de calabacita</td><td>Saltear 4 min a fuego alto para evitar exceso de agua</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <footer class="page-footer"><span>PicoCero™ • Sistema Antojos Reales Sin Picos — www.picocero.lat</span><span>Página 3 de {total_pages}</span></footer>
+  </section>
+
+  <section class="page">
+    <div class="top-accent"></div>
+    <div class="page-inner">
+      <div class="kicker">AHORRA 4 HORAS EN LA SEMANA</div>
+      <h2 class="intro-title">Guía Express de Batch Cooking (45 Minutos)</h2>
+      <p class="intro-lead">Dedica solo 45 minutos el domingo para dejar estas 4 bases listas en tu refrigerador; entre semana armarás cualquier plato en 5 minutos:</p>
+      <div class="batch-grid">
+        <div class="batch-card"><h3>1. Base Salada de Proteína (15 min)</h3><p>Cuece 500 g de pechuga deshebrada o carne molida sazonada con ajo y comino. Te resuelve en minutos las Recetas #16, #18, #22 y #26.</p></div>
+        <div class="batch-card"><h3>2. Panes y Bagels Listos (15 min)</h3><p>Hornea 4 Bagels de Almendra (#2) o 6 Muffins Salados de Huevo (#10). Duran 4 días refrigerados; solo calientas 30 s antes de salir.</p></div>
+        <div class="batch-card"><h3>3. Salsas &amp; Fibra Lavada (10 min)</h3><p>Prepara un frasco de salsa verde asada, lava espinacas/lechuga y corta bastones de jícama/pepino para iniciar cada comida fuerte.</p></div>
+        <div class="batch-card"><h3>4. Antojo Dulce en Frasco (5 min)</h3><p>Deja listos 3 vasos de Avena Falsa de Chía (#12) o Gelatina de Moka (#38). Cuando llegue el antojo nocturno, ya está frío y listo.</p></div>
+      </div>
+      <div class="tip-box" style="margin-top: 18px;"><div class="tip-title">★ Regla de Oro del Domingo</div><p>Si dejas la comida lista a la altura de los ojos al abrir el refrigerador, reduces prácticamente a cero la tentación de pedir pan o comida rápida entre semana.</p></div>
+    </div>
+    <footer class="page-footer"><span>PicoCero™ • Sistema Antojos Reales Sin Picos — www.picocero.lat</span><span>Página 4 de {total_pages}</span></footer>
   </section>
 
   <section class="page">
@@ -392,7 +526,7 @@ def build_pro_html(data: dict) -> str:
       <h2 class="intro-title">Bloques 1 &amp; 2 — Desayunos, Panes y Comidas</h2>
       <div class="idx-compact-grid">{idx_part1}</div>
     </div>
-    <footer class="page-footer"><span>PicoCero™ • Sistema Antojos Reales Sin Picos — www.picocero.lat</span><span>Página 3 de {total_pages}</span></footer>
+    <footer class="page-footer"><span>PicoCero™ • Sistema Antojos Reales Sin Picos — www.picocero.lat</span><span>Página 5 de {total_pages}</span></footer>
   </section>
 
   <section class="page">
@@ -404,18 +538,18 @@ def build_pro_html(data: dict) -> str:
       <div class="oxxo-card">
         <div class="oxxo-top"><h3>Herramientas Extras Incluidas en Este Manual</h3><span class="oxxo-pill">BONOS</span></div>
         <p style="font-size:11.5px; line-height:1.55; color:#334155; margin:0;">
-          • <strong>Página 55:</strong> Bono #1 — Guía para Comer Fuera de Casa (Restaurantes, Eventos y Antojos de Paso)<br/>
-          • <strong>Página 56:</strong> Bono #2 — Plan Express de 14 Días (Desayuno, Comida y Snack)<br/>
-          • <strong>Página 57:</strong> Lista de Súper Semanal + Buscador Interactivo Web
+          • <strong>Página 61:</strong> Bono #1 — Guía para Comer Fuera de Casa (Restaurantes, Eventos y Antojos de Paso)<br/>
+          • <strong>Página 62:</strong> Bono #2 — Plan Express de 14 Días (Desayuno, Comida y Snack)<br/>
+          • <strong>Página 63:</strong> Lista de Súper Semanal + Buscador Interactivo Web
         </p>
       </div>
     </div>
-    <footer class="page-footer"><span>PicoCero™ • Sistema Antojos Reales Sin Picos — www.picocero.lat</span><span>Página 4 de {total_pages}</span></footer>
+    <footer class="page-footer"><span>PicoCero™ • Sistema Antojos Reales Sin Picos — www.picocero.lat</span><span>Página 6 de {total_pages}</span></footer>
   </section>
 
   {recipe_pages}
 
-  {render_bono_oxxo(bonuses["oxxo_taquerias"], 55, total_pages)}
+  {render_bono_oxxo(bonuses["oxxo_taquerias"], 61, total_pages)}
 
   <section class="page">
     <div class="top-accent"></div>
@@ -428,7 +562,7 @@ def build_pro_html(data: dict) -> str:
         <tbody>{plan_rows}</tbody>
       </table>
     </div>
-    <footer class="page-footer"><span>PicoCero™ • Sistema Antojos Reales Sin Picos — www.picocero.lat</span><span>Página 56 de {total_pages}</span></footer>
+    <footer class="page-footer"><span>PicoCero™ • Sistema Antojos Reales Sin Picos — www.picocero.lat</span><span>Página 62 de {total_pages}</span></footer>
   </section>
 
   <section class="page">
@@ -447,7 +581,7 @@ def build_pro_html(data: dict) -> str:
         </div>
       </div>
     </div>
-    <footer class="page-footer"><span>PicoCero™ • Sistema Antojos Reales Sin Picos — www.picocero.lat</span><span>Página 57 de {total_pages}</span></footer>
+    <footer class="page-footer"><span>PicoCero™ • Sistema Antojos Reales Sin Picos — www.picocero.lat</span><span>Página 63 de {total_pages}</span></footer>
   </section>
 </body>
 </html>
