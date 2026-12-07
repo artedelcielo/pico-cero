@@ -12,7 +12,7 @@ export const OFFER_CONFIG = {
     "https://pay.hotmart.com/E108842629M",
   mercadoPagoUrl: process.env.NEXT_PUBLIC_MERCADOPAGO_URL || "",
   originalPriceUsd: "39.99",
-  currentPriceUsd: "16.99",
+  currentPriceUsd: "13.99",
   originalPriceMxn: "699",
   currentPriceMxn: "299",
   discountBadge: "SISTEMA COMPLETO • 50 ANTOJOS + 2 BONOS POR $16.99 USD",
