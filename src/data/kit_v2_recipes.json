@@ -27,7 +27,7 @@
         "Cubre con queso mozzarella y dora 3 minutos en sartén tapado o freidora de aire a 190 °C hasta que gratine."
       ],
       "tip": "Si le pones una pizca de orégano seco antes de gratinar, sabe idéntico al pan de pizzería artesanal.",
-      "method": "Airfryer",
+      "method": "Sartén / Express",
       "macros": {
         "netCarbs": "4g",
         "protein": "15g",
@@ -60,7 +60,7 @@
         "Hornea o usa freidora de aire a 180 °C por 12–14 minutos hasta dorar parejo."
       ],
       "tip": "Rellénalos con queso panela asado, aguacate y huevo estrellado: desayuno completo para aguantar hasta la comida.",
-      "method": "Airfryer",
+      "method": "Sartén / Express",
       "macros": {
         "netCarbs": "4g",
         "protein": "15g",
@@ -324,7 +324,7 @@
         "Hornea a 180 °C (o en freidora de aire a 165 °C) por 12–14 minutos hasta inflar y cuajar al centro."
       ],
       "tip": "Duran hasta 4 días refrigerados en recipiente hermético; calienta 25 segundos antes de salir de casa.",
-      "method": "Airfryer",
+      "method": "Horno / Airfryer",
       "macros": {
         "netCarbs": "4g",
         "protein": "15g",
@@ -652,7 +652,7 @@
         "Decora con hojas de albahaca y acompaña con ensalada verde."
       ],
       "tip": "Revisa siempre la etiqueta de las salsas de frasco: muchas esconden azúcar; licuar jitomate cocido con ajo toma 3 minutos.",
-      "method": "Airfryer",
+      "method": "Sartén / Express",
       "macros": {
         "netCarbs": "5g",
         "protein": "28g",
@@ -1178,7 +1178,7 @@
         "Deja enfriar por completo antes de comer."
       ],
       "tip": "Puedes sumergir la base en 1 cuadrito de chocolate amargo derretido para un acabado de pastelería.",
-      "method": "Airfryer",
+      "method": "Horno / Airfryer",
       "macros": {
         "netCarbs": "4g",
         "protein": "6g",
@@ -1560,7 +1560,7 @@
         "Deja enfriar 5 minutos para que endurezcan totalmente."
       ],
       "tip": "Guárdalos en frasco de vidrio; quedan increíbles para chopear en jocoque, guacamole o salsa verde.",
-      "method": "Airfryer",
+      "method": "Horno / Airfryer",
       "macros": {
         "netCarbs": "3g",
         "protein": "12g",
@@ -1625,7 +1625,7 @@
         "Sirve caliente de inmediato."
       ],
       "tip": "Añadir apio picado al relleno le da un crujido fresco que contrasta espectacular con el queso derretido.",
-      "method": "Airfryer",
+      "method": "Sartén / Express",
       "macros": {
         "netCarbs": "3g",
         "protein": "12g",
