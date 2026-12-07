@@ -268,8 +268,8 @@ export default function HomePage() {
                 <ShoppingBag className="w-4 h-4 text-[#C89B3C]" />
                 <span>Comprar Ahora — Acceso Inmediato</span>
               </a>
-              <p className="text-center text-[11px] text-[#57534E]">
-                Pago seguro vía <strong>Hotmart</strong> (Tarjeta, OXXO, PayPal y moneda local automática).{' '}
+              <p className="text-center text-[11px] text-[#57534E] leading-relaxed">
+                Pago seguro vía <strong>Hotmart</strong> (Tarjeta, OXXO, PayPal y moneda local). Recibes el PDF en tu correo al instante (OXXO al acreditarse).{' '}
                 <a
                   href={mpUrl}
                   target="_blank"

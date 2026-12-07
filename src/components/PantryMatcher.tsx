@@ -11,6 +11,7 @@ interface KitRecipe {
   category: string;
   prepTime: string;
   portions: string;
+  image?: string;
   desc: string;
   curveNote: string;
   ingredients: string[];
@@ -27,16 +28,19 @@ const QUICK_CRAVINGS = [
   { label: 'Listo en 5 min', query: '5 min' },
 ];
 
+const V2_HERO_IMAGES: Record<string, string> = {
+  'pan-ajo-mozzarella': '/images/v2/pan-ajo-skillet.jpg',
+  'chilaquiles-verdes': '/images/v2/chilaquiles-verdes.jpg',
+  'tacos-pastor-jicama': '/images/v2/tacos-pastor.jpg',
+  'pizza-margarita-almendra': '/images/v2/pizza-sarten.jpg',
+  'cheesecake-vasco-limon': '/images/v2/cheesecake-vasco.jpg',
+  'brownie-fudge-pecanas': '/images/v2/brownie-fudge.jpg',
+  'pancakes-esponjosos-almendra': '/images/v2/pancakes-almendra.jpg',
+  'frappe-moka-proteico': '/images/v2/frappe-moka.jpg',
+};
+
 function getStudioImageForRecipe(r: KitRecipe): string {
-  const t = r.title.toLowerCase();
-  if (t.includes('chilaquil')) return '/images/v2/chilaquiles-verdes.jpg';
-  if (t.includes('taco') || t.includes('pastor') || t.includes('enchilada')) return '/images/v2/tacos-pastor.jpg';
-  if (t.includes('pizza')) return '/images/v2/pizza-sarten.jpg';
-  if (t.includes('pancake') || t.includes('waffle') || t.includes('hotcake')) return '/images/v2/pancakes-almendra.jpg';
-  if (t.includes('cheesecake') || t.includes('flan') || t.includes('pay')) return '/images/v2/cheesecake-vasco.jpg';
-  if (t.includes('brownie') || t.includes('mousse') || t.includes('galleta') || t.includes('trufa')) return '/images/v2/brownie-fudge.jpg';
-  if (r.category.includes('Bebidas') || t.includes('frappe') || t.includes('chai') || t.includes('matcha')) return '/images/v2/frappe-moka.jpg';
-  return '/images/v2/pan-ajo-skillet.jpg';
+  return V2_HERO_IMAGES[r.id] || r.image || '/images/v2/pan-ajo-skillet.jpg';
 }
 
 export default function PantryMatcher() {
